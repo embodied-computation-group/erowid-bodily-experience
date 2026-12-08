@@ -1,0 +1,2113 @@
+name,source,n_tokens
+1 4 butanediol,dose_substance;substance,3
+1 soma,substance,2
+10x,substance,1
+14butanediol,drug_key;drug_key_token,1
+15x,substance,1
+19 norandrostenedione,dose_substance;substance,2
+19norandrostenedione,drug_key;drug_key_token,1
+1b lsd,dose_substance;substance,2
+1blsd,drug_key;drug_key_token,1
+1cp al lad,dose_substance;substance,3
+1cp lsd,dose_substance;substance,2
+1cpallad,drug_key;drug_key_token,1
+1cplsd,drug_key;drug_key_token,1
+1d lsd,dose_substance;substance,2
+1dlsd,drug_key;drug_key_token,1
+1f lsd,dose_substance;substance,2
+1flsd,drug_key;drug_key_token,1
+1p eth lad,dose_substance;substance,3
+1p lsd,dose_substance;substance,2
+1pethlad,drug_key;drug_key_token,1
+1plsd,drug_key;drug_key_token,1
+1s lsd,dose_substance;substance,2
+1t lsd,dose_substance;substance,2
+1v lsd,dose_substance;substance,2
+1vlsd,drug_key;drug_key_token,1
+2 6 dibromomescaline,dose_substance,3
+2 aminoindan,dose_substance;substance,2
+2 c t 2,substance,4
+2 cb,substance,2
+2 ct 2,substance,3
+2 ct 21,substance,3
+2 ct 7,substance,3
+2 dpmp,substance,2
+2 fa,substance,2
+2 fluoro 2 oxo pce,dose_substance;substance,5
+2 fluoroamphetamine,dose_substance;substance,2
+2 fluorodeschloroketamine,dose_substance;substance,2
+2 fluoroethamphetamine,dose_substance;substance,2
+2 fluoromethamphetamine,dose_substance;substance,2
+2 fma,substance,2
+2 hydroxycocaine,dose_substance;substance,2
+2 methyl 2 butanol,dose_substance;substance,4
+2 methyl ap 237,dose_substance;substance,4
+2 methylmethcathinone,dose_substance;substance,2
+2 oxo pce,dose_substance;substance,3
+2 oxo pcpr,dose_substance;substance,3
+2006 lsd symposium,substance,3
+20x,substance,1
+25b nboh,dose_substance;substance,2
+25b nboh cannabis,substance,3
+25b nbome,dose_substance;substance,2
+25bnboh,drug_key;drug_key_token,1
+25bnbome,drug_key;drug_key_token,1
+25c nboh,dose_substance;substance,2
+25c nbome,dose_substance;substance,2
+25cnboh,drug_key;drug_key_token,1
+25cnbome,drug_key;drug_key_token,1
+25d nbome,dose_substance;substance,2
+25dnbome,drug_key;drug_key_token,1
+25e nboh,dose_substance;substance,2
+25e nbome,dose_substance;substance,2
+25enboh,drug_key;drug_key_token,1
+25enbome,drug_key;drug_key_token,1
+25g nbome,dose_substance;substance,2
+25gnbome,drug_key;drug_key_token,1
+25h nbome,dose_substance;substance,2
+25hnbome,drug_key;drug_key_token,1
+25i nboh,dose_substance;substance,2
+25i nbome,dose_substance;substance,2
+25i nmobe,substance,2
+25inboh,drug_key;drug_key_token,1
+25inbome,drug_key;drug_key_token,1
+25n nbome,dose_substance;substance,2
+25nnbome,drug_key;drug_key_token,1
+25p nbome,dose_substance;substance,2
+25pnbome,drug_key;drug_key_token,1
+25t7 nbome,dose_substance;substance,2
+25t7nbome,drug_key;drug_key_token,1
+25x nbome,substance,2
+26dibromomescaline,drug_key;drug_key_token,1
+2aminoindan,drug_key;drug_key_token,1
+2c b,dose_substance;substance,2
+2c b fly,dose_substance;substance,3
+2c b hbr,substance,3
+2c c,dose_substance;substance,2
+2c cn,dose_substance;substance,2
+2c d,dose_substance;substance,2
+2c e,dose_substance;substance,2
+2c ef,dose_substance;substance,2
+2c h,dose_substance;substance,2
+2c ip,dose_substance;substance,2
+2c n,dose_substance;substance,2
+2c n nitrate,substance,3
+2c p,dose_substance;substance,2
+2c t,dose_substance;substance,2
+2c t 13,dose_substance;substance,3
+2c t 2,dose_substance;substance,3
+2c t 2 freebase,substance,4
+2c t 21,dose_substance;substance,3
+2c t 4,dose_substance;substance,3
+2c t 7,dose_substance;substance,3
+2c tfm,dose_substance;substance,2
+2cb,drug_key;drug_key_token,1
+2cbfly,drug_key;drug_key_token,1
+2cc,drug_key;drug_key_token,1
+2ccn,drug_key;drug_key_token,1
+2cd,drug_key;drug_key_token,1
+2ce,drug_key;drug_key_token;substance,1
+2cef,drug_key;drug_key_token,1
+2ch,drug_key;drug_key_token,1
+2ci,drug_key;drug_key_token,1
+2cip,drug_key;drug_key_token,1
+2cn,drug_key;drug_key_token,1
+2cp,drug_key;drug_key_token,1
+2ct,drug_key;drug_key_token,1
+2ct13,drug_key;drug_key_token,1
+2ct2,drug_key;drug_key_token,1
+2ct21,drug_key;drug_key_token,1
+2ct4,drug_key;drug_key_token,1
+2ct7,drug_key;drug_key_token,1
+2ctfm,drug_key;drug_key_token,1
+2fluoroamphetamine,drug_key;drug_key_token,1
+2fluorodeschloroketamine,drug_key;drug_key_token,1
+2fluoroethamphetamine,drug_key;drug_key_token,1
+2fluoromethamphetamine,drug_key;drug_key_token,1
+2hydroxycocaine,drug_key;drug_key_token,1
+2medmt,drug_key;drug_key_token,1
+2methyl,drug_key_token,1
+2methyl ap237,drug_key,2
+2methyl2butanol,drug_key;drug_key_token,1
+2methylmethcathinone,drug_key;drug_key_token,1
+2oxopce,drug_key;drug_key_token,1
+3 4 dichloromethylphenidate,dose_substance,3
+3 4 md pcp,dose_substance,4
+3 chloromethcathinone,dose_substance;substance,2
+3 chlorophenmetrazine,dose_substance;substance,2
+3 cl pcp,dose_substance;substance,3
+3 fea,substance,2
+3 fluoroamphetamine,dose_substance;substance,2
+3 fluoroethamphetamine,dose_substance;substance,2
+3 ho pce,dose_substance;substance,3
+3 ho pcp,dose_substance;substance,3
+3 meo pce,dose_substance;substance,3
+3 meo pcmo,dose_substance;substance,3
+3 meo pcp,dose_substance;substance,3
+3 methyl pcp,dose_substance;substance,3
+3 methylmethamphetamine,dose_substance;substance,2
+3 methylmethcathinone,dose_substance;substance,2
+3 mmc,substance,2
+30x,substance,1
+34dichloromethylphenidate,drug_key;drug_key_token,1
+34mdpcp,drug_key;drug_key_token,1
+3c b,dose_substance,2
+3c e,dose_substance;substance,2
+3c p,dose_substance;substance,2
+3ce,drug_key;drug_key_token,1
+3chloromethcathinone,drug_key;drug_key_token,1
+3chlorophenmetrazine,drug_key;drug_key_token,1
+3clpcp,drug_key;drug_key_token,1
+3cp,drug_key;drug_key_token,1
+3f pcp,dose_substance;substance,2
+3f phenmetrazine,dose_substance;substance,2
+3fluoroamphetamine,drug_key;drug_key_token,1
+3fluoroethamphetamine,drug_key;drug_key_token,1
+3fpcp,drug_key;drug_key_token,1
+3fphenmetrazine,drug_key;drug_key_token,1
+3hopce,drug_key;drug_key_token,1
+3hopcp,drug_key;drug_key_token,1
+3meopce,drug_key;drug_key_token,1
+3meopcmo,drug_key;drug_key_token,1
+3meopcp,drug_key;drug_key_token,1
+3mepce,drug_key;drug_key_token,1
+3mepcpy,drug_key;drug_key_token,1
+3methylmethamphetamine,drug_key;drug_key_token,1
+3methylpcp,drug_key;drug_key_token,1
+4 acetoxy det,substance,3
+4 acetoxy dipt,substance,3
+4 acetoxy dmt,substance,3
+4 acetoxy mipt,substance,3
+4 aco dalt,dose_substance;substance,3
+4 aco det,dose_substance;substance,3
+4 aco dipt,dose_substance;substance,3
+4 aco dmt,dose_substance;substance,3
+4 aco dmt fumurate,substance,4
+4 aco dpt,dose_substance;substance,3
+4 aco eipt,dose_substance;substance,3
+4 aco ept,dose_substance;substance,3
+4 aco mipt,dose_substance;substance,3
+4 aco mpt,dose_substance;substance,3
+4 benzylpiperidine,substance,2
+4 butandiol,substance,2
+4 butanediol,substance,2
+4 chloroethcathinone,dose_substance;substance,2
+4 dichloromethylphenidate,substance,2
+4 emc,substance,2
+4 ethylmethcathinone,dose_substance;substance,2
+4 fa,substance,2
+4 flouroamphetamine,substance,2
+4 fluoramphetamine,substance,2
+4 fluoroamphetamine,dose_substance;substance,2
+4 fluorobutyrfentanyl,dose_substance;substance,2
+4 fluorococaine,dose_substance;substance,2
+4 fluoromethamphetamine,dose_substance;substance,2
+4 fluoromethcathinone,dose_substance;substance,2
+4 fluoromethylphenidate,dose_substance;substance,2
+4 fluroamphetamine,substance,2
+4 fluromethamphetamine,substance,2
+4 fma,substance,2
+4 ho det,dose_substance;substance,3
+4 ho dipt,dose_substance;substance,3
+4 ho dipt hemifumarate,substance,4
+4 ho dmt,substance,3
+4 ho dpt,dose_substance;substance,3
+4 ho ept,dose_substance;substance,3
+4 ho mcpt,dose_substance;substance,3
+4 ho mipt,dose_substance;substance,3
+4 ho mpt,dose_substance;substance,3
+4 ho pipt,dose_substance;substance,3
+4 md pcp,substance,3
+4 mec,substance,2
+4 meo dmt,dose_substance;substance,3
+4 meo mipt,dose_substance;substance,3
+4 meo pcp,dose_substance;substance,3
+4 methoxy amphetamine,substance,3
+4 methoxymethcathinone,dose_substance;substance,2
+4 methoxyphenyl,substance,2
+4 methoxypheynl piperazine,substance,3
+4 methylaminorex,dose_substance;substance,2
+4 methylamphetamine,dose_substance;substance,2
+4 methylethcathinone,dose_substance;substance,2
+4 methylmethcathinone,dose_substance;substance,2
+4 mmc,substance,2
+4 mta,dose_substance;substance,2
+4 pro dmt,dose_substance;substance,3
+40x,substance,1
+4acodalt,drug_key;drug_key_token,1
+4acodet,drug_key;drug_key_token,1
+4acodipt,drug_key;drug_key_token,1
+4acodmt,drug_key;drug_key_token,1
+4acodpt,drug_key;drug_key_token,1
+4acoeipt,drug_key;drug_key_token,1
+4acoept,drug_key;drug_key_token,1
+4acomalt,drug_key;drug_key_token,1
+4acomet,drug_key;drug_key_token,1
+4acomipt,drug_key;drug_key_token,1
+4acompt,drug_key;drug_key_token,1
+4c d,dose_substance;substance,2
+4cd,drug_key;drug_key_token,1
+4chloroethcathinone,drug_key;drug_key_token,1
+4ethylmethcathinone,drug_key;drug_key_token,1
+4f mph,substance,2
+4f php,dose_substance;substance,2
+4fluoroamphetamine,drug_key;drug_key_token,1
+4fluorobutyrfentanyl,drug_key;drug_key_token,1
+4fluorococaine,drug_key;drug_key_token,1
+4fluoromethamphetamine,drug_key;drug_key_token,1
+4fluoromethcathinone,drug_key;drug_key_token,1
+4fluoromethylphenidate,drug_key;drug_key_token,1
+4fmp,substance,1
+4fphp,drug_key;drug_key_token,1
+4ho dmt,substance,2
+4hodet,drug_key;drug_key_token,1
+4hodipt,drug_key;drug_key_token,1
+4hodpt,drug_key;drug_key_token,1
+4hoept,drug_key;drug_key_token,1
+4homalt,drug_key;drug_key_token,1
+4homcpt,drug_key;drug_key_token,1
+4homet,drug_key;drug_key_token,1
+4homipt,drug_key;drug_key_token,1
+4hompt,drug_key;drug_key_token,1
+4hopipt,drug_key;drug_key_token,1
+4meodmt,drug_key;drug_key_token,1
+4meomipt,drug_key;drug_key_token,1
+4meopcp,drug_key;drug_key_token,1
+4methoxymethcathinone,drug_key;drug_key_token,1
+4methylaminorex,drug_key;drug_key_token,1
+4methylamphetamine,drug_key;drug_key_token,1
+4methylethcathinone,drug_key;drug_key_token,1
+4methylmethcathinone,drug_key_token,1
+4mta,drug_key;drug_key_token,1
+4prodmt,drug_key;drug_key_token,1
+5 apb,dose_substance;substance,2
+5 apdb,dose_substance;substance,2
+5 chloro amt,dose_substance;substance,3
+5 eapb,dose_substance;substance,2
+5 htp,dose_substance;substance,2
+5 mapb,dose_substance;substance,2
+5 meo aet,dose_substance;substance,3
+5 meo amt,dose_substance;substance,3
+5 meo bfe,dose_substance;substance,3
+5 meo d m t,substance,5
+5 meo dalt,dose_substance;substance,3
+5 meo det,dose_substance;substance,3
+5 meo dibf,dose_substance;substance,3
+5 meo dipt,dose_substance;substance,3
+5 meo dmt,dose_substance;substance,3
+5 meo dpt,dose_substance;substance,3
+5 meo eipt,dose_substance;substance,3
+5 meo mipt,dose_substance;substance,3
+5 meo pipt,dose_substance;substance,3
+5 meo tmt,dose_substance;substance,3
+5 methoxy tryptamine,dose_substance;substance,3
+5 methoxymethylone,dose_substance;substance,2
+5 methyl mda,dose_substance;substance,3
+5 methylethylone,substance,2
+5apb,drug_key;drug_key_token,1
+5apdb,drug_key;drug_key_token,1
+5chloroamt,drug_key;drug_key_token,1
+5eapb,drug_key;drug_key_token,1
+5f akb 48,substance,3
+5f akb48,dose_substance;substance,2
+5fakb48,drug_key;drug_key_token,1
+5htp,substance,1
+5it,drug_key;drug_key_token,1
+5mapb,drug_key;drug_key_token,1
+5meo amt,substance,2
+5meo dipt,substance,2
+5meo dmt,substance,2
+5meo mipt,substance,2
+5meoaet,drug_key;drug_key_token,1
+5meoamt,drug_key;drug_key_token,1
+5meobfe,drug_key;drug_key_token,1
+5meodalt,drug_key;drug_key_token,1
+5meodet,drug_key;drug_key_token,1
+5meodibf,drug_key;drug_key_token,1
+5meodipt,drug_key;drug_key_token,1
+5meodmt,drug_key;drug_key_token,1
+5meodpt,drug_key;drug_key_token,1
+5meoeipt,drug_key;drug_key_token,1
+5meomalt,drug_key;drug_key_token,1
+5meomet,drug_key;drug_key_token,1
+5meomipt,drug_key;drug_key_token,1
+5meopipt,drug_key;drug_key_token,1
+5meotmt,drug_key;drug_key_token,1
+5methoxymethylone,drug_key;drug_key_token,1
+5methoxytryptamine,drug_key;drug_key_token,1
+5methylmda,drug_key;drug_key_token,1
+6 apb,dose_substance;substance,2
+6 apdb,dose_substance;substance,2
+6 dibromomescaline,substance,2
+6 mapb,dose_substance;substance,2
+6 methoxymethylone,dose_substance;substance,2
+6 triflouro n benzyl methyl piperazine,substance,6
+600 mg diphenhydramine,substance,3
+6apb,drug_key;drug_key_token,1
+6apdb,drug_key;drug_key_token,1
+6methoxymethylone,drug_key;drug_key_token,1
+7 hydroxymitragynine,dose_substance;substance,2
+750 mg dxm,substance,3
+7hydroxymitragynine,drug_key;drug_key_token,1
+8 ballz,substance,2
+ab 001,dose_substance;substance,2
+ab chminaca,dose_substance;substance,2
+ab fubinaca,dose_substance;substance,2
+ab pinaca,substance,2
+ab001,drug_key;drug_key_token,1
+abchminaca,drug_key;drug_key_token,1
+abfubinaca,drug_key;drug_key_token,1
+abilify,substance,1
+abinsthe,substance,1
+absente,substance,1
+absinthe,dose_substance;drug_key;drug_key_token;substance,1
+acacia,dose_substance;drug_key;drug_key_token;substance,1
+acacia confusa,dose_substance;substance,2
+acacia confusia,substance,2
+acacia maidenii,dose_substance;substance,2
+acacia obtusifolia,substance,2
+acacia phlebophylla,dose_substance,2
+acacia tenuiflora,substance,2
+acepromazine,dose_substance;drug_key;drug_key_token;substance,1
+acetaminophen,dose_substance;drug_key;drug_key_token;substance,1
+acetildenafil,dose_substance;drug_key;drug_key_token;substance,1
+acetone,substance,1
+acetylfentanyl,dose_substance;drug_key;drug_key_token;substance,1
+acid,brief_or_slang,1
+aco 4 dmt,substance,3
+aconitum,drug_key_token,1
+aconitum napellus,dose_substance;drug_key;substance,2
+acorus gramineus,substance,2
+acteminophen,substance,1
+actiq,substance,1
+adb fubinaca,dose_substance;substance,2
+adbfubinaca,drug_key;drug_key_token,1
+adderall,brief_or_slang;substance,1
+adderall ir,substance,2
+adderall xr,substance,2
+adderrall,substance,1
+aderrall,substance,1
+aderrall xr,substance,2
+adrafinil,dose_substance;drug_key;drug_key_token;substance,1
+adrenochrome,dose_substance;drug_key;drug_key_token;substance,1
+advil,substance,1
+aerosol,substance,1
+aerosol engine starter,substance,3
+aet,dose_substance;drug_key;drug_key_token;substance,1
+africana,drug_key_token,1
+agomelatine,substance,1
+ah 7921,dose_substance;substance,2
+ah7921,drug_key;drug_key_token,1
+air duster,substance,2
+al lad,dose_substance;substance,2
+albino penis envy,substance,3
+albizia,drug_key_token,1
+albizia julibrissin,dose_substance;drug_key;substance,2
+albuterol,dose_substance;drug_key;drug_key_token;substance,1
+alchohol,substance,1
+alcohol,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+ald 52,dose_substance;substance,2
+ald52,drug_key;drug_key_token,1
+aleph,dose_substance;drug_key;drug_key_token;substance,1
+aleph 2,substance,2
+aleph 4,dose_substance;substance,2
+aleph4,drug_key;drug_key_token,1
+allad,drug_key;drug_key_token,1
+allylescaline,dose_substance;drug_key;drug_key_token;substance,1
+aloe,substance,1
+aloes,dose_substance;drug_key;drug_key_token,1
+alpha gpc,dose_substance;substance,2
+alpha methyl tryptamine,substance,3
+alpha pcyp,dose_substance,2
+alpha phip,dose_substance;substance,2
+alpha php,dose_substance;substance,2
+alpha pvp,dose_substance;substance,2
+alphapcyp,drug_key;drug_key_token,1
+alphaphip,drug_key;drug_key_token,1
+alphaphp,drug_key;drug_key_token,1
+alphapvp,drug_key;drug_key_token,1
+alphastim100,drug_key;drug_key_token,1
+alprazola,substance,1
+alprazolam,dose_substance;substance,1
+alprozolam,substance,1
+alvia divinorum,substance,2
+alzoprolam,substance,1
+am 2201,dose_substance;substance,2
+am dipt,dose_substance;substance,2
+am2201,drug_key;drug_key_token,1
+amania muscaria,substance,2
+amanita amerimuscaria,substance,2
+amanita muscaria,substance,2
+amanita muscaria v muscaria,substance,4
+amanita pantherina,substance,2
+amanitas,dose_substance;drug_key;drug_key_token;substance,1
+amanitas pantherina,substance,2
+amantadine,dose_substance;substance,1
+amb l,substance,2
+ambien,substance,1
+ambien cr,substance,2
+ambigously identified,substance,2
+amdipt,drug_key;drug_key_token,1
+amfonelic acid,substance,2
+amineptine,dose_substance;substance,1
+amitriptylene,substance,1
+amitriptylin,substance,1
+amitriptyline,dose_substance;drug_key;drug_key_token;substance,1
+amitripyline,substance,1
+amlodipine,substance,1
+amohetamines,substance,1
+amoxicillin,substance,1
+ampament,substance,1
+ampehtamines,substance,1
+ampheramines,substance,1
+amphetaimes,substance,1
+amphetamine,brief_or_slang;substance,1
+amphetamines,dose_substance;drug_key;drug_key_token;substance,1
+amphetemines,substance,1
+amphtamines,substance,1
+amt,dose_substance;drug_key;drug_key_token;substance,1
+amtriptyline,substance,1
+amyl nitrate,substance,2
+amyl nitrite,substance,2
+anabolic,drug_key_token,1
+anabolic steroid,substance,2
+anabolic steroids,dose_substance;drug_key;substance,2
+anadanthera colubrina,substance,2
+anadenanthera,drug_key_token,1
+anadenanthera colubrina,dose_substance;drug_key;substance,2
+anadenanthera peregrina,dose_substance;drug_key;substance,2
+anadenthera peregrina,substance,2
+analgesics,substance,1
+anandenanthera peregrina,substance,2
+androsterone,substance,1
+aniracetam,dose_substance;drug_key;drug_key_token;substance,1
+anti psychotics,substance,2
+antibiotic,substance,1
+antibiotics,dose_substance;substance,1
+antidepressant,substance,1
+antidepressants,substance,1
+ap 238,dose_substance;substance,2
+ap237,drug_key_token,1
+ap238,drug_key;drug_key_token,1
+aprazolam,substance,1
+argemone,drug_key_token,1
+argeryia nervosa,substance,2
+argyreia speciosa,substance,2
+ariadne,substance,1
+aripiprazole,dose_substance;drug_key;drug_key_token;substance,1
+armodafinil,dose_substance;drug_key;drug_key_token;substance,1
+artane,substance,1
+artemisia absinthium,substance,2
+artemisia afra,substance,2
+artemisia maritima,substance,2
+arundo,drug_key_token,1
+arundo donax,dose_substance;drug_key;substance,2
+arylcyclohexylamines,drug_key;drug_key_token,1
+ascorbyl palmitate,substance,2
+ashwagandha,dose_substance;drug_key;drug_key_token;substance,1
+aspirin,dose_substance;substance,1
+atarax,substance,1
+atenalol,substance,1
+atenolol,dose_substance;substance,1
+ativan,substance,1
+atomoxetine,dose_substance;drug_key;drug_key_token;substance,1
+atomoxine,substance,1
+atropa belladonna,substance,2
+atropine,dose_substance;drug_key;drug_key_token;substance,1
+automoxetine,substance,1
+avanza,substance,1
+ayahuasca,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+b alvarius secretion,substance,3
+b caapi,substance,2
+b candida,substance,2
+b complex,substance,2
+b muricata,substance,2
+baclofen,dose_substance;drug_key;drug_key_token;substance,1
+bacopa,drug_key_token,1
+bacopa monnieri,dose_substance;drug_key;substance,2
+banisteriopsis,drug_key_token,1
+banisteriopsis caapi,dose_substance;drug_key;substance,2
+banisteriopsis muricata,dose_substance;drug_key,2
+barbitrurates,substance,1
+barbituates,substance,1
+barbiturate,brief_or_slang,1
+barbiturates,dose_substance;drug_key;drug_key_token;substance,1
+bdb,dose_substance;drug_key;drug_key_token;substance,1
+bdo,substance,1
+bearberry,substance,1
+beer,brief_or_slang;substance,1
+belladona,substance,1
+belladonna,dose_substance;drug_key;drug_key_token;substance,1
+benadryl,brief_or_slang;substance,1
+benazepril,substance,1
+benedryl,substance,1
+benzedrex,substance,1
+benzo,brief_or_slang,1
+benzo fury,substance,2
+benzodiazapines,substance,1
+benzodiazepine,brief_or_slang;substance,1
+benzodiazepines,dose_substance;drug_key;drug_key_token;substance,1
+benzos,brief_or_slang,1
+benzphetamine,dose_substance;drug_key;drug_key_token;substance,1
+benzydamine,dose_substance;drug_key;drug_key_token;substance,1
+benzylpiperazine,substance,1
+beta blocker,substance,2
+bhang,substance,1
+biloba,drug_key_token,1
+binaural beats,substance,2
+biperiden,dose_substance;drug_key;drug_key_token;substance,1
+bismuth subsalicylate,dose_substance,2
+bk 2 cb,substance,3
+bk 2c b,dose_substance;substance,3
+bk dmbdb,dose_substance;substance,2
+bk ebdb,dose_substance;substance,2
+bk ebdp,dose_substance;substance,2
+bk epdb,substance,2
+bk mbdb,dose_substance;substance,2
+bk mbdp,substance,2
+bk mddma,dose_substance;substance,2
+bk mdea,dose_substance;substance,2
+bk mdma,substance,2
+bk2cb,drug_key;drug_key_token,1
+bkdmbdb,drug_key;drug_key_token,1
+bkmbdb,drug_key;drug_key_token,1
+bkmddma,drug_key;drug_key_token,1
+bkmdea,drug_key;drug_key_token,1
+blotter,substance,1
+blues brothers,substance,2
+boh 2c b,dose_substance;substance,3
+boh2cb,drug_key;drug_key_token,1
+bonzai,substance,1
+booze,brief_or_slang,1
+brain freeze,substance,2
+brainwave generator program,substance,3
+bremelanotide,dose_substance;drug_key;drug_key_token;substance,1
+brivaracetam,substance,1
+bromadol,dose_substance;drug_key;drug_key_token;substance,1
+bromazepam,dose_substance;substance,1
+bromazolam,dose_substance;substance,1
+bromo dragonfly,dose_substance;substance,2
+bromodragonfly,drug_key;drug_key_token,1
+brompheniramine,substance,1
+brotizolam,substance,1
+brugmansia,dose_substance;drug_key;drug_key_token;substance,1
+brugmansia candida,substance,2
+brugmansia sanguinea,substance,2
+brugmansia suaveolens,substance,2
+brugmansie candida,substance,2
+brugsmansia sanguinea,substance,2
+brunfelsia,drug_key_token;substance,1
+brunfelsia grandiflora,substance,2
+brunfeslia grandiflora schultessihew,substance,3
+bufotenin,dose_substance;drug_key;drug_key_token;substance,1
+bufotenine,substance,1
+buphrenorphine,substance,1
+buprenex,substance,1
+buprenophine,substance,1
+buprenoprphine,substance,1
+buprenorphine,dose_substance;drug_key;drug_key_token;substance,1
+buprion,substance,1
+bupriopion,substance,1
+bupronorphine,substance,1
+bupropion,dose_substance;substance,1
+bupropion sr,substance,2
+bupropion xr,substance,2
+buproprion,substance,1
+buspar,substance,1
+buspirone,dose_substance;drug_key;drug_key_token;substance,1
+butabital,substance,1
+butalbital,dose_substance;drug_key;drug_key_token;substance,1
+butane,substance,1
+butorphanol,dose_substance;drug_key;drug_key_token;substance,1
+butyl nitrite,substance,2
+butylone,substance,1
+butyrfentanyl,dose_substance;drug_key;drug_key_token;substance,1
+bzp,dose_substance;drug_key;drug_key_token;substance,1
+c roseus,substance,2
+caapi,drug_key_token,1
+cabrerana,drug_key_token,1
+cacahuaxochitl,dose_substance,1
+cacao,dose_substance;drug_key;drug_key_token;substance,1
+caclium,substance,1
+cacti,drug_key_token;substance,1
+cacti m geometrizans,drug_key,3
+cacti t pachanoi,substance,3
+cactus,substance,1
+caf ine,substance,2
+caffeine,dose_substance;drug_key;drug_key_token;substance,1
+caffiene,substance,1
+calamus,dose_substance;drug_key;drug_key_token;substance,1
+calamus americanis,substance,2
+calea,drug_key_token,1
+calea cacatechichi,substance,2
+calea zacatachichi,substance,2
+calea zacatechichi,dose_substance;drug_key;substance,2
+calea zacetechichi,substance,2
+calea zatechichi,substance,2
+canabis,substance,1
+canadensis,drug_key_token,1
+canarium,drug_key_token,1
+canarium luzonicum,dose_substance;drug_key;substance,2
+cannabbis,substance,1
+cannabidiol,dose_substance;drug_key;drug_key_token;substance,1
+cannabinoid,brief_or_slang;drug_key_token,1
+cannabinoids,dose_substance;substance,1
+cannabis,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+cannabis hash,substance,2
+cannabis sativa,substance,2
+cannabislike,drug_key_token,1
+cannais,substance,1
+capensis,drug_key_token,1
+caprisoprodol,substance,1
+capsaicin,dose_substance;drug_key;drug_key_token;substance,1
+capsicum,drug_key_token;substance,1
+carbamazepine,dose_substance;drug_key;drug_key_token;substance,1
+carbidopa,dose_substance;drug_key;drug_key_token;substance,1
+carbogen,dose_substance;drug_key;drug_key_token;substance,1
+carisoprodol,dose_substance;drug_key;drug_key_token;substance,1
+carisoprol,substance,1
+carnegiea,drug_key_token,1
+carnegiea gigantea,dose_substance;drug_key;substance,2
+casimiroa,drug_key_token,1
+casimiroa edulis,dose_substance;drug_key;substance,2
+catha,drug_key_token,1
+catha edulis,dose_substance;drug_key;substance,2
+catha edulus,substance,2
+catharanthus roseus,substance,2
+cathinone,dose_substance;drug_key;drug_key_token;substance,1
+cathus edulis,substance,2
+catnip,dose_substance;drug_key;drug_key_token;substance,1
+catuaba,dose_substance;drug_key;drug_key_token;substance,1
+cbd,substance,1
+cdp choline,substance,2
+celexa,substance,1
+cerebrolysin,dose_substance;substance,1
+cesamet,substance,1
+cetirizine,dose_substance;substance,1
+changa,dose_substance;drug_key;drug_key_token;substance,1
+chantix,substance,1
+chasteberries,substance,1
+chelidonium majus,substance,2
+chewing tobacco,substance,2
+chifir,substance,1
+chloral,drug_key_token,1
+chlordiazepoxide,dose_substance;substance,1
+chlorobutanol,dose_substance;drug_key;drug_key_token;substance,1
+chlorodifluoromethane,substance,1
+chloroethane,substance,1
+chloroform,dose_substance;drug_key;drug_key_token;substance,1
+chlorpheniramine,drug_key_token;substance,1
+chlorpromazine,dose_substance;drug_key;drug_key_token;substance,1
+choline,dose_substance;substance,1
+cider,substance,1
+cigar,substance,1
+cigarette,substance,1
+cigarettes,substance,1
+cinazepam,substance,1
+cinquefoil,substance,1
+cipralex,substance,1
+cipro,substance,1
+citalopram,dose_substance;drug_key;drug_key_token;substance,1
+citicoline,dose_substance;drug_key;drug_key_token;substance,1
+clenbuterol,dose_substance;drug_key;drug_key_token;substance,1
+clobazam,dose_substance;substance,1
+clomipramine,dose_substance,1
+clonazapam,substance,1
+clonazelam,substance,1
+clonazepam,dose_substance;substance,1
+clonazolam,dose_substance;substance,1
+clonezapam,substance,1
+clonezepam,substance,1
+clonidine,dose_substance;drug_key;drug_key_token;substance,1
+clonzepam,substance,1
+clopiramine,substance,1
+clorazepate,substance,1
+clotiazepam,dose_substance,1
+clozapine,dose_substance;drug_key;drug_key_token;substance,1
+coca,dose_substance;drug_key;drug_key_token;substance,1
+cocaine,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+codeine,dose_substance;drug_key;drug_key_token;substance,1
+codeine linctus,substance,2
+codeine phosphate,substance,2
+codiene,substance,1
+codiene paracetamol,substance,2
+coffee,dose_substance;substance,1
+coke,brief_or_slang;substance,1
+coleus,dose_substance;drug_key;drug_key_token;substance,1
+coleus blumei,substance,2
+coltsfoot,substance,1
+colubrina,drug_key_token,1
+coluracetam,dose_substance;drug_key;drug_key_token;substance,1
+computer duster,substance,2
+computer duster copmpressed air,substance,4
+concerta,substance,1
+concerta er,substance,2
+concerta xl,substance,2
+concerta xr,substance,2
+consta,substance,1
+controlled release,substance,2
+convolvulus arvensis,substance,2
+cordifolia,drug_key_token,1
+coricidin,substance,1
+corticosteroid,dose_substance;drug_key;drug_key_token,1
+corymbosa,drug_key_token,1
+coryphantha,drug_key_token,1
+coryphantha macromeris,dose_substance;drug_key;substance,2
+cosylan,substance,1
+cp 47,substance,2
+cp 47 497,dose_substance,3
+cp 47497,drug_key,2
+cp 55,substance,2
+cp 55 940,dose_substance,3
+cp 55940,drug_key,2
+crack,brief_or_slang;dose_substance;substance,1
+crack cocaine,substance,2
+cranial electrotherapy stimulation,dose_substance,3
+creatine,substance,1
+cyclazodone,dose_substance;drug_key;drug_key_token;substance,1
+cyclizine,dose_substance;drug_key;drug_key_token;substance,1
+cyclobenzaprine,dose_substance;drug_key;drug_key_token;substance,1
+cyclobenziprize,substance,1
+cylcobenzaprint,substance,1
+cymbalta,substance,1
+cytisus,drug_key_token,1
+cytisus scoparius,dose_substance;drug_key;substance,2
+d amphetamine,substance,2
+d cabrerana,substance,2
+d2pm,substance,1
+dabs,substance,1
+dagga,substance,1
+dalt,dose_substance;drug_key;drug_key_token;substance,1
+damania,substance,1
+damiana,dose_substance;drug_key;drug_key_token;substance,1
+darvocet,substance,1
+darvon,substance,1
+datara,substance,1
+datura,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+datura ceratocaula,substance,2
+datura ferox,substance,2
+datura inoxia,substance,2
+datura metel,substance,2
+datura stramonium,substance,2
+dck,substance,1
+deliriant,brief_or_slang,1
+delta 8 thc,dose_substance;substance,3
+demerol,substance,1
+deoxymethoxetamine,substance,1
+depakote,substance,1
+deprenyl,substance,1
+depressant,brief_or_slang,1
+deschloroetizolam,dose_substance;substance,1
+deschloroketamine,dose_substance;drug_key;drug_key_token;substance,1
+desfontainia,drug_key_token,1
+desfontainia spinosa,dose_substance;drug_key;substance,2
+desfontania spinosa,substance,2
+desloratadine,dose_substance,1
+desmanthus,drug_key_token,1
+desmanthus illinoensis,dose_substance;drug_key;substance,2
+desomorphine,dose_substance,1
+desoxyescaline,dose_substance;drug_key;drug_key_token;substance,1
+desoxymethyltestosterone,substance,1
+desoxyn,substance,1
+desoxypipradrol,dose_substance;drug_key;drug_key_token;substance,1
+desvenlafaxine,dose_substance;substance,1
+desyrel,substance,1
+det,dose_substance;drug_key;drug_key_token;substance,1
+detomidine,dose_substance;drug_key;drug_key_token;substance,1
+dexamethasone,dose_substance;drug_key;drug_key_token;substance,1
+dexamphetamine,substance,1
+dexedrine,substance,1
+dexies,substance,1
+dexmethylphenidate,dose_substance;substance,1
+dextamphetamine,substance,1
+dextro amphetamine,substance,2
+dextroamphetamine,substance,1
+dextromethorphan,substance,1
+dextromethorphan hbr,substance,2
+dextromethorphan polistirex,substance,2
+dhea,dose_substance;drug_key;drug_key_token;substance,1
+diazapam,substance,1
+diazepam,dose_substance;substance,1
+diclazepam,dose_substance;substance,1
+dicyclomine,substance,1
+didrex,substance,1
+diethyl ether,substance,2
+diflucan,substance,1
+difluoroethane,substance,1
+dihydrocodeine,dose_substance;substance,1
+dihydromorphine,substance,1
+dilantin,substance,1
+dilaudid,substance,1
+dilaudid hp inj,substance,3
+dimehydrinate,substance,1
+dimendyrinate,substance,1
+dimenheydrinate,substance,1
+dimenhydinate,substance,1
+dimenhydramine,substance,1
+dimenhydranate,substance,1
+dimenhydrimate,substance,1
+dimenhydrinate,dose_substance;drug_key;drug_key_token;substance,1
+dimethocaine,dose_substance;drug_key;drug_key_token;substance,1
+dioscorea,drug_key_token,1
+dioscorea dregeana,substance,2
+dipehnhydramine,substance,1
+diphendrinate,substance,1
+diphendydrinate,substance,1
+diphenhydramin,substance,1
+diphenhydramine,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+diphenhydrinate,substance,1
+diphenhyramine,substance,1
+diphenidene,substance,1
+diphenidine,dose_substance;drug_key;drug_key_token;substance,1
+diphenoxylate,dose_substance;drug_key;drug_key_token;substance,1
+diphenydramine,substance,1
+diphenyhdramine,substance,1
+diphenyl 2 pyrrolidinemethanol,dose_substance;substance,3
+diphenyl2pyrrolidinemethanol,drug_key;drug_key_token,1
+diplopterys,drug_key_token,1
+diplopterys cabrerana,dose_substance;drug_key;substance,2
+diploterys cabrerana,substance,2
+dipt,dose_substance;drug_key;drug_key_token;substance,1
+dissociative,brief_or_slang,1
+disulfiram,dose_substance;substance,1
+ditropan,substance,1
+divalproex,dose_substance;drug_key;drug_key_token;substance,1
+divinorum,drug_key_token,1
+dizocilpine,dose_substance;drug_key;drug_key_token;substance,1
+dl alpha methyltrypamine,substance,3
+dl phenylalanine,substance,2
+dlpa,substance,1
+dmaa,dose_substance;drug_key;drug_key_token;substance,1
+dmae,dose_substance;drug_key;drug_key_token;substance,1
+dmae h3,substance,2
+dmea,substance,1
+dmmda,dose_substance;drug_key;drug_key_token;substance,1
+dmso,substance,1
+dmt,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+dmt cannabis,substance,2
+dmxe,dose_substance;drug_key;drug_key_token;substance,1
+dob,dose_substance;drug_key;drug_key_token;substance,1
+doc,dose_substance;drug_key;drug_key_token;substance,1
+doet,dose_substance;drug_key;drug_key_token;substance,1
+dof,dose_substance;drug_key;drug_key_token;substance,1
+dohka,substance,1
+doi,dose_substance;drug_key;drug_key_token;substance,1
+doip,dose_substance;drug_key;drug_key_token;substance,1
+dom,dose_substance;drug_key;drug_key_token;substance,1
+donax,drug_key_token,1
+donepezil,dose_substance;drug_key;drug_key_token;substance,1
+dopr,dose_substance;drug_key;drug_key_token;substance,1
+dorken,substance,1
+doxepin,dose_substance;drug_key;drug_key_token;substance,1
+doxycycline,dose_substance;substance,1
+doxylamine,dose_substance;drug_key;drug_key_token;substance,1
+dpt,dose_substance;drug_key;drug_key_token;substance,1
+dpt freebase,substance,2
+dramamine,substance,1
+dramamine 2,substance,2
+dramamine ii,substance,2
+drixora,substance,1
+dronabinol,dose_substance;substance,1
+duboisia hopwoodii,substance,2
+duloxetine,dose_substance;drug_key;drug_key_token;substance,1
+duser,substance,1
+dust remover,substance,2
+duster,substance,1
+dxm,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+dxm freebase,substance,2
+dxm polistirex,substance,2
+dxo,dose_substance;drug_key;drug_key_token;substance,1
+dyphenhydramine,substance,1
+e cigarette,substance,2
+echinacea,dose_substance;substance,1
+ecstasy,brief_or_slang;drug_key_token;substance,1
+ecstatst,substance,1
+ectasy,substance,1
+ectasy thizz,substance,2
+edulis,drug_key_token,1
+effexor,substance,1
+effexor eq,substance,2
+effexor xr,substance,2
+eight ballz,substance,2
+eipla,dose_substance;drug_key;drug_key_token;substance,1
+elavil,substance,1
+elongata,drug_key_token,1
+empathogen,brief_or_slang,1
+endocet,substance,1
+entactogen,brief_or_slang,1
+entada,drug_key_token,1
+entada rheedi,substance,2
+entada rheedii,dose_substance;drug_key;substance,2
+ephedine,substance,1
+ephedra,drug_key_token;substance,1
+ephedra nevadensis,dose_substance;drug_key;substance,2
+ephedra sinica,dose_substance;drug_key;substance,2
+ephedra vulgaris,substance,2
+ephedrine,dose_substance;drug_key;drug_key_token;substance,1
+ephenidine,dose_substance;drug_key;drug_key_token;substance,1
+ept,dose_substance;drug_key;drug_key_token;substance,1
+ergoloid,drug_key_token,1
+ergoloid mesylates,dose_substance;drug_key,2
+erythrina,drug_key_token,1
+erythrina mulungu,dose_substance;drug_key;substance,2
+erythroxylum,drug_key_token,1
+erythroxylum coca,substance,2
+erythroxylum novogranatense,dose_substance;drug_key,2
+escaline,dose_substance;drug_key;drug_key_token;substance,1
+escitalapram,substance,1
+escitalopram,dose_substance;drug_key;drug_key_token;substance,1
+esctacy,substance,1
+esctasy,substance,1
+eskalith,substance,1
+esketamine,substance,1
+espresso,substance,1
+estradiol,dose_substance;drug_key;drug_key_token;substance,1
+eszopiclone,dose_substance;drug_key;drug_key_token;substance,1
+eszopliclone,substance,1
+et al,substance,2
+etaqualone,dose_substance;drug_key;drug_key_token;substance,1
+eth lad,dose_substance;substance,2
+ethanol,substance,1
+ethcathinone,substance,1
+ethchlorvynol,dose_substance;substance,1
+ether,dose_substance;drug_key;drug_key_token;substance,1
+ethers,substance,1
+ethlad,drug_key;drug_key_token,1
+ethoxymethyl,drug_key_token,1
+ethyl ether,substance,2
+ethylcathinone,dose_substance;drug_key;drug_key_token;substance,1
+ethylmorphine,dose_substance;drug_key;drug_key_token;substance,1
+ethylone,substance,1
+ethylphenidate,dose_substance;drug_key;drug_key_token;substance,1
+ethyphenidate,substance,1
+etilaam,substance,1
+etizolam,dose_substance;substance,1
+etizolam cannabis,substance,2
+etodesnitazene,dose_substance;drug_key;drug_key_token;substance,1
+everclear,substance,1
+fake alprazolam,substance,2
+fentanyl,dose_substance;substance,1
+fentenyl,substance,1
+field bindweed,substance,2
+fioricet,substance,1
+fiorinal,substance,1
+fladrafinil,substance,1
+flesh hook pulling,substance,3
+flexeril,substance,1
+flouxetine,substance,1
+flowing chi,substance,2
+flualprazolam,dose_substance;substance,1
+flubromazepam,dose_substance;substance,1
+flubromazolam,dose_substance;substance,1
+flubrotizolam,dose_substance;substance,1
+fluclotizolam,dose_substance,1
+fluconazole,substance,1
+flunitrazepam,dose_substance;substance,1
+flunitrazolam,dose_substance;drug_key;drug_key_token;substance,1
+fluorexetamine,dose_substance;substance,1
+fluorophenibut,dose_substance;drug_key;drug_key_token;substance,1
+fluoxentine,substance,1
+fluoxetine,dose_substance;substance,1
+fluoxetmine,substance,1
+fluoxtine,substance,1
+flupenthixol,substance,1
+flurazepam,dose_substance;substance,1
+flutoprazepam,dose_substance;substance,1
+fluvoxamine,dose_substance;substance,1
+fluvoxomine,substance,1
+flying saucer,substance,2
+flying saucers,substance,2
+focalin,substance,1
+following mdma,substance,2
+forane,substance,1
+foxy,substance,1
+foxy methoxy,substance,2
+frankincense,dose_substance;drug_key;drug_key_token;substance,1
+freebase,substance,1
+freebase cocaine,substance,2
+freon,substance,1
+furanylfentanyl,dose_substance;drug_key;drug_key_token;substance,1
+g spectabilis,dose_substance;substance,2
+gaba,dose_substance;drug_key;drug_key_token;substance,1
+gabapentin,dose_substance;drug_key;drug_key_token;substance,1
+gabepentin,substance,1
+gabitril,substance,1
+gabob,dose_substance;drug_key;drug_key_token;substance,1
+gaboxadol,dose_substance;drug_key;drug_key_token;substance,1
+galangal,dose_substance;drug_key;drug_key_token;substance,1
+galantamine,dose_substance;substance,1
+gamma crotonolactone,dose_substance,2
+gammacrotonolactone,drug_key;drug_key_token,1
+gasoline,substance,1
+gbh,substance,1
+gbl,dose_substance;drug_key;drug_key_token;substance,1
+gcl,substance,1
+geodon,substance,1
+geometrizans,drug_key_token,1
+ghb,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+ghv,dose_substance;drug_key;drug_key_token;substance,1
+gigantea,drug_key_token,1
+gingko biloba,substance,2
+ginkgo,drug_key_token,1
+ginkgo biloba,dose_substance;drug_key;substance,2
+ginko biloba,substance,2
+ginseng,dose_substance;drug_key;drug_key_token;substance,1
+glade air freshener,substance,3
+glade propellant,substance,2
+glaucine,dose_substance;drug_key;drug_key_token;substance,1
+glucosamine,substance,1
+glue,substance,1
+glutamine,substance,1
+gorilla dro,substance,2
+gotu,drug_key_token,1
+gotu kola,dose_substance;drug_key;substance,2
+gravol,substance,1
+guaifenesin,substance,1
+guanfacine,dose_substance;substance,1
+guarana,dose_substance;drug_key;drug_key_token;substance,1
+gvl,dose_substance;drug_key;drug_key_token;substance,1
+gymnopilus junonius,substance,2
+gymnopilus spectabilis,substance,2
+h b woodrose,dose_substance;substance,3
+halcion,substance,1
+haldol,substance,1
+haloperidol,dose_substance;drug_key;drug_key_token;substance,1
+haloperidol decanoate,substance,2
+halothane,dose_substance;drug_key;drug_key_token;substance,1
+harmala,drug_key_token;substance,1
+harmaline,dose_substance;substance,1
+harmine,dose_substance;substance,1
+hash,dose_substance;substance,1
+hashish,substance,1
+hb woodrose,drug_key;substance,2
+hbw,substance,1
+hdmp 28,dose_substance;substance,2
+hdmp28,drug_key;drug_key_token,1
+heavenly blues,substance,2
+heavenly soak,substance,2
+heimia,drug_key_token,1
+heimia myrtifolia,dose_substance;drug_key;substance,2
+heimia salicifolia,dose_substance;drug_key;substance,2
+hemia myrtifolia,substance,2
+henbane,substance,1
+herion,substance,1
+heroin,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+heroine,substance,1
+hexahydrocannabinol,dose_substance;substance,1
+homatropine,substance,1
+hops,dose_substance;drug_key;drug_key_token;substance,1
+hordenine,dose_substance;drug_key;drug_key_token;substance,1
+horny goat weed,substance,3
+hot17,drug_key;drug_key_token,1
+hot2,drug_key;drug_key_token,1
+hu 210,dose_substance;substance,2
+huasca,drug_key_token,1
+huperzine,dose_substance;drug_key;drug_key_token;substance,1
+hxe,dose_substance;substance,1
+hydergeine,substance,1
+hydergine,substance,1
+hydrangea,dose_substance;drug_key;drug_key_token;substance,1
+hydrcodone,substance,1
+hydrocodone,dose_substance;drug_key;drug_key_token;substance,1
+hydrocone,substance,1
+hydromet,substance,1
+hydromorphone,dose_substance;drug_key;drug_key_token;substance,1
+hydroxyzine,dose_substance;drug_key;drug_key_token;substance,1
+hydroxyzine pam 50 mg,substance,4
+hydroxyzine pamoate,substance,2
+hyoscamine,substance,1
+hyoscyamine,dose_substance;drug_key;drug_key_token,1
+hyoscyamus,drug_key_token,1
+hyoscyamus niger,dose_substance;drug_key;substance,2
+hyperizine,substance,1
+iap,dose_substance;drug_key;drug_key_token;substance,1
+iboga,drug_key_token;substance,1
+ibogaine,dose_substance;substance,1
+ibuprofen,dose_substance;substance,1
+idebenone,dose_substance,1
+ilex,drug_key_token,1
+ilex guayusa,dose_substance,2
+ilex paraguariensis,substance,2
+ilex vomitoria,dose_substance;drug_key;substance,2
+illinoensis,drug_key_token,1
+imipramine,substance,1
+imodium,substance,1
+imovane,substance,1
+inderal,substance,1
+inderal la,substance,2
+inebrians,drug_key_token,1
+inhalant,substance,1
+inhalants,dose_substance;drug_key;drug_key_token;substance,1
+inhalants acetone,substance,2
+inhalants butane,substance,2
+inhalants cleaning solvent,substance,3
+inhalants difluoroethane,substance,2
+inhalants duster,substance,2
+inhalants freon,substance,2
+inhalants gasoline,substance,2
+inhalants nitrites,drug_key,2
+inhalants propane,substance,2
+inhalants rubber cement,substance,3
+inhalants trichloroethylene,substance,2
+inhalents,substance,1
+innoxia,substance,1
+inositol,substance,1
+iododiphenhydramine,substance,1
+ipomoea purpurea,substance,2
+ipomoea tricolor,substance,2
+ipomoea violacea,substance,2
+isobutane,substance,1
+isobutyl nitrite,substance,2
+isoflurane,substance,1
+isophane insulin,substance,2
+isopropylphenidate,dose_substance;drug_key;drug_key_token;substance,1
+isoproscaline,dose_substance;drug_key;drug_key_token;substance,1
+isotretinoin,substance,1
+ivory wave,substance,2
+jah rush,substance,2
+jb 336,dose_substance;substance,2
+jhw 122,substance,2
+jimson weed,substance,2
+julibrissin,drug_key_token,1
+juniper,substance,1
+jwh,substance,1
+jwh 018,dose_substance;substance,2
+jwh 019,substance,2
+jwh 073,dose_substance;substance,2
+jwh 081,dose_substance;substance,2
+jwh 122,dose_substance;substance,2
+jwh 18,substance,2
+jwh 200,dose_substance;substance,2
+jwh 210,dose_substance;substance,2
+jwh 250,dose_substance;substance,2
+jwh018,substance,1
+k2 blonde,substance,2
+k2 mellow,substance,2
+k2 summit,substance,2
+kanna,substance,1
+kava,dose_substance;drug_key;drug_key_token;substance,1
+kava kava,substance,2
+kechari mudra,substance,2
+kept indoors,substance,2
+ketamin,substance,1
+ketamine,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+ketobemidone,dose_substance;substance,1
+ketoprofen,substance,1
+khat,substance,1
+killer gorilla,substance,2
+klonopin,brief_or_slang;substance,1
+kola,drug_key_token,1
+kratom,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+l canadensis,dose_substance;substance,2
+l dopa,dose_substance;substance,2
+l huperzine,substance,2
+l phenylalanine,substance,2
+l theanine,substance,2
+l tryptophan,dose_substance;substance,2
+l tyrosine,substance,2
+l virosa,dose_substance;substance,2
+lactuca,drug_key_token;substance,1
+lactuca l canadensis,drug_key,3
+lactuca l virosa,drug_key,3
+lactuca serriola,substance,2
+lactuca virosa,substance,2
+lagochilus,drug_key_token,1
+lagochilus inebrians,dose_substance;drug_key;substance,2
+lamictal,substance,1
+lamid,dose_substance;drug_key;drug_key_token;substance,1
+lamotrigine,dose_substance;drug_key;drug_key_token;substance,1
+lamotrogine,substance,1
+lavandula,drug_key_token;substance,1
+lavandula angustifolia,substance,2
+lecithen,substance,1
+lecithin,dose_substance;drug_key;drug_key_token;substance,1
+leonotis,drug_key_token,1
+leonotis leonorus,substance,2
+leonotis leonurus,dose_substance;drug_key;substance,2
+leonotis nepetaefolia,substance,2
+leonotis nepetifolia,dose_substance;drug_key;substance,2
+leonotis neptifolia,substance,2
+leonotus leonurus,substance,2
+leontis leonurus,substance,2
+leonurus,drug_key_token,1
+leonurus cardiaca,dose_substance;substance,2
+leonurus sibircus,substance,2
+leonurus sibiricus,dose_substance;drug_key;substance,2
+levana,substance,1
+levetiracetam,dose_substance,1
+levitra,substance,1
+levmetafetamine,substance,1
+levmetamfetamine,dose_substance;drug_key;drug_key_token;substance,1
+levofloxacin,dose_substance,1
+levomilnacipran,dose_substance,1
+levorphanol,drug_key;drug_key_token;substance,1
+levothyroxine,dose_substance;substance,1
+lexapro,substance,1
+librium,substance,1
+lidexamfetamine,substance,1
+lidocaine,dose_substance;drug_key;drug_key_token;substance,1
+linden,substance,1
+lion s mane,substance,3
+lion s tail,substance,3
+lipitor,substance,1
+liquor,substance,1
+lisdexamfetamine,dose_substance;drug_key;drug_key_token;substance,1
+lisdexamphetamine,substance,1
+lisinopril,substance,1
+lithium,dose_substance;substance,1
+lithium carbonate,substance,2
+lithium carbonate er,substance,3
+lithium orotate,substance,2
+lobelia,drug_key_token;substance,1
+lobelia inflata,substance,2
+lomotil,substance,1
+loperamide,dose_substance;drug_key;drug_key_token;substance,1
+loratadine,dose_substance;substance,1
+lorazapam,substance,1
+lorazepam,dose_substance;substance,1
+lorcaserin,dose_substance;drug_key;drug_key_token;substance,1
+loreazepam,substance,1
+lorezapam,substance,1
+lorezapem,substance,1
+lormetazepam,dose_substance;substance,1
+lortab,substance,1
+losartan,dose_substance;substance,1
+lotrel,substance,1
+lpg,substance,1
+lsa,dose_substance;drug_key;drug_key_token;substance,1
+lsd,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+lsd cannabis,substance,2
+lsm 755,substance,2
+lsm 775,dose_substance;substance,2
+lsm775,drug_key;drug_key_token,1
+lsz,dose_substance;drug_key;drug_key_token;substance,1
+lucida,drug_key_token,1
+lucidril,substance,1
+lunesta,substance,1
+lunestra,substance,1
+lupine,drug_key_token,1
+lupinus nootkatensis,substance,2
+lurasidone,dose_substance;substance,1
+luzonicum,drug_key_token,1
+lyrica,substance,1
+lysergamide,brief_or_slang,1
+lysozyme,substance,1
+m geometrizans,dose_substance;substance,2
+m hostilis,substance,2
+m ophthalmocentra,substance,2
+m tenuiflora,substance,2
+m tenuifloras,substance,2
+m tenuifloria,substance,2
+m tenuifloris,substance,2
+macromeris,drug_key_token,1
+madagascar periwinkle,substance,2
+maeng da,substance,2
+magnesium,dose_substance;substance,1
+mandrake,dose_substance;drug_key;drug_key_token;substance,1
+mansoa alliacea,dose_substance;substance,2
+maoi,substance,1
+maois,dose_substance;drug_key;drug_key_token;substance,1
+marezine,substance,1
+marihuanilla,substance,1
+marijuana,brief_or_slang;substance,1
+marinol,substance,1
+mario madness,substance,2
+martial arts,substance,2
+mary joy,substance,2
+mashed potatoes,substance,2
+mbdb,dose_substance;drug_key;drug_key_token;substance,1
+mcpp,dose_substance;substance,1
+mda,dose_substance;drug_key;drug_key_token;substance,1
+mdai,dose_substance;drug_key;drug_key_token;substance,1
+mde,dose_substance;drug_key;drug_key_token;substance,1
+mdea,substance,1
+mdec,substance,1
+mdma,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+mdma pma,substance,2
+mdmb chmica,dose_substance;substance,2
+mdoh,drug_key;drug_key_token;substance,1
+mdphp,dose_substance;drug_key;drug_key_token;substance,1
+mdpr,dose_substance;substance,1
+mdpt,dose_substance;drug_key;drug_key_token;substance,1
+mdpv,dose_substance;drug_key;drug_key_token;substance,1
+mdvp,substance,1
+meclinzine,substance,1
+meclizine,dose_substance;drug_key;drug_key_token;substance,1
+meclofenoxate,dose_substance,1
+meclonazepam,dose_substance;substance,1
+mefloquine,dose_substance;substance,1
+melatonin,dose_substance;drug_key;drug_key_token;substance,1
+melinis minutiflora,substance,2
+meloxicam,dose_substance,1
+memantine,dose_substance;drug_key;drug_key_token;substance,1
+meopp,dose_substance;drug_key;drug_key_token;substance,1
+meperedine,substance,1
+meperidine,dose_substance;substance,1
+mephdrone,substance,1
+mephedrone,substance,1
+mephentermine,dose_substance;substance,1
+meprobamate,dose_substance;drug_key;drug_key_token;substance,1
+meprozine,substance,1
+mescaline,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+mescaline hydrochloride,substance,2
+mescaline nbome,dose_substance;substance,2
+mescalinenbome,drug_key;drug_key_token,1
+meskalin,substance,1
+mesylates,drug_key_token,1
+metandienone,substance,1
+metaxalone,dose_substance;drug_key;drug_key_token;substance,1
+meth,brief_or_slang,1
+methadone,dose_substance;drug_key;drug_key_token;substance,1
+methallylescaline,dose_substance;drug_key;drug_key_token;substance,1
+methampetamine,substance,1
+methamphetamine,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+methamphetamines,substance,1
+methamphetimine,substance,1
+methamphetmine,substance,1
+methaphetamine,substance,1
+methaqualone,dose_substance;drug_key;drug_key_token;substance,1
+methcathinone,dose_substance;drug_key;drug_key_token;substance,1
+methedrine,substance,1
+methedrone,substance,1
+methiopropamine,dose_substance;drug_key;drug_key_token;substance,1
+methlyone,substance,1
+methlyphenidate,substance,1
+methocarbamol,dose_substance;drug_key;drug_key_token;substance,1
+methohexital,substance,1
+methotrimeprazine,dose_substance;drug_key;drug_key_token;substance,1
+methoxetamine,dose_substance;substance,1
+methoxetamine mxe,substance,2
+methoxetamine mxe buprenorphine phenazepam mirtazapine,substance,5
+methoxmetamine,dose_substance;substance,1
+methoxphenidine,dose_substance;substance,1
+methoxpropamine,dose_substance;substance,1
+methoxyketamine,dose_substance;substance,1
+methqualone,substance,1
+methyl j,substance,2
+methylliberine,dose_substance;substance,1
+methylmethaqualone,dose_substance;drug_key;drug_key_token;substance,1
+methylone,dose_substance;drug_key;drug_key_token;substance,1
+methylphenidate,dose_substance;drug_key;drug_key_token;substance,1
+metoclopramide,substance,1
+metonitazene,dose_substance;drug_key;drug_key_token;substance,1
+metoprolol,dose_substance;drug_key;drug_key_token;substance,1
+mexothetamine,substance,1
+mianserin,dose_substance;substance,1
+midazolam,dose_substance;substance,1
+midodrine,substance,1
+mimosa,drug_key_token,1
+mimosa hostilis,substance,2
+mimosa ophthalmocentra,dose_substance,2
+mimosa tenuiflora,dose_substance;substance,2
+mind wave,substance,2
+minitran,substance,1
+mipla,dose_substance;drug_key;drug_key_token;substance,1
+mipt,dose_substance;drug_key;drug_key_token;substance,1
+mirapex,substance,1
+mirtazapine,dose_substance;drug_key;drug_key_token;substance,1
+mirtazepine,substance,1
+mirtazipine,substance,1
+mitragynine,dose_substance;substance,1
+mmb chminaca,substance,2
+mmda,dose_substance;drug_key;drug_key_token;substance,1
+mmda 3a,dose_substance;substance,2
+mmda3a,drug_key;drug_key_token,1
+mn 001,substance,2
+moai,substance,1
+moclebemide,substance,1
+moclobemide,dose_substance;drug_key;drug_key_token;substance,1
+moclobomide,substance,1
+moclomebide,substance,1
+modafanil,substance,1
+modafinil,dose_substance;drug_key;drug_key_token;substance,1
+modalert,substance,1
+modanafil,substance,1
+modiodal,substance,1
+molly,brief_or_slang;substance,1
+monkshood,substance,1
+monnieri,drug_key_token,1
+monotropa,drug_key_token,1
+monotropa uniflora,dose_substance;drug_key;substance,2
+morhpine,substance,1
+morphine,dose_substance;drug_key;drug_key_token;substance,1
+morphine er,substance,2
+motrin,substance,1
+mpa,substance,1
+mpdv,substance,1
+mpt,dose_substance;drug_key;drug_key_token;substance,1
+msm,dose_substance,1
+mt 45,dose_substance;substance,2
+mt45,drug_key;drug_key_token,1
+mucle relaxant,substance,2
+mucuna,drug_key_token,1
+mucuna pruriens,dose_substance;drug_key;substance,2
+mugwort,dose_substance;drug_key;drug_key_token;substance,1
+muira puama,dose_substance;substance,2
+mulberry,dose_substance;drug_key;drug_key_token;substance,1
+mullein,dose_substance;drug_key;drug_key_token;substance,1
+mulungu,drug_key_token,1
+muricata,drug_key_token,1
+mushhrooms,substance,1
+mushroms,substance,1
+mushroom,brief_or_slang;substance,1
+mushrooms,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+mushrooms p cubensis,substance,3
+mushroooms,substance,1
+mxe,substance,1
+mxipr,dose_substance;drug_key;drug_key_token;substance,1
+mxp,substance,1
+mxpr,substance,1
+mycelium,substance,1
+myristica fragrans,substance,2
+myrrh,dose_substance;drug_key;drug_key_token;substance,1
+myrtifolia,drug_key_token,1
+n acetyl l tyrosine,substance,4
+n dimethyltryptamine,substance,2
+n dmt,substance,2
+n ethylhexedrone,dose_substance;substance,2
+n ethylpentedrone,dose_substance;substance,2
+n glauca,substance,2
+n odorata,substance,2
+n rustica,substance,2
+n trigonophylla,substance,2
+n20,substance,1
+n2o,substance,1
+nabilone,dose_substance;substance,1
+nac,substance,1
+nalaxone,substance,1
+nalbuphine,dose_substance;drug_key;drug_key_token;substance,1
+naloxene,substance,1
+naloxone,dose_substance;drug_key;drug_key_token;substance,1
+naltrexon,substance,1
+naltrexone,dose_substance;drug_key;drug_key_token;substance,1
+napellus,drug_key_token,1
+naphyrone,substance,1
+naproxen,dose_substance;drug_key;drug_key_token;substance,1
+naptha,substance,1
+napthylpyrovalerone,dose_substance;drug_key;drug_key_token;substance,1
+narcan,substance,1
+nboh,drug_key_token,1
+nbome,drug_key_token;substance,1
+nbomes,substance,1
+nefazodone,dose_substance;drug_key;drug_key_token;substance,1
+nelumbo nucifera,dose_substance;substance,2
+nembutal,substance,1
+nepetifolia,drug_key_token,1
+nethylhexedrone,drug_key;drug_key_token,1
+nethylpentedrone,drug_key;drug_key_token,1
+neurontin,substance,1
+neurotin,substance,1
+nevadensis,drug_key_token,1
+niacin,dose_substance;drug_key_token;substance,1
+nicocodeine,substance,1
+nicomorphine,substance,1
+nicotania glauca,substance,2
+nicotiana glauca,substance,2
+nicotiana rustica,substance,2
+nicotinamide,dose_substance,1
+nicotine,dose_substance;drug_key;drug_key_token;substance,1
+nifoxipam,substance,1
+niger,drug_key_token,1
+nightshade,dose_substance;substance,1
+nimetazepam,dose_substance;substance,1
+nitida,drug_key_token,1
+nitrates,substance,1
+nitrites,dose_substance;drug_key_token;substance,1
+nitrous,brief_or_slang;drug_key_token;substance,1
+noix de muscade,substance,3
+noopept,dose_substance;drug_key;drug_key_token;substance,1
+nootka,drug_key_token,1
+nootka lupine,dose_substance;drug_key;substance,2
+nootropics,substance,1
+nootropil,substance,1
+nor 19,substance,2
+norflex,substance,1
+norflurazepam,dose_substance;substance,1
+normison,substance,1
+nortriptyline,dose_substance;substance,1
+novel lysergamides,substance,2
+novogranatense,drug_key_token,1
+nozinan,substance,1
+nrg 1,substance,2
+nubain,substance,1
+nutmeg,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+nuvigil,substance,1
+nymphaea alba,dose_substance;substance,2
+nymphaea caerulaea,substance,2
+nymphaea caerulea,substance,2
+nymphaea nouchali,substance,2
+nymphea caerulea,substance,2
+o desmethyltramadol,dose_substance;substance,2
+o pce,substance,2
+ocycodone,substance,1
+odesmethyltramadol,drug_key;drug_key_token,1
+olanzapine,dose_substance;drug_key;drug_key_token;substance,1
+olanzipine,substance,1
+olmifon,substance,1
+ololiuqui,substance,1
+ondansetron,dose_substance;substance,1
+oolong,substance,1
+opana,substance,1
+opana er,substance,2
+opana ir,substance,2
+opiate,brief_or_slang,1
+opiates,dose_substance;drug_key;drug_key_token;substance,1
+opiates esp morphine,substance,3
+opiods,substance,1
+opioid,brief_or_slang;substance,1
+opioids,dose_substance;drug_key;drug_key_token;substance,1
+opium,brief_or_slang;dose_substance;substance,1
+opium poppies,substance,2
+opium poppy,substance,2
+opium poppy pod,substance,3
+orphenadrine,substance,1
+oxazepam,dose_substance;substance,1
+oxcarbazepine,dose_substance;substance,1
+oxiracetam,dose_substance;drug_key;drug_key_token;substance,1
+oxycodon,substance,1
+oxycodone,dose_substance;substance,1
+oxycodone ir,substance,2
+oxycontin,substance,1
+oxydocone,substance,1
+oxymorphone,dose_substance;substance,1
+oxytocin,dose_substance;drug_key;drug_key_token;substance,1
+p aquatica,substance,2
+p arcana,substance,2
+p arundinacea,substance,2
+p atlantis,dose_substance;substance,2
+p azurescens,dose_substance;substance,2
+p baeocystis,substance,2
+p canadensis,substance,2
+p cubenesis,substance,2
+p cubensis,dose_substance;substance,2
+p cyanescens,dose_substance;substance,2
+p cyanofriscosa,substance,2
+p galindoi,substance,2
+p incarnata,substance,2
+p lanata,substance,2
+p mexicana,dose_substance;substance,2
+p ovoideocystidiata,substance,2
+p pelliculosa,substance,2
+p semilanceata,dose_substance;substance,2
+p somniferum,substance,2
+p subaeruginosa,dose_substance;substance,2
+p tampanensis,dose_substance;substance,2
+p viridis,substance,2
+p weilii,dose_substance;substance,2
+p zapotecorum,substance,2
+paliperidone,dose_substance,1
+pamelor,substance,1
+panaeolus cyanescens,dose_substance;substance,2
+panaeolus subbalteatus,substance,2
+panax ginseng,substance,2
+paper cement,substance,2
+parafluorophenylpiperazine,substance,1
+paraxtine,substance,1
+parexotine,substance,1
+paroxentine,substance,1
+paroxetine,dose_substance;drug_key;drug_key_token;substance,1
+passiflora incarnata,substance,2
+passionflower,substance,1
+paxil,substance,1
+paxil cr,substance,2
+paxlovid,substance,1
+pb 22,substance,2
+pce,dose_substance;drug_key;drug_key_token;substance,1
+pcp,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+pcp dipped cigarette,substance,3
+pcyp,substance,1
+pearly gates,substance,2
+pedicularis,drug_key_token,1
+pedicularis densiflora,substance,2
+pedicularis groenlandicum,substance,2
+pedicularis procera,substance,2
+peganum harmala,substance,2
+penis envy,substance,2
+pennyroyal,dose_substance;drug_key;drug_key_token;substance,1
+pentazocine,dose_substance;drug_key;drug_key_token;substance,1
+pentedrone,dose_substance;drug_key;drug_key_token;substance,1
+pentobarbital,dose_substance;substance,1
+pentylone,dose_substance;drug_key;drug_key_token;substance,1
+perazine,dose_substance,1
+percocet,substance,1
+percodan,substance,1
+percoset,substance,1
+peregrina,drug_key_token;substance,1
+perindopril,substance,1
+periwinkle,dose_substance;drug_key;drug_key_token;substance,1
+pernod,substance,1
+perocet,substance,1
+perphenazine,substance,1
+peruviaus,substance,1
+petroleum,drug_key_token,1
+petroleum ether,dose_substance;drug_key;substance,2
+petunia,dose_substance;drug_key;drug_key_token;substance,1
+peyote,brief_or_slang;dose_substance;substance,1
+pfpp,dose_substance;substance,1
+phalaris,drug_key_token,1
+phalaris arundinacea,substance,2
+pharmaceuticals,dose_substance;drug_key;drug_key_token;substance,1
+pharmahuasca,dose_substance;substance,1
+pharms,substance,1
+phenazapam,substance,1
+phenazepam,dose_substance;substance,1
+phendimetrazine,dose_substance;drug_key;drug_key_token;substance,1
+phenelzine,dose_substance;drug_key;drug_key_token;substance,1
+phenergan,substance,1
+phenethylamine,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+phenethylamines,drug_key;drug_key_token;substance,1
+phenibut,dose_substance;drug_key;drug_key_token;substance,1
+phenobarbital,dose_substance;substance,1
+phentermine,dose_substance;drug_key;drug_key_token;substance,1
+phentoin,substance,1
+phenylalanine,dose_substance;substance,1
+phenylephrine,dose_substance;drug_key;drug_key_token;substance,1
+phenylethylamine,substance,1
+phenylpiracetam,dose_substance;drug_key;drug_key_token;substance,1
+phenylpropanolamine,substance,1
+phenythylamine,substance,1
+phenytoin,dose_substance;drug_key;drug_key_token;substance,1
+phosphatidylserine,dose_substance;substance,1
+php,substance,1
+phyllomedusa bicolor,dose_substance,2
+picamilon,dose_substance;drug_key;drug_key_token;substance,1
+picralima,drug_key_token,1
+picralima nitida,dose_substance;drug_key;substance,2
+pimozide,substance,1
+pineapple x spice,substance,3
+pinoline,dose_substance;drug_key;drug_key_token;substance,1
+piperazine,substance,1
+piperazines,dose_substance;drug_key;drug_key_token;substance,1
+piperazines bzp tfmpp,substance,3
+piperzines,substance,1
+pipt,dose_substance;drug_key;drug_key_token;substance,1
+piracetam,dose_substance;drug_key;drug_key_token;substance,1
+pituri,dose_substance;drug_key;drug_key_token;substance,1
+placidyl,substance,1
+plantman s,substance,2
+plumules,substance,1
+pma,dose_substance;drug_key;drug_key_token;substance,1
+pmea,dose_substance;drug_key;drug_key_token;substance,1
+pmma,dose_substance;drug_key;drug_key_token;substance,1
+polistirex,substance,1
+polystirex,substance,1
+poppers,substance,1
+poppies,drug_key_token;substance,1
+poppy,substance,1
+post tramadol urine,substance,3
+pramipexole,dose_substance;substance,1
+pramiracetam,dose_substance;drug_key;drug_key_token;substance,1
+pramiracitam,substance,1
+pranayama,substance,1
+prazosin,dose_substance;drug_key;drug_key_token;substance,1
+pre loaders,substance,2
+prednisone,dose_substance;substance,1
+pregabalin,dose_substance;drug_key;drug_key_token;substance,1
+pregalin,substance,1
+pregbalin,substance,1
+prickly poppy,substance,2
+primdordia,substance,1
+prl 8 53,dose_substance;substance,3
+prl853,drug_key;drug_key_token,1
+procaine,dose_substance;drug_key;drug_key_token;substance,1
+procyclidine,dose_substance;drug_key;drug_key_token;substance,1
+prolintane,dose_substance,1
+promethazine,dose_substance;drug_key;drug_key_token;substance,1
+promethazine codeine,substance,2
+propanalol,substance,1
+propane,substance,1
+propanolol,substance,1
+propofol,dose_substance;drug_key;drug_key_token;substance,1
+propoxphene,substance,1
+propoxyphene,dose_substance;drug_key;drug_key_token;substance,1
+propranolol,dose_substance;substance,1
+proproxyphene,substance,1
+propylhexadrine,substance,1
+propylhexdrine,substance,1
+propylhexedrine,dose_substance;drug_key;drug_key_token;substance,1
+proscaline,dose_substance;substance,1
+protease,substance,1
+provigil,substance,1
+prozac,substance,1
+pruriens,drug_key_token,1
+pseudoephedrine,dose_substance;drug_key;drug_key_token;substance,1
+pseudophedrine,substance,1
+psilocin,dose_substance;drug_key;drug_key_token;substance,1
+psilocybe cubensis,substance,2
+psilocybe cyanescens,substance,2
+psilocybe mexicana,substance,2
+psilocybe semilanceata,substance,2
+psilocybin,brief_or_slang;dose_substance;drug_key;drug_key_token;substance,1
+psilocybin mushrooms,substance,2
+psychedelic,brief_or_slang,1
+psychedelics,substance,1
+psychotria,drug_key_token,1
+psychotria viridis,dose_substance;drug_key;substance,2
+pyrazolam,dose_substance;substance,1
+pyridoxine,substance,1
+pysilocybin,substance,1
+quentiapine,substance,1
+questiapine,substance,1
+quetaiphe,substance,1
+quetiapine,dose_substance;drug_key;drug_key_token;substance,1
+quietiapine,substance,1
+rasagiline,substance,1
+rcs 4,substance,2
+reboxetine,dose_substance;drug_key;drug_key_token;substance,1
+remeron,substance,1
+renewtrient,substance,1
+resperidone,substance,1
+restoril,substance,1
+revitalize fizz,substance,2
+rheedii,drug_key_token,1
+rhodiola,drug_key_token,1
+rhodiola rosea,dose_substance;drug_key;substance,2
+ricky bobby,substance,2
+risperdal,substance,1
+risperdol,substance,1
+risperdone,substance,1
+risperidone,dose_substance;drug_key;drug_key_token;substance,1
+rispseridone,substance,1
+ritalin,substance,1
+rivea,substance,1
+rivea corymbosa,substance,2
+rivea corymbrosa,substance,2
+rivotril,substance,1
+roast beef,substance,2
+robaxin,substance,1
+robitussin,substance,1
+robitussin cough,substance,2
+robotussin,substance,1
+robusta,drug_key_token,1
+rohypnol,substance,1
+rosea,drug_key_token,1
+roxicet,substance,1
+roxicodone,substance,1
+rubber cement,substance,2
+rum,substance,1
+rustica,substance,1
+s divinorum,substance,2
+s ketamine,dose_substance;substance,2
+sage,substance,1
+sakae,drug_key_token,1
+salicifolia,drug_key_token,1
+saliva divinorum,substance,2
+salivia divinorum,substance,2
+sally divinorum,substance,2
+salva divinorum,substance,2
+salvia,brief_or_slang;drug_key_token;substance,1
+salvia 35x,substance,2
+salvia alcohol,substance,2
+salvia apiana,dose_substance;substance,2
+salvia d,substance,2
+salvia dinivorum,substance,2
+salvia divinoran,substance,2
+salvia divinorium,substance,2
+salvia divinorum,dose_substance;drug_key;substance,2
+salvia divinorum 20x,substance,3
+salvia divinorum 5x,substance,3
+salvia divinourm,substance,2
+salvia divinroum,substance,2
+salvia divonorum,substance,2
+salvia officinalis,dose_substance;substance,2
+salvia sclarea,dose_substance;substance,2
+salvia splendens,dose_substance;substance,2
+salvinorin,drug_key_token;substance,1
+salvinorin b ethoxymethyl ether,dose_substance;drug_key;substance,4
+san pedro,substance,2
+san pedro cactus,substance,3
+sass,substance,1
+sassafras,dose_substance;drug_key;drug_key_token;substance,1
+sassafrass,substance,1
+sativah,substance,1
+savia divinorum,substance,2
+savlia divinorum,substance,2
+sceletium,drug_key_token,1
+sceletium tortuosum,dose_substance;drug_key;substance,2
+sceletium toruosum,substance,2
+scleroti,substance,1
+sclerotia,substance,1
+sclerotium,substance,1
+scooby snax potpourri,substance,3
+scopalamine,substance,1
+scoparius,drug_key_token,1
+scopolamine,dose_substance;drug_key;drug_key_token;substance,1
+scotch broom,substance,2
+scotch guard,substance,2
+scullcap,substance,1
+scutellaria lateriflora,substance,2
+secobarbital,dose_substance;substance,1
+seconal,substance,1
+secundiflora,drug_key_token,1
+selegeline,dose_substance;drug_key;drug_key_token;substance,1
+selegiline,substance,1
+sencha,substance,1
+serenity now,substance,2
+seroquel,substance,1
+seroquell,substance,1
+seroxat,substance,1
+seroxat paroxetine,substance,2
+sertaline,substance,1
+sertraline,dose_substance;substance,1
+serzone,substance,1
+setraline,substance,1
+sevoflurane,substance,1
+shisha,substance,1
+shroom,brief_or_slang,1
+shrooms,brief_or_slang,1
+shwag,substance,1
+sibiricus,drug_key_token,1
+sida,drug_key_token,1
+sida cordifolia,dose_substance;drug_key;substance,2
+sideritis syriaca,substance,2
+sildenafil,dose_substance;substance,1
+silene,drug_key_token,1
+silene capensis,dose_substance;drug_key;substance,2
+sinica,drug_key_token,1
+sinichuichi,substance,1
+sinicuichi,substance,1
+skelaxin,substance,1
+skullcap,dose_substance;drug_key;drug_key_token;substance,1
+slappa,substance,1
+smarts,dose_substance;drug_key;drug_key_token;substance,1
+smiley dog,substance,2
+snuff,substance,1
+solandra,substance,1
+solvents,substance,1
+soma,substance,1
+sominex,substance,1
+sonata,substance,1
+sophora,drug_key_token,1
+sophora secundiflora,dose_substance;drug_key;substance,2
+sparkle e,substance,2
+spice,substance,1
+spice 99,substance,2
+spice max,substance,2
+spike99,substance,1
+spinosa,drug_key_token,1
+spiritual wind,substance,2
+spironolactone,substance,1
+ssri,substance,1
+ssris,dose_substance;substance,1
+stadol,substance,1
+stain remover,substance,2
+stamens,substance,1
+stanozolol,substance,1
+starter fluid,substance,2
+steroid,substance,1
+steroids,drug_key_token;substance,1
+stilnoct,substance,1
+stilnox,substance,1
+stimulant,brief_or_slang,1
+stimulants,dose_substance;drug_key;drug_key_token;substance,1
+stipa,drug_key_token,1
+stipa robusta,dose_substance;drug_key;substance,2
+strattera,substance,1
+stropheria cubensis,substance,2
+sts 135,substance,2
+sublocade,substance,1
+suboxone,substance,1
+substitol,substance,1
+subutex,substance,1
+sulbutiamine,dose_substance;substance,1
+sumatriptan,dose_substance;drug_key;drug_key_token;substance,1
+sustained release,substance,2
+synephrine,substance,1
+synthacaine,substance,1
+syrian rue,dose_substance;substance,2
+t bridgesii,dose_substance;substance,2
+t cuzcoensis,substance,2
+t grandiflorus,substance,2
+t macrogonus,substance,2
+t pachanoi,dose_substance;substance,2
+t peruvianus,dose_substance;substance,2
+t terscheckii,dose_substance;substance,2
+t tersheckii,substance,2
+tabernaemontana sananho,substance,2
+tabernaemontana undulata,dose_substance;substance,2
+tabernanthe iboga,dose_substance;substance,2
+tabernathe iboga,substance,2
+tadalafil,dose_substance;substance,1
+tagetes,drug_key_token,1
+tagetes lucida,dose_substance;drug_key;substance,2
+tai chi,substance,2
+tamoxifen,substance,1
+tamsulosin,substance,1
+tansy,substance,1
+tapentadol,dose_substance;drug_key;drug_key_token;substance,1
+taurine,substance,1
+tcb 2,dose_substance;substance,2
+tcb2,drug_key;drug_key_token,1
+telazol,substance,1
+temazepam,dose_substance;substance,1
+temezepam,substance,1
+temgesic,substance,1
+tenormin,substance,1
+tequila,substance,1
+testosterone,dose_substance;drug_key;drug_key_token;substance,1
+testosterone cypionate,substance,2
+testosterone enanthate,substance,2
+testosterone propionate,substance,2
+tetrahydroharmine,dose_substance;substance,1
+tfmpp,dose_substance;substance,1
+thc,substance,1
+theanine,dose_substance;drug_key;drug_key_token;substance,1
+theobroma cacao,substance,2
+thioridazine,dose_substance,1
+thj 018,dose_substance;substance,2
+thorazine,substance,1
+thuja occidentalis,substance,2
+thujone,dose_substance;drug_key;drug_key_token;substance,1
+tiagabine,dose_substance;substance,1
+tianeptine,dose_substance;substance,1
+tianeptine sodium,substance,2
+tiletamine,dose_substance;substance,1
+tilidine,dose_substance;substance,1
+tirzepatide,substance,1
+tizanidine,dose_substance;drug_key;drug_key_token;substance,1
+tma,dose_substance;drug_key;drug_key_token;substance,1
+tma 2,dose_substance;substance,2
+tma 6,dose_substance;substance,2
+tma2,drug_key;drug_key_token,1
+tma6,drug_key;drug_key_token,1
+toad venom,dose_substance;substance,2
+tobacco,dose_substance;drug_key;drug_key_token;substance,1
+tobacco cigarettes,substance,2
+tobacco snuff,substance,2
+tobacoo,substance,1
+toluene,substance,1
+topamax,substance,1
+topiramate,dose_substance;substance,1
+topomax,substance,1
+torbutrol,substance,1
+tortuosum,drug_key_token,1
+tramacet,substance,1
+tramado,substance,1
+tramadol,dose_substance;substance,1
+trans 4 methylaminorex,substance,3
+trans dichloroethylene,substance,2
+tranylcypromine,dose_substance;substance,1
+trazadone,substance,1
+trazedone,substance,1
+trazodone,dose_substance;drug_key;drug_key_token;substance,1
+tree datura,substance,2
+tree tobacco,substance,2
+triazolam,dose_substance;substance,1
+trichocereus bridgesii,substance,2
+tricolor,substance,1
+tridural,substance,1
+trihexyphenidyl,dose_substance;drug_key;drug_key_token;substance,1
+tripelennamine,dose_substance;substance,1
+triprolidine,dose_substance;substance,1
+trodon,substance,1
+tropane,drug_key_token,1
+tropical effect,substance,2
+truffle,substance,1
+truffles,substance,1
+tryptamine,brief_or_slang,1
+tryptizol,substance,1
+tryptophan,dose_substance;drug_key;drug_key_token;substance,1
+trytophan,substance,1
+turbina,drug_key_token,1
+turbina corymbosa,dose_substance;drug_key;substance,2
+turnera diffusa,substance,2
+tylenol 2,substance,2
+tylenol 3,substance,2
+tylenol 4,substance,2
+tylenol iii,substance,2
+tyrosine,dose_substance;drug_key;drug_key_token;substance,1
+u 47700,dose_substance;substance,2
+ultracet,substance,1
+ultram,substance,1
+uniflora,drug_key_token,1
+unisom,substance,1
+ur 144,dose_substance;substance,2
+uridine,substance,1
+ursi,drug_key_token,1
+uva,drug_key_token,1
+uva ursi,dose_substance;drug_key;substance,2
+v africana,substance,2
+v elongata,substance,2
+valerian,dose_substance;drug_key;drug_key_token;substance,1
+valium,brief_or_slang;substance,1
+valproate,dose_substance;substance,1
+valproic acid,dose_substance;substance,2
+vardenafil,dose_substance;drug_key;drug_key_token;substance,1
+varenicline,dose_substance;drug_key;drug_key_token;substance,1
+vasopressin,dose_substance;substance,1
+vector shot,substance,2
+venflaxine,substance,1
+venlafaxine,dose_substance;drug_key;drug_key_token;substance,1
+venlaxafine,substance,1
+venlfaxine,substance,1
+ventolin,substance,1
+vervain,dose_substance;drug_key;drug_key_token;substance,1
+viagra,substance,1
+vicks,substance,1
+vicks inhalants,substance,2
+vicoden,substance,1
+vicodin,substance,1
+vicoprofen,substance,1
+vilca,substance,1
+vinpocetine,dose_substance;drug_key;drug_key_token;substance,1
+vinpotecine,substance,1
+viridis,drug_key_token,1
+virola,drug_key_token;substance,1
+virola elongata,dose_substance;drug_key;substance,2
+virola theidora,substance,2
+virola theiodora,substance,2
+virosa,drug_key_token,1
+vistaril,substance,1
+vivarin,substance,1
+voacanaga africana,substance,2
+voacanga,drug_key_token,1
+voacanga africana,dose_substance;drug_key;substance,2
+voaconga,substance,1
+vodka,brief_or_slang;substance,1
+vomitoria,drug_key_token,1
+vortioxetine,dose_substance;substance,1
+vyvanse,substance,1
+weed,brief_or_slang;substance,1
+wellbutrin,substance,1
+wellbutrin sr,substance,2
+wellbutrin xl,substance,2
+whippets,substance,1
+whiskey,brief_or_slang;substance,1
+whisky,substance,1
+wine,brief_or_slang;substance,1
+woodrose,drug_key_token,1
+wormwood,dose_substance;drug_key;drug_key_token;substance,1
+xanax,brief_or_slang;substance,1
+xenadrine,substance,1
+xenon,dose_substance;drug_key;drug_key_token;substance,1
+xenon gas,substance,2
+xlr 11,dose_substance;substance,2
+xlr 111,substance,2
+xylazine,dose_substance;drug_key;drug_key_token;substance,1
+xyrem,substance,1
+yarrow,dose_substance;drug_key;drug_key_token;substance,1
+yerba,drug_key_token,1
+yerba santa,substance,2
+yohimbe,dose_substance;drug_key;drug_key_token;substance,1
+yohimbine,dose_substance;drug_key;drug_key_token;substance,1
+yombine,substance,1
+yopo,substance,1
+zacatechichi,drug_key_token,1
+zaleplon,dose_substance;drug_key;drug_key_token;substance,1
+zanaflex,substance,1
+ziprasidone,dose_substance;drug_key;drug_key_token;substance,1
+zispin soltab,substance,2
+zofran,substance,1
+zolazepam,dose_substance;substance,1
+zoldipem,substance,1
+zoloft,substance,1
+zolpedim,substance,1
+zolpidem,dose_substance;drug_key;drug_key_token;substance,1
+zopiclone,dose_substance;drug_key;drug_key_token;substance,1
+zopidem,substance,1
+zuclopenthixol,substance,1
+zyban,substance,1
+zydol,substance,1
+zyprexa,substance,1
+zyrem,substance,1
+zyvox,substance,1

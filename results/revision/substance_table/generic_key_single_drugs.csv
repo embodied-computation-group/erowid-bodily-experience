@@ -1,0 +1,30 @@
+drug_key,drug_class,single_drug_label,n_corpus,n_analysis_ready,n_topic_population
+Arylcyclohexylamines,Dissociative,multiple or unspecified,186,185,144
+Arylcyclohexylamines,Dissociative,methoxetamine,105,104,78
+Arylcyclohexylamines,Dissociative,pcp,50,50,39
+Arylcyclohexylamines,Dissociative,methoxphenidine,10,10,6
+Arylcyclohexylamines,Dissociative,cannabis,5,5,4
+Arylcyclohexylamines,Dissociative,fluorexetamine,3,3,2
+Arylcyclohexylamines,Dissociative,dxm,1,1,0
+Arylcyclohexylamines,Dissociative,mdma,1,1,1
+Arylcyclohexylamines,Dissociative,methoxmetamine,1,1,1
+Arylcyclohexylamines,Dissociative,methoxpropamine,1,1,1
+Arylcyclohexylamines,Dissociative,various,1,1,1
+Cannabinoid_Receptor_Agonists,Cannabinoid,spice-like smoking blends,143,143,116
+Cannabinoid_Receptor_Agonists,Cannabinoid,multiple or unspecified,93,92,78
+Cannabinoid_Receptor_Agonists,Cannabinoid,jwh-018,73,73,59
+Cannabinoid_Receptor_Agonists,Cannabinoid,dronabinol,17,16,10
+Cannabinoid_Receptor_Agonists,Cannabinoid,jwh-122,5,5,3
+Cannabinoid_Receptor_Agonists,Cannabinoid,jwh-250,5,5,3
+Cannabinoid_Receptor_Agonists,Cannabinoid,cannabinoid receptor agonists,4,4,3
+Cannabinoid_Receptor_Agonists,Cannabinoid,delta-8-thc,4,4,3
+Cannabinoid_Receptor_Agonists,Cannabinoid,jwh-073,3,3,2
+Cannabinoid_Receptor_Agonists,Cannabinoid,jwh-210,2,2,2
+Cannabinoid_Receptor_Agonists,Cannabinoid,nabilone,2,1,0
+Cannabinoid_Receptor_Agonists,Cannabinoid,ur-144,2,2,2
+Cannabinoid_Receptor_Agonists,Cannabinoid,5f-akb48,1,1,1
+Cannabinoid_Receptor_Agonists,Cannabinoid,cannabinoids,1,1,1
+Cannabinoid_Receptor_Agonists,Cannabinoid,dxm,1,1,1
+Cannabinoid_Receptor_Agonists,Cannabinoid,jwh-200,1,1,1
+Cannabinoid_Receptor_Agonists,Cannabinoid,mdmb-chmica,1,1,1
+Cannabinoid_Receptor_Agonists,Cannabinoid,xlr-11,1,1,1

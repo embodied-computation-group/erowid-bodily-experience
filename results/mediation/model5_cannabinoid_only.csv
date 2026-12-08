@@ -1,0 +1,7 @@
+"label","est","se","ci.lower","ci.upper","pvalue","ci_type","model","n","lhs","op","rhs","group","n_boot"
+"a",0.205734151192465,0.0145238513307675,0.177975477820435,0.234789636245635,0,"bootstrap_percentile","5_cannabinoid_only_probit",1345,"anxiety","~","cardiac","",1000
+"c",0.204323547246514,0.0514156991212966,0.123421164589592,0.332098656347242,7.06896597642004e-05,"bootstrap_percentile","5_cannabinoid_only_probit",1345,"difficult","~","cardiac","",1000
+"b",0.853675905418109,0.017922294231506,0.820429775666734,0.891615356760511,0,"bootstrap_percentile","5_cannabinoid_only_probit",1345,"difficult","~","anxiety","",1000
+"indirect",0.175630287794654,0.0126246002563306,0.151251658471963,0.201762307794421,0,"bootstrap_percentile","5_cannabinoid_only_probit",1345,"indirect",":=","a*b","",1000
+"total",0.379953835041168,0.0576530231576857,0.290394493075573,0.519458251618039,4.38777902900256e-11,"bootstrap_percentile","5_cannabinoid_only_probit",1345,"total",":=","c+a*b","",1000
+"prop_mediated",0.462241124045042,0.0543280068342036,0.35690352887145,0.57262160080743,0,"bootstrap_percentile","5_cannabinoid_only_probit",1345,"prop_mediated",":=","a*b/(c+a*b)","",1000

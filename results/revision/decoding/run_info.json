@@ -1,0 +1,13 @@
+{
+  "command": ".venv/Scripts/python.exe src/analysis/revision/decoding_variants.py",
+  "selection": "training-set 5-fold CV macro-F1 (estimator within set, then set); test set evaluated once per variant",
+  "test_size": 0.2,
+  "n_cv_folds": 5,
+  "random_state": 42,
+  "min_domain_sentences": 1,
+  "min_class_size": 300,
+  "vocabulary_size": 2112,
+  "sentences_eight_class": 153852,
+  "sentences_removed": 15223,
+  "elapsed_seconds": 119.0
+}

@@ -1,0 +1,61 @@
+{
+  "raw_224": {
+    "path": "results/topic_analysis/pos-repr/topic_model",
+    "files": [
+      "config.json",
+      "ctfidf.safetensors",
+      "ctfidf_config.json",
+      "topic_embeddings.safetensors",
+      "topics.json"
+    ],
+    "umap_model_type": "bertopic.dimensionality._base.BaseDimensionalityReduction",
+    "hdbscan_model_type": "bertopic.cluster._base.BaseCluster",
+    "has_fitted_umap": false,
+    "has_fitted_hdbscan": false,
+    "has_hdbscan_prediction_data": false,
+    "n_topic_embeddings": 225,
+    "topic_embedding_dim": 2560
+  },
+  "reduced_169": {
+    "path": "results/topic_analysis/pos-repr/llm_reduced/topic_model",
+    "files": [
+      "config.json",
+      "ctfidf.safetensors",
+      "ctfidf_config.json",
+      "topic_embeddings.safetensors",
+      "topics.json"
+    ],
+    "umap_model_type": "bertopic.dimensionality._base.BaseDimensionalityReduction",
+    "hdbscan_model_type": "bertopic.cluster._base.BaseCluster",
+    "has_fitted_umap": false,
+    "has_fitted_hdbscan": false,
+    "has_hdbscan_prediction_data": false,
+    "n_topic_embeddings": 170,
+    "topic_embedding_dim": 2560
+  },
+  "pickled_objects_on_disk": [
+    "data/archive/pilot_processed/classifier.pkl",
+    "data/archive/pilot_processed/llm_labels_v2.pkl",
+    "data/archive/pilot_processed/seed_embeddings.pkl",
+    "data/processed/classifier.pkl",
+    "data/processed/classifier_qwen35.pkl"
+  ],
+  "hdbscan_umap_transform_possible": false,
+  "centroid_rule_diagnostic_mainline": {
+    "n_sentences": 202031,
+    "outlier_rate_hdbscan": 0.45989971836005367,
+    "outlier_rate_centroid": 0.009602486747083368,
+    "hdbscan_outliers_kept_outlier_by_centroid": 0.01874852013690079,
+    "raw_topic_agreement_on_hdbscan_assigned": 0.8353602096831841,
+    "domain_agreement_on_hdbscan_assigned": 0.8947093486807739,
+    "domain_agreement_where_both_assign": 0.8963358091792983,
+    "class_profile_max_abs_diff_pp": 6.163019631604596,
+    "class_profile_mean_abs_diff_pp": 1.5916174817698874,
+    "class_profile_corr": 0.8607564052860995,
+    "dev_pooled_corr": 0.9152495242184476,
+    "dev_pooled_sign_agreement_all80": 0.9125,
+    "dev_pooled_sign_agreement_absdev_ge_1pp": 1.0,
+    "n_cells_absdev_ge_1pp": 47
+  },
+  "verdict": "HDBSCAN/UMAP transform NOT possible: neither saved model contains the fitted UMAP reducer or HDBSCAN clusterer (safetensors serialization). Topic assignment for non-drug sentences was not attempted."
+}

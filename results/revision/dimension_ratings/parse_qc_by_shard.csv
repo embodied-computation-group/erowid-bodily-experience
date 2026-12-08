@@ -1,0 +1,7 @@
+shard,version,output_lines,requests_parsed,unique_exp_ids,ok,api_error,invalid_json,missing_key,extra_key,bad_value_out_of_range,out_of_range_among_ok,finish_reason_not_stop,prompt_tokens,completion_tokens,cached_tokens
+masked_tok01,masked,12346,12346,12346,12346,0,0,0,0,0,0,0,17024263,651057,0
+masked_tok02,masked,13631,13631,13631,13631,0,0,0,0,0,0,0,17026661,714982,0
+masked_tok03,masked,3750,3750,3750,3750,0,0,0,0,0,0,0,5178895,197864,0
+unmasked_tok01,unmasked,11012,11012,11012,11012,0,0,0,0,0,0,0,17020779,558035,0
+unmasked_tok02,unmasked,12598,12598,12598,12598,0,0,0,0,0,0,0,17024085,635277,0
+unmasked_tok03,unmasked,6117,6117,6117,6117,0,0,0,0,0,0,0,9183686,309685,0

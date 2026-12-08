@@ -1,0 +1,8 @@
+category,n,share,n_interoceptive_topic,n_non_interoceptive_topic,n_outlier,n_not_topic_eligible,share_interoceptive_topic
+general_drug_effect,48,0.2436548223350254,6,17,25,0,0.10714285714285714
+other_person_measurement_knowledge,47,0.23857868020304568,20,9,18,0,0.35714285714285715
+other_sense_motor_body_image,39,0.19796954314720813,6,18,15,0,0.10714285714285714
+behaviour_event,34,0.17258883248730963,10,3,21,0,0.17857142857142858
+emotion_metaphor,18,0.09137055837563451,7,5,6,0,0.125
+borderline,11,0.05583756345177665,7,2,2,0,0.125
+Total,197,1.0,56,54,87,0,1.0

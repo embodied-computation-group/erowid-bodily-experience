@@ -1,0 +1,3 @@
+model,odds_ratio,ci_lo,ci_hi,p,n,psy_share_of_outliers_pct,psy_share_of_intero_pct
+psychedelic vs other 7 classes,1.030016,1.0085,1.05199,0.006035,173375,44.448216,44.053641
++ classifier score decile,1.027265,1.005743,1.049247,0.012771,173375,44.448216,44.053641

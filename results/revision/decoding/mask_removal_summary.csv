@@ -1,0 +1,10 @@
+drug_class,sentences,sentences_removed,pct_sentences_removed,domain_sentences,domain_sentences_removed,reports,reports_with_any_removed,reports_dropped,pct_reports_dropped
+Stimulant,14390,1792,12.45,6837,335,1986,935,35,1.76
+Empathogen,8757,709,8.1,3679,109,1190,418,13,1.09
+Psychedelic,68594,6399,9.33,27917,872,9148,3752,134,1.46
+Dissociative,16842,1428,8.48,6657,138,2556,884,20,0.78
+Cannabinoid,14010,1039,7.42,6309,149,1922,647,26,1.35
+Deliriant,9851,926,9.4,4092,111,1248,522,6,0.48
+Depressant,9808,1311,13.37,3799,178,1615,723,53,3.28
+Opioid,11600,1619,13.96,4356,163,1469,789,34,2.31
+All,153852,15223,9.89,63646,2055,21134,8670,321,1.52

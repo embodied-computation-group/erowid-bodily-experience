@@ -1,0 +1,628 @@
+{
+  "spec": "Mediation of the cardiac-difficulty link",
+  "data": "data/processed/mediation/model_data.csv",
+  "scale_note": "cardiac, anxiety, paranoia z-scored on the analysed sample; probit effects on the latent-response scale (delta parameterization); model 4 in probability units",
+  "inference": {
+    "bootstrap_draws": 1000,
+    "seed": 42,
+    "snow_workers": 8,
+    "ci": "nonparametric bootstrap, percentile 95%",
+    "probit_estimator": "DWLS point estimates (= WLSMV), bootstrap SEs/CIs"
+  },
+  "versions": {
+    "R": "R version 4.5.1 (2025-06-13 ucrt)",
+    "lavaan": "0.7.3"
+  },
+  "runtime_minutes": 4.8,
+  "runtime_seconds_per_model": {
+    "1_primary": 57.5,
+    "2_paranoia": 57.8,
+    "3_parallel": 74.2,
+    "4_lpm": 8.3,
+    "5_cannabinoid": 9.4,
+    "6_groups": 19,
+    "7_reverse": 56.8
+  },
+  "primary": {
+    "model": "cardiac -> anxiety -> Difficult, probit, class-adjusted (reference Psychedelic)",
+    "n": 11953,
+    "n_difficult": 7120,
+    "n_positive": 4833,
+    "n_per_class": {
+      "Cannabinoid": 1345,
+      "Deliriant": 675,
+      "Depressant": 833,
+      "Dissociative": 1390,
+      "Empathogen": 785,
+      "Opioid": 638,
+      "Psychedelic": 5526,
+      "Stimulant": 761
+    },
+    "n_boot_ok": 1000,
+    "df": 0,
+    "dCan": {
+      "est": 0.477133398964413,
+      "se": 0.0388533144526712,
+      "ci_lower": 0.401963802632691,
+      "ci_upper": 0.5573226776689,
+      "pvalue": 0,
+      "ci_type": "bootstrap_percentile"
+    },
+    "a": {
+      "est": 0.151347022780283,
+      "se": 0.00818020049205206,
+      "ci_lower": 0.134764623746759,
+      "ci_upper": 0.167694970107578,
+      "pvalue": 0,
+      "ci_type": "bootstrap_percentile"
+    },
+    "b": {
+      "est": 0.796336584077656,
+      "se": 0.00549410714421558,
+      "ci_lower": 0.785883603319151,
+      "ci_upper": 0.807392596786925,
+      "pvalue": 0,
+      "ci_type": "bootstrap_percentile"
+    },
+    "c": {
+      "est": 0.0766947349941405,
+      "se": 0.0103265646185203,
+      "ci_lower": 0.0559256957404033,
+      "ci_upper": 0.0971965930247233,
+      "pvalue": 1.11244347067441e-13,
+      "ci_type": "bootstrap_percentile"
+    },
+    "indirect": {
+      "est": 0.120523171131173,
+      "se": 0.00642768433676586,
+      "ci_lower": 0.107693445707528,
+      "ci_upper": 0.133013845619999,
+      "pvalue": 0,
+      "ci_type": "bootstrap_percentile"
+    },
+    "total": {
+      "est": 0.197217906125314,
+      "se": 0.013461373045594,
+      "ci_lower": 0.170895849298777,
+      "ci_upper": 0.224117545132,
+      "pvalue": 0,
+      "ci_type": "bootstrap_percentile"
+    },
+    "prop_mediated": {
+      "est": 0.611116776864024,
+      "se": 0.0315890543748134,
+      "ci_lower": 0.556683007034019,
+      "ci_upper": 0.679463668002549,
+      "pvalue": 0,
+      "ci_type": "bootstrap_percentile"
+    },
+    "can_via_cardiac": {
+      "est": 0.0940992498862155,
+      "se": 0.0103824547868776,
+      "ci_lower": 0.0745057545062116,
+      "ci_upper": 0.11495204990128,
+      "pvalue": 0,
+      "ci_type": "bootstrap_percentile"
+    },
+    "can_via_cardiac_anxiety": {
+      "est": 0.0575056302957864,
+      "se": 0.00558633545519887,
+      "ci_lower": 0.0464398637233674,
+      "ci_upper": 0.0682895050428362,
+      "pvalue": 0,
+      "ci_type": "bootstrap_percentile"
+    }
+  },
+  "checks": {
+    "paranoia_only": {
+      "n_boot_ok": 1000,
+      "a": {
+        "est": 0.136951332353008,
+        "se": 0.00822560587002198,
+        "ci_lower": 0.120306565767508,
+        "ci_upper": 0.153616940877495,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "b": {
+        "est": 0.796579498658866,
+        "se": 0.005335781019553,
+        "ci_lower": 0.78662604766946,
+        "ci_upper": 0.807151296125008,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "c": {
+        "est": 0.0881252857250212,
+        "se": 0.0104624875014877,
+        "ci_lower": 0.0673080748120756,
+        "ci_upper": 0.109238567935627,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "indirect": {
+        "est": 0.109092623666423,
+        "se": 0.00644749540383816,
+        "ci_lower": 0.0960964131340977,
+        "ci_upper": 0.121629687529727,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "total": {
+        "est": 0.197217909391444,
+        "se": 0.0134613737362378,
+        "ci_lower": 0.170895850126043,
+        "ci_upper": 0.224117533619412,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "prop_mediated": {
+        "est": 0.553157793848694,
+        "se": 0.0298423374859707,
+        "ci_lower": 0.496076472675412,
+        "ci_upper": 0.613838382027016,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      }
+    },
+    "parallel_anxiety_paranoia": {
+      "n_boot_ok": 1000,
+      "dCan": {
+        "est": 0.477133341713662,
+        "se": 0.0388533026323651,
+        "ci_lower": 0.401963818802521,
+        "ci_upper": 0.557322689470371,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "a1": {
+        "est": 0.151347017078001,
+        "se": 0.00818019980825708,
+        "ci_lower": 0.134764627767731,
+        "ci_upper": 0.167694971680013,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "a2": {
+        "est": 0.136951324440662,
+        "se": 0.00822560518027518,
+        "ci_lower": 0.120306573154035,
+        "ci_upper": 0.153616963439662,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "b1": {
+        "est": 0.438950985033232,
+        "se": 0.0172836604572549,
+        "ci_lower": 0.406649255062073,
+        "ci_upper": 0.475334296348469,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "b2": {
+        "est": 0.393169121192699,
+        "se": 0.0171092980794596,
+        "ci_lower": 0.359513253500841,
+        "ci_upper": 0.425389355516499,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "c": {
+        "est": 0.0769389410895748,
+        "se": 0.0102167165956194,
+        "ci_lower": 0.0560357388142584,
+        "ci_upper": 0.0976331180811745,
+        "pvalue": 5.04041253179821e-14,
+        "ci_type": "bootstrap_percentile"
+      },
+      "ind_anx": {
+        "est": 0.0664339222282302,
+        "se": 0.00446099273625042,
+        "ci_lower": 0.0578424727900912,
+        "ci_upper": 0.0753272896140998,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "ind_par": {
+        "est": 0.0538450318765112,
+        "se": 0.00382370970285928,
+        "ci_lower": 0.0463909490597849,
+        "ci_upper": 0.0612087325647327,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "indirect": {
+        "est": 0.120278954104741,
+        "se": 0.00657450654103713,
+        "ci_lower": 0.106894598730436,
+        "ci_upper": 0.133150005545629,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "total": {
+        "est": 0.197217895194316,
+        "se": 0.013461371976991,
+        "ci_lower": 0.170895846031959,
+        "ci_upper": 0.224117539986746,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "prop_mediated": {
+        "est": 0.609878500053112,
+        "se": 0.031214474740775,
+        "ci_lower": 0.552682424976883,
+        "ci_upper": 0.677726040682932,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "can_via_cardiac": {
+        "est": 0.0940992333797989,
+        "se": 0.01038245228684,
+        "ci_lower": 0.0745057584006446,
+        "ci_upper": 0.114952026207814,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "can_via_cardiac_mediators": {
+        "est": 0.0573890993098195,
+        "se": 0.00562821422563317,
+        "ci_lower": 0.0462176106748639,
+        "ci_upper": 0.0683759405997751,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      }
+    },
+    "linear_probability": {
+      "units": "probability",
+      "n_boot_ok": 1000,
+      "dCan": {
+        "est": 0.477133389417884,
+        "se": 0.038851565748385,
+        "ci_lower": 0.401964306379661,
+        "ci_upper": 0.557322725125555,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "a": {
+        "est": 0.151347020992437,
+        "se": 0.0081798578789824,
+        "ci_lower": 0.134764655097137,
+        "ci_upper": 0.167694953192403,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "b": {
+        "est": 0.352456050066458,
+        "se": 0.00267290060115894,
+        "ci_lower": 0.346732988748618,
+        "ci_upper": 0.357552630703951,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "c": {
+        "est": 0.0117627471175463,
+        "se": 0.00274155254641741,
+        "ci_lower": 0.00602814711306219,
+        "ci_upper": 0.0169683475254848,
+        "pvalue": 1.78237345298538e-05,
+        "ci_type": "bootstrap_percentile"
+      },
+      "indirect": {
+        "est": 0.0533431732083197,
+        "se": 0.00293057372637101,
+        "ci_lower": 0.047437313735839,
+        "ci_upper": 0.0590802950333822,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "total": {
+        "est": 0.065105920325866,
+        "se": 0.0037908875032894,
+        "ci_lower": 0.057477991454484,
+        "ci_upper": 0.0723595182840799,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "prop_mediated": {
+        "est": 0.819329070863728,
+        "se": 0.0366257176604257,
+        "ci_lower": 0.753779849394307,
+        "ci_upper": 0.899281115193151,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "can_via_cardiac": {
+        "est": 0.0310642084362512,
+        "se": 0.00315296782136865,
+        "ci_lower": 0.0249176867323771,
+        "ci_upper": 0.0374294022611592,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "can_via_cardiac_anxiety": {
+        "est": 0.0254518090351908,
+        "se": 0.00249234552915973,
+        "ci_lower": 0.020520851278312,
+        "ci_upper": 0.0303301249300011,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      }
+    },
+    "cannabinoid_only": {
+      "n": 1345,
+      "n_boot_ok": 1000,
+      "a": {
+        "est": 0.205734151192465,
+        "se": 0.0145238513307675,
+        "ci_lower": 0.177975477820435,
+        "ci_upper": 0.234789636245635,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "b": {
+        "est": 0.853675905418109,
+        "se": 0.017922294231506,
+        "ci_lower": 0.820429775666734,
+        "ci_upper": 0.891615356760511,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "c": {
+        "est": 0.204323547246514,
+        "se": 0.0514156991212966,
+        "ci_lower": 0.123421164589592,
+        "ci_upper": 0.332098656347242,
+        "pvalue": 7.06896597642004e-05,
+        "ci_type": "bootstrap_percentile"
+      },
+      "indirect": {
+        "est": 0.175630287794654,
+        "se": 0.0126246002563306,
+        "ci_lower": 0.151251658471963,
+        "ci_upper": 0.201762307794421,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "total": {
+        "est": 0.379953835041168,
+        "se": 0.0576530231576857,
+        "ci_lower": 0.290394493075573,
+        "ci_upper": 0.519458251618039,
+        "pvalue": 4.38777902900256e-11,
+        "ci_type": "bootstrap_percentile"
+      },
+      "prop_mediated": {
+        "est": 0.462241124045042,
+        "se": 0.0543280068342036,
+        "ci_lower": 0.35690352887145,
+        "ci_upper": 0.57262160080743,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      }
+    },
+    "cannabinoid_vs_stimulant": {
+      "n": 2106,
+      "n_boot_ok": 1000,
+      "groups": {
+        "Cannabinoid": {
+          "n": 1345,
+          "n_difficult": 961,
+          "p_difficult": 0.714498141263941,
+          "mean_cardiac_z": 0.400692825779743,
+          "mean_anxiety_z": 0.323010411374732
+        },
+        "Stimulant": {
+          "n": 761,
+          "n_difficult": 462,
+          "p_difficult": 0.607095926412615,
+          "mean_cardiac_z": 0.371106530164953,
+          "mean_anxiety_z": -0.100572070045293
+        }
+      },
+      "equal_paths_test": {
+        "chisq_diff": 9.576010016,
+        "df_diff": 3,
+        "pvalue": 0.0225363395049035,
+        "method": "\nScaled and Shifted Chi-Squared Difference Test (method = \"satorra.2000\")\n\nlavaan->lavTestLRT():  \n   lavaan NOTE: The \"Chisq\" column contains standard test statistics, not the \n   robust test that should be reported per model. A robust difference test is \n   a function of two standard (not robust) statistics.\n"
+      },
+      "a_can": {
+        "est": 0.205734138701264,
+        "se": 0.014253276156287,
+        "ci_lower": 0.178657421184993,
+        "ci_upper": 0.233449728548883,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "a_sti": {
+        "est": 0.179799578010209,
+        "se": 0.028387294186828,
+        "ci_lower": 0.125068733913585,
+        "ci_upper": 0.233096892347296,
+        "pvalue": 2.39188224782083e-10,
+        "ci_type": "bootstrap_percentile"
+      },
+      "b_can": {
+        "est": 0.853675875945624,
+        "se": 0.017580883311863,
+        "ci_lower": 0.82189820864926,
+        "ci_upper": 0.893554076338253,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "b_sti": {
+        "est": 0.815014414549225,
+        "se": 0.0176354961483085,
+        "ci_lower": 0.781653846564878,
+        "ci_upper": 0.85156350822813,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "c_can": {
+        "est": 0.204323586338708,
+        "se": 0.0522495724943394,
+        "ci_lower": 0.126031009774965,
+        "ci_upper": 0.334175321453691,
+        "pvalue": 9.20933416495018e-05,
+        "ci_type": "bootstrap_percentile"
+      },
+      "c_sti": {
+        "est": 0.100437977693864,
+        "se": 0.0337944532141321,
+        "ci_lower": 0.0424619346415081,
+        "ci_upper": 0.173950759804315,
+        "pvalue": 0.00295842083549869,
+        "ci_type": "bootstrap_percentile"
+      },
+      "ind_can": {
+        "est": 0.17563027106772,
+        "se": 0.0123970380988048,
+        "ci_lower": 0.151025818038706,
+        "ci_upper": 0.201430497134256,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "ind_sti": {
+        "est": 0.146539247808188,
+        "se": 0.0239404645781808,
+        "ci_lower": 0.0997818590224032,
+        "ci_upper": 0.192936340828874,
+        "pvalue": 9.29980981112521e-10,
+        "ci_type": "bootstrap_percentile"
+      },
+      "tot_can": {
+        "est": 0.379953857406428,
+        "se": 0.0584910788573354,
+        "ci_lower": 0.293341358168762,
+        "ci_upper": 0.519743169431711,
+        "pvalue": 8.25228774203879e-11,
+        "ci_type": "bootstrap_percentile"
+      },
+      "tot_sti": {
+        "est": 0.246977225502052,
+        "se": 0.0456682288707223,
+        "ci_lower": 0.170698843778841,
+        "ci_upper": 0.344695804733288,
+        "pvalue": 6.37056032370964e-08,
+        "ci_type": "bootstrap_percentile"
+      },
+      "prop_can": {
+        "est": 0.462241052812506,
+        "se": 0.0545107047893989,
+        "ci_lower": 0.352932612789082,
+        "ci_upper": 0.577290478908776,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "prop_sti": {
+        "est": 0.593331014672729,
+        "se": 0.0823132487412207,
+        "ci_lower": 0.457606202829017,
+        "ci_upper": 0.777547329466433,
+        "pvalue": 5.66879876373605e-13,
+        "ci_type": "bootstrap_percentile"
+      },
+      "diff_a": {
+        "est": 0.0259345606910553,
+        "se": 0.0313344640083561,
+        "ci_lower": -0.0356995514467878,
+        "ci_upper": 0.0881832459599167,
+        "pvalue": 0.407858048573725,
+        "ci_type": "bootstrap_percentile"
+      },
+      "diff_b": {
+        "est": 0.0386614613963983,
+        "se": 0.0252845163669978,
+        "ci_lower": -0.0101023745721253,
+        "ci_upper": 0.0882324711888239,
+        "pvalue": 0.126250366393474,
+        "ci_type": "bootstrap_percentile"
+      },
+      "diff_c": {
+        "est": 0.103885608644844,
+        "se": 0.0616225221815923,
+        "ci_lower": -0.00884168936234324,
+        "ci_upper": 0.244575041155243,
+        "pvalue": 0.0918269466930817,
+        "ci_type": "bootstrap_percentile"
+      },
+      "diff_ind": {
+        "est": 0.029091023259532,
+        "se": 0.0265515685293911,
+        "ci_lower": -0.0214477597641549,
+        "ci_upper": 0.0828823843302152,
+        "pvalue": 0.273235315448858,
+        "ci_type": "bootstrap_percentile"
+      },
+      "diff_tot": {
+        "est": 0.132976631904376,
+        "se": 0.0740284245354648,
+        "ci_lower": -0.00645951417081536,
+        "ci_upper": 0.294316550308375,
+        "pvalue": 0.0724481643730446,
+        "ci_type": "bootstrap_percentile"
+      },
+      "diff_prop": {
+        "est": -0.131089961860223,
+        "se": 0.096963849631074,
+        "ci_lower": -0.335613160275011,
+        "ci_upper": 0.0554276188992377,
+        "pvalue": 0.176392349033835,
+        "ci_type": "bootstrap_percentile"
+      }
+    },
+    "reverse_direction": {
+      "df_forward": 0,
+      "df_reverse": 0,
+      "n_boot_ok": 1000,
+      "note": "both models saturated; fit cannot choose the direction",
+      "a": {
+        "est": 0.154154101251516,
+        "se": 0.00860232392483449,
+        "ci_lower": 0.137082717247183,
+        "ci_upper": 0.170982279311425,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "b": {
+        "est": 0.0766947373405233,
+        "se": 0.0103265643360455,
+        "ci_lower": 0.0559256867594354,
+        "ci_upper": 0.097196572888218,
+        "pvalue": 1.11244347067441e-13,
+        "ci_type": "bootstrap_percentile"
+      },
+      "c": {
+        "est": 0.796336604596157,
+        "se": 0.0054941069573836,
+        "ci_lower": 0.785883598707719,
+        "ci_upper": 0.807392594577364,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "indirect": {
+        "est": 0.0118228083054494,
+        "se": 0.00189076647458682,
+        "ci_lower": 0.00826146401665663,
+        "ci_upper": 0.0156548265256275,
+        "pvalue": 4.02852862180225e-10,
+        "ci_type": "bootstrap_percentile"
+      },
+      "total": {
+        "est": 0.808159412901606,
+        "se": 0.00517945653242868,
+        "ci_lower": 0.798201278089504,
+        "ci_upper": 0.819048636550055,
+        "pvalue": 0,
+        "ci_type": "bootstrap_percentile"
+      },
+      "prop_mediated": {
+        "est": 0.014629302235064,
+        "se": 0.00234010522470036,
+        "ci_lower": 0.0102145103052785,
+        "ci_upper": 0.0193807753712716,
+        "pvalue": 4.06379596640249e-10,
+        "ci_type": "bootstrap_percentile"
+      }
+    }
+  }
+}

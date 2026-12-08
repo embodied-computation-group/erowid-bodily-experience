@@ -1,0 +1,6 @@
+flag,n_corpus,n_analysis_ready,n_topic_population,n_keys
+non_drug_key,627,0,0,13
+pharms_key,897,874,595,53
+unmapped_substance,4283,4206,3021,465
+total,5807,5080,3616,531
+of_which_generic_group_keys,126,124,103,5

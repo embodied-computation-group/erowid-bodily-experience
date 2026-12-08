@@ -1,0 +1,5 @@
+topic population: 29,040 reports; 24,016 with >= 1 interoceptive-domain sentence
+fig3_deviations_pp.csv: 80/80 cells identical at the CSV's 4 dp (max |diff| 0.0e+00)
+fig3_cohens_d.csv: 80/80 cells identical at the CSV's 4 dp (max |diff| 0.0e+00)
+fig4_difficulty_domain_means.csv: means, shift and Ns identical (max |diff| 9.7e-17); n Difficult 7,863, Positive 5,260
+fig4_difficulty_cohens_d.csv: 80 class x domain cells identical in n, d, p, q

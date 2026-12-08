@@ -1,0 +1,101 @@
+row,domain,n_reports,mean_pct,se_pct,ci_low,ci_high
+Stimulant,gastrointestinal,2295,5.0416,0.29,4.473,5.6102
+Stimulant,somatosensory,2295,7.6836,0.4153,6.8692,8.498
+Stimulant,pain,2295,11.3661,0.4945,10.3965,12.3358
+Stimulant,cardiac,2295,12.8445,0.5112,11.842,13.8469
+Stimulant,respiratory,2295,10.1668,0.4837,9.2183,11.1153
+Stimulant,thermoregulatory,2295,3.6515,0.2534,3.1546,4.1484
+Stimulant,fatigue,2295,7.699,0.428,6.8597,8.5384
+Stimulant,vestibular,2295,1.3234,0.1653,0.9992,1.6475
+Stimulant,hunger_thirst,2295,7.0712,0.3754,6.3352,7.8073
+Stimulant,urogenital,2295,3.1689,0.2469,2.6846,3.6531
+Empathogen,gastrointestinal,1409,5.943,0.4364,5.087,6.7991
+Empathogen,somatosensory,1409,9.0744,0.5453,8.0048,10.144
+Empathogen,pain,1409,13.0908,0.6703,11.776,14.4056
+Empathogen,cardiac,1409,6.0659,0.4808,5.1226,7.0091
+Empathogen,respiratory,1409,3.5607,0.3746,2.8259,4.2955
+Empathogen,thermoregulatory,1409,7.8187,0.5102,6.8178,8.8196
+Empathogen,fatigue,1409,7.7258,0.5374,6.6717,8.7799
+Empathogen,vestibular,1409,3.1189,0.3285,2.4746,3.7633
+Empathogen,hunger_thirst,1409,5.6488,0.4267,4.8118,6.4858
+Empathogen,urogenital,1409,4.5691,0.4094,3.766,5.3722
+Psychedelic,gastrointestinal,10796,10.727,0.2102,10.315,11.1389
+Psychedelic,somatosensory,10796,10.2216,0.207,9.816,10.6273
+Psychedelic,pain,10796,9.935,0.2048,9.5335,10.3365
+Psychedelic,cardiac,10796,4.8529,0.1479,4.563,5.1427
+Psychedelic,respiratory,10796,7.1356,0.1876,6.768,7.5033
+Psychedelic,thermoregulatory,10796,5.6451,0.1572,5.337,5.9531
+Psychedelic,fatigue,10796,4.9265,0.1489,4.6347,5.2184
+Psychedelic,vestibular,10796,2.7379,0.1128,2.5167,2.9591
+Psychedelic,hunger_thirst,10796,4.1617,0.1341,3.8987,4.4246
+Psychedelic,urogenital,10796,4.0046,0.1331,3.7437,4.2655
+Dissociative,gastrointestinal,3173,3.6017,0.2377,3.1357,4.0678
+Dissociative,somatosensory,3173,13.0081,0.4442,12.1372,13.879
+Dissociative,pain,3173,8.0043,0.3519,7.3143,8.6943
+Dissociative,cardiac,3173,3.9693,0.265,3.4497,4.489
+Dissociative,respiratory,3173,12.5274,0.4627,11.6202,13.4345
+Dissociative,thermoregulatory,3173,5.0266,0.2891,4.4597,5.5934
+Dissociative,fatigue,3173,3.3131,0.2432,2.8363,3.7899
+Dissociative,vestibular,3173,7.3673,0.3549,6.6714,8.0632
+Dissociative,hunger_thirst,3173,1.4716,0.1527,1.1723,1.771
+Dissociative,urogenital,3173,2.708,0.2095,2.2972,3.1188
+Cannabinoid,gastrointestinal,2245,7.335,0.3929,6.5645,8.1056
+Cannabinoid,somatosensory,2245,10.2156,0.4609,9.3117,11.1195
+Cannabinoid,pain,2245,8.9755,0.4297,8.1329,9.8181
+Cannabinoid,cardiac,2245,11.6845,0.5173,10.67,12.699
+Cannabinoid,respiratory,2245,10.3323,0.4869,9.3774,11.2871
+Cannabinoid,thermoregulatory,2245,3.9796,0.2803,3.4299,4.5294
+Cannabinoid,fatigue,2245,4.7079,0.3141,4.092,5.3239
+Cannabinoid,vestibular,2245,4.4756,0.3114,3.865,5.0862
+Cannabinoid,hunger_thirst,2245,3.7648,0.2924,3.1914,4.3382
+Cannabinoid,urogenital,2245,2.8797,0.2568,2.3762,3.3833
+Deliriant,gastrointestinal,1494,15.1517,0.6383,13.8998,16.4037
+Deliriant,somatosensory,1494,8.4917,0.4976,7.5156,9.4677
+Deliriant,pain,1494,6.3783,0.4114,5.5714,7.1852
+Deliriant,cardiac,1494,4.5992,0.3659,3.8815,5.3169
+Deliriant,respiratory,1494,2.583,0.2991,1.9963,3.1698
+Deliriant,thermoregulatory,1494,3.5535,0.3367,2.8931,4.2138
+Deliriant,fatigue,1494,6.8576,0.4568,5.9615,7.7537
+Deliriant,vestibular,1494,4.5682,0.3703,3.8418,5.2946
+Deliriant,hunger_thirst,1494,3.7188,0.3241,3.083,4.3546
+Deliriant,urogenital,1494,5.7839,0.4142,4.9715,6.5963
+Depressant,gastrointestinal,2158,6.8083,0.3948,6.0342,7.5825
+Depressant,somatosensory,2158,7.4873,0.4217,6.6603,8.3143
+Depressant,pain,2158,9.7506,0.5067,8.7569,10.7443
+Depressant,cardiac,2158,4.0476,0.3285,3.4035,4.6917
+Depressant,respiratory,2158,4.4057,0.3491,3.721,5.0903
+Depressant,thermoregulatory,2158,2.9126,0.2686,2.3859,3.4392
+Depressant,fatigue,2158,6.8443,0.4269,6.0071,7.6814
+Depressant,vestibular,2158,5.4796,0.3911,4.7126,6.2466
+Depressant,hunger_thirst,2158,4.6243,0.3281,3.9808,5.2678
+Depressant,urogenital,2158,2.8449,0.2511,2.3525,3.3374
+Opioid,gastrointestinal,1854,10.7395,0.5075,9.7442,11.7348
+Opioid,somatosensory,1854,9.4496,0.4902,8.4882,10.411
+Opioid,pain,1854,10.2793,0.5146,9.2701,11.2884
+Opioid,cardiac,1854,2.8926,0.277,2.3493,3.4359
+Opioid,respiratory,1854,5.0763,0.3932,4.305,5.8475
+Opioid,thermoregulatory,1854,4.6704,0.3202,4.0423,5.2984
+Opioid,fatigue,1854,5.1663,0.3618,4.4567,5.8758
+Opioid,vestibular,1854,2.2589,0.2267,1.8142,2.7036
+Opioid,hunger_thirst,1854,3.7358,0.2882,3.1706,4.301
+Opioid,urogenital,1854,2.716,0.26,2.206,3.226
+Pooled (all 8 classes),gastrointestinal,25424,8.6882,0.1249,8.4433,8.933
+Pooled (all 8 classes),somatosensory,25424,9.8861,0.1352,9.6212,10.1511
+Pooled (all 8 classes),pain,25424,9.7139,0.135,9.4493,9.9784
+Pooled (all 8 classes),cardiac,25424,5.9083,0.1094,5.6938,6.1227
+Pooled (all 8 classes),respiratory,25424,7.5169,0.1272,7.2675,7.7662
+Pooled (all 8 classes),thermoregulatory,25424,4.9354,0.0959,4.7474,5.1234
+Pooled (all 8 classes),fatigue,25424,5.405,0.1042,5.2007,5.6093
+Pooled (all 8 classes),vestibular,25424,3.6679,0.0868,3.4977,3.838
+Pooled (all 8 classes),hunger_thirst,25424,4.1181,0.0874,3.9469,4.2894
+Pooled (all 8 classes),urogenital,25424,3.6115,0.0827,3.4494,3.7735
+Unweighted mean of 8 class means,gastrointestinal,25424,8.1685,0.1453,7.8838,8.4532
+Unweighted mean of 8 class means,somatosensory,25424,9.454,0.1575,9.1452,9.7627
+Unweighted mean of 8 class means,pain,25424,9.7225,0.1646,9.3998,10.0452
+Unweighted mean of 8 class means,cardiac,25424,6.3696,0.1353,6.1045,6.6346
+Unweighted mean of 8 class means,respiratory,25424,6.9735,0.1384,6.7021,7.2448
+Unweighted mean of 8 class means,thermoregulatory,25424,4.6572,0.1118,4.4382,4.8763
+Unweighted mean of 8 class means,fatigue,25424,5.9051,0.1354,5.6397,6.1705
+Unweighted mean of 8 class means,vestibular,25424,3.9162,0.1055,3.7094,4.123
+Unweighted mean of 8 class means,hunger_thirst,25424,4.2746,0.1079,4.0631,4.4862
+Unweighted mean of 8 class means,urogenital,25424,3.5844,0.1014,3.3856,3.7832

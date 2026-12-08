@@ -1,0 +1,2 @@
+comparison,a_human_pos,a_human_neg,b_human_pos,b_human_neg,precision_a,precision_b,odds_ratio,p_fisher_two_sided,weights
+interoceptive_topic vs non_interoceptive_or_outlier,95,56,144,141,0.6291390728476821,0.5052631578947369,1.6610863095238095,0.015224862720490322,unweighted counts

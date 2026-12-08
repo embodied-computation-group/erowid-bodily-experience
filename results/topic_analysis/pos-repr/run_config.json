@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-02-01T09:03:50.885944+00:00",
+  "args": {
+    "classified": "data/processed/classified_sentences.parquet",
+    "embeddings": "data/processed/embeddings/qwen3-embedding-4b/embeddings.npy",
+    "output": null,
+    "run_name": "pos-repr",
+    "min_topic_size": 100,
+    "n_neighbors": 15,
+    "n_components": 10,
+    "min_dist": 0.0,
+    "min_samples": 10,
+    "min_df": 10,
+    "nr_topics": 0,
+    "sample": 0,
+    "seed": 42
+  },
+  "output_dir": "results\\topic_analysis\\pos-repr",
+  "n_sentences": 202031,
+  "n_topics": 224,
+  "n_outliers": 92914,
+  "embedding_dim": 2560,
+  "elapsed_seconds": 547.9
+}

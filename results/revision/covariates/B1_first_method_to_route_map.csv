@@ -1,0 +1,16 @@
+first_method,route,n_reports
+oral,oral,18385
+smoked,smoked/vaporized/inhaled,5045
+insufflated,insufflated,2350
+none,other/unknown,1057
+sublingual,other/unknown,598
+IV,injected,383
+inhaled,smoked/vaporized/inhaled,332
+buccal,other/unknown,284
+vaporized,smoked/vaporized/inhaled,273
+IM,injected,140
+rectal,other/unknown,125
+transdermal,other/unknown,48
+SC,injected,10
+ocular,other/unknown,8
+vaginal,other/unknown,2

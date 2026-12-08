@@ -1,0 +1,15 @@
+nondrug_key,n_reports_all,n_reports_ge5_sentences,n_sentences_ge5,n_interoceptive_sentences_ge5,n_reports_with_any_interoceptive_ge5
+dreams,251,251,9738,812,185
+meditation,86,85,5478,510,75
+animals,57,57,3381,378,52
+drug_testing,41,40,1079,49,15
+breathing,36,36,2361,272,34
+obe,33,33,1689,160,29
+devices,32,32,1865,166,28
+endogenous,30,29,1361,115,24
+fasting,22,22,2155,241,21
+sleep_deprivation,17,17,582,71,15
+floatation_tank,14,14,1844,276,14
+guiding,5,5,1123,30,4
+humor,3,3,152,3,2
+TOTAL,627,624,32808,3083,498

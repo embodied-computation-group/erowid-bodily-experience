@@ -1,0 +1,11 @@
+staged_drug_class,Cannabinoid,Deliriant,Depressant,Dissociative,Empathogen,Excluded,Opioid,Other,Psychedelic,Stimulant,Total
+Cannabinoid,150,0,0,0,0,0,0,0,0,0,150
+Deliriant,0,150,0,0,0,0,0,0,0,0,150
+Depressant,0,0,150,0,0,0,0,0,0,0,150
+Dissociative,0,0,0,150,0,0,0,0,0,0,150
+Empathogen,0,0,0,0,120,0,0,0,0,30,150
+Opioid,0,0,0,0,0,0,150,0,0,0,150
+Other,0,0,0,0,0,20,1,125,2,2,150
+Psychedelic,0,0,0,16,0,0,0,0,134,0,150
+Stimulant,0,0,0,0,0,0,0,15,0,135,150
+Total,150,150,150,166,120,20,151,140,136,167,1350

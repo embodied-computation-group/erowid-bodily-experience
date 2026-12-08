@@ -1,0 +1,95 @@
+{
+ "sizes": {
+  "n_requests": 8068,
+  "n_ok_three_level": 8060,
+  "n_ok_four_level": 8064,
+  "n_ok_both": 8056,
+  "n_excluded_class": 153,
+  "n_not_cardiac_either": 638,
+  "n_common": 7265,
+  "n_reports": 4280
+ },
+ "pooled_threat_share": {
+  "three_level": 0.4069,
+  "four_level_strict": 0.3246,
+  "four_level_negative": 0.4802
+ },
+ "pooled_positive_to_difficult": {
+  "three_level": [
+   0.2228,
+   0.5681
+  ],
+  "four_level_strict": [
+   0.1793,
+   0.4642
+  ],
+  "four_level_negative": [
+   0.2753,
+   0.644
+  ]
+ },
+ "n_classes_fdr_below_005": {
+  "four_level_negative": 5,
+  "four_level_strict": 4,
+  "three_level": 5
+ },
+ "classes_fdr_below_005": {
+  "four_level_negative": [
+   "Cannabinoid",
+   "Dissociative",
+   "Empathogen",
+   "Psychedelic",
+   "Stimulant"
+  ],
+  "four_level_strict": [
+   "Cannabinoid",
+   "Empathogen",
+   "Psychedelic",
+   "Stimulant"
+  ],
+  "three_level": [
+   "Cannabinoid",
+   "Dissociative",
+   "Empathogen",
+   "Psychedelic",
+   "Stimulant"
+  ]
+ },
+ "cannabinoid_or_vs_psychedelic": {
+  "four_level_negative": 1.727,
+  "four_level_strict": 1.585,
+  "three_level": 1.706
+ },
+ "class_order_by_share": {
+  "four_level_negative": [
+   "Cannabinoid",
+   "Deliriant",
+   "Depressant",
+   "Empathogen",
+   "Opioid",
+   "Psychedelic",
+   "Dissociative",
+   "Stimulant"
+  ],
+  "four_level_strict": [
+   "Cannabinoid",
+   "Deliriant",
+   "Depressant",
+   "Psychedelic",
+   "Opioid",
+   "Dissociative",
+   "Empathogen",
+   "Stimulant"
+  ],
+  "three_level": [
+   "Cannabinoid",
+   "Deliriant",
+   "Depressant",
+   "Empathogen",
+   "Opioid",
+   "Psychedelic",
+   "Dissociative",
+   "Stimulant"
+  ]
+ }
+}

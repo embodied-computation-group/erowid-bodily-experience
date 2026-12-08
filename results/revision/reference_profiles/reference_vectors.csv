@@ -1,0 +1,11 @@
+domain,pooled_pct,unweighted_pct,pooled_minus_unweighted_pp
+gastrointestinal,8.6882,8.1685,0.5197
+somatosensory,9.8861,9.454,0.4321
+pain,9.7139,9.7225,-0.0086
+cardiac,5.9083,6.3696,-0.4613
+respiratory,7.5169,6.9735,0.5434
+thermoregulatory,4.9354,4.6572,0.2782
+fatigue,5.405,5.9051,-0.5001
+vestibular,3.6679,3.9162,-0.2483
+hunger_thirst,4.1181,4.2746,-0.1565
+urogenital,3.6115,3.5844,0.0271

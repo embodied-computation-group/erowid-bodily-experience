@@ -1,0 +1,1001 @@
+exp_id,drug_key,drug_class,class_rule,class_excluded,categories,pub_year,n_sentences,n_interoceptive,exclude_nondrug,exclude_few_sentences,n_topic_model_sentences,n_topic_assigned,in_topic_population,difficulty_group,social_group,share_gastrointestinal,share_somatosensory,share_pain,share_cardiac,share_respiratory,share_thermoregulatory,share_fatigue,share_vestibular,share_hunger_thirst,share_urogenital,share_interoceptive_domains,masked_euphoria,masked_ego_dissolution_pleasant,masked_perceptual_alteration,masked_sedation,masked_anxiety,masked_paranoia_loss_of_control,masked_valence,unmasked_euphoria,unmasked_ego_dissolution_pleasant,unmasked_perceptual_alteration,unmasked_sedation,unmasked_anxiety,unmasked_paranoia_loss_of_control,unmasked_valence
+1,MDMA,Empathogen,map,False,Small Group (2-9); First Times,2000,32,7,False,False,7,2,True,,Small Group,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,1,2,1,2,2,1,4,1,2,1,3,2,1
+2,MDMA,Empathogen,map,False,Rave / Dance Event; Combinations,2000,92,4,False,False,4,2,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,3,2,3,1,1,1,1,3,2,3,1,1,1,1
+3,MDMA,Empathogen,map,False,Small Group (2-9); General,2000,37,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+4,2CT7,Psychedelic,map,False,Small Group (2-9); General,2000,17,2,False,False,2,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.5,4,4,4,0,0,0,2,4,4,4,1,0,0,2
+5,2CT7,Psychedelic,map,False,Unknown Context; General,2000,16,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,2,4,1,0,0,2,4,2,4,1,0,0,2
+6,Drug_Testing,Other,nondrug,False,Festival / Lg. Crowd; General,2000,50,5,True,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+7,Mushrooms,Psychedelic,map,False,Small Group (2-9); Nature / Outdoors; Difficult Experiences; First Times,2000,101,3,False,False,3,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,3,3,1,4,3,0,2,3,3,1,3,3,0
+8,LSD,Psychedelic,map,False,Small Group (2-9); Music Discussion; Nature / Outdoors; General,2000,90,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+9,Cannabis,Cannabinoid,map,False,Small Group (2-9); First Times,2000,34,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+10,MDMA,Empathogen,map,False,Small Group (2-9); First Times,2000,29,2,False,False,2,2,True,,Small Group,0.0,0.5,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,1.0,4,3,2,0,1,0,2,4,3,2,0,1,0,2
+11,MDMA,Empathogen,map,False,Rave / Dance Event; Glowing Experiences; First Times,2000,47,5,False,False,5,0,False,Positive,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+12,MDMA,Empathogen,map,False,Small Group (2-9); First Times,2000,126,12,False,False,12,6,True,,Small Group,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.6666666666666666,4,2,2,1,3,2,0,4,3,2,1,2,2,1
+13,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); General,2000,23,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+14,Chlorpheniramine_Maleate,Deliriant,map,False,Small Group (2-9); First Times; General,2000,60,2,False,False,2,1,True,,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,3,2,1,1,2,3,3,3,2,1,1,2
+15,Dimenhydrinate,Deliriant,map,False,Post Trip Problems; First Times; General; Small Group (2-9),2000,34,6,False,False,6,5,True,,Small Group,0.0,0.0,0.0,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.4,2,3,4,2,3,3,0,2,2,4,3,3,3,0
+16,Mushrooms,Psychedelic,map,False,Alone; Nature / Outdoors; General,2000,52,1,False,False,1,1,True,,Alone,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,2,0,2,1,2,3,3,2,1,2,1,2
+17,Cocaine,Stimulant,map,False,Small Group (2-9); First Times,2000,36,4,False,False,4,2,True,,Small Group,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,1,1,0,3,3,-1,3,0,1,0,3,2,-1
+18,Absinthe,Depressant,map,False,Club / Bar; Retrospective / Summary; First Times; General,2000,22,6,False,False,6,4,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,1,0,0,0,2,3,0,1,2,0,0,1
+19,LSD,Psychedelic,map,False,Small Group (2-9); Nature / Outdoors; Mystical Experiences; Glowing Experiences,2000,42,4,False,False,4,4,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.5,1.0,4,4,3,0,0,0,2,4,4,3,0,0,0,2
+22,Belladonna,Deliriant,map,False,Alone; First Times,2000,20,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+23,AMT,Psychedelic,map,False,Large Group (10+); First Times; General,2000,64,7,False,False,7,5,True,,Large/Public,0.2,0.0,0.4,0.0,0.0,0.2,0.0,0.0,0.0,0.0,0.8,4,1,3,1,1,0,2,4,0,4,1,0,0,2
+24,AMT,Psychedelic,map,False,General; Small Group (2-9),2000,49,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+25,2CT7,Psychedelic,map,False,General; Small Group (2-9),2000,23,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+26,2CT7,Psychedelic,map,False,General; First Times; Unknown Context,2000,32,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+27,Belladonna,Deliriant,map,False,Difficult Experiences; General; Small Group (2-9),2000,12,0,False,False,0,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+28,Datura,Deliriant,map,False,Train Wrecks & Trip Disasters; General; Small Group (2-9),2000,39,2,False,False,2,1,True,Difficult,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,0,4,1,3,3,-1,1,0,4,0,3,4,-2
+29,Datura,Deliriant,map,False,First Times; General; Small Group (2-9),2000,42,4,False,False,4,2,True,,Small Group,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,1.0,2,1,4,0,3,3,-1,1,1,4,2,3,3,-1
+30,Datura,Deliriant,map,False,First Times; Nature / Outdoors; General; Festival / Lg. Crowd,2000,19,0,False,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+31,Cocaine,Stimulant,map,False,Addiction & Habituation; Retrospective / Summary; Alone,2000,8,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+32,Cocaine,Stimulant,map,False,Small Group (2-9); First Times; General,2000,6,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+34,Alcohol,Depressant,map,False,Alone; Mystical Experiences; General,2000,20,3,False,False,3,2,True,Positive,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.5,3,4,3,1,0,0,2,3,4,3,1,0,0,2
+35,Amanitas,Deliriant,map,False,General; Health Problems; Unknown Context,2000,16,6,False,False,6,4,True,Difficult,,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.0,0.5,0,0,1,1,1,0,-1,0,0,1,1,1,0,-2
+39,Inhalants,Excluded,excluded_key,True,Train Wrecks & Trip Disasters; Small Group (2-9); Health Problems,2000,13,1,False,False,1,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+41,Ephedrine,Stimulant,map,False,General; Multi-Day Experience; Small Group (2-9),2000,57,11,False,False,11,5,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.0,0.0,0.0,0.2,3,0,1,1,1,1,1,3,0,1,1,1,1,1
+43,Ether,Other,map,False,Small Group (2-9); First Times; General,2000,22,7,False,False,7,1,True,,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,0,1,0,0,0,2,4,0,1,1,0,1,1
+44,Inhalants,Excluded,excluded_key,True,Various; Health Problems; Addiction & Habituation; Retrospective / Summary,2000,24,4,False,False,4,2,False,Difficult,,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,2,4,1,1,1,1,3,2,4,1,1,1,1
+45,GHB,Depressant,map,False,Small Group (2-9); Post Trip Problems; Health Problems; First Times,2000,32,10,False,False,10,4,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5,2,1,3,4,3,4,-2,2,1,3,4,3,3,-2
+46,GBL,Depressant,map,False,Addiction & Habituation; Various,2000,5,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,0,3,3,-1,2,0,0,0,3,3,-1
+50,Inhalants,Excluded,excluded_key,True,Small Group (2-9); Health Problems; General,2000,25,3,False,False,3,2,False,Difficult,Small Group,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,2,2,2,1,3,3,-1,3,2,2,1,3,3,0
+57,Nitrous_Oxide,Dissociative,map,False,Unknown Context; Retrospective / Summary,2000,48,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+58,Nitrous_Oxide,Dissociative,map,False,Small Group (2-9); General,2000,31,4,False,False,4,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,4,1,0,2,1,1,3,4,2,0,2,1,1
+68,MDMA,Empathogen,map,False,Large Group (10+); Sex Discussion; First Times,2000,26,2,False,False,2,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+69,Nitrous_Oxide,Dissociative,map,False,Large Group (10+); Post Trip Problems; Addiction & Habituation; General,2000,24,3,False,False,3,2,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,3,2,3,1,2,2,1,3,1,2,3,2,2,1
+72,DXM,Dissociative,map,False,Small Group (2-9); Mystical Experiences; Retrospective / Summary,2000,148,16,False,False,16,7,True,Positive,Small Group,0.7142857142857143,0.0,0.0,0.14285714285714285,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,1.0,2,3,3,1,3,3,0,2,3,2,1,3,3,0
+75,Morning_Glory,Psychedelic,map,False,Unknown Context; Preparation / Recipes; General,2001,58,6,False,False,6,4,True,,,0.0,0.0,0.25,0.0,0.0,0.25,0.0,0.0,0.25,0.0,0.75,1,0,1,2,0,0,0,1,0,1,1,1,0,0
+78,Pharms_Zolpidem,Depressant,map,False,Alone; General,2000,33,1,False,False,1,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+80,Cocaine,Stimulant,map,False,Small Group (2-9); Addiction & Habituation,2001,26,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+81,Cannabis,Cannabinoid,map,False,Various; General,2001,36,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+82,Harmala_Alkaloids,Excluded,harmala_excluded,True,Unknown Context; Combinations; General,2000,38,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+83,GHB,Depressant,map,False,Difficult Experiences; Health Problems; Overdose; Various,2001,19,1,False,False,1,1,True,Difficult,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,0,1,4,3,3,-2,0,0,0,4,3,4,-2
+85,DXM,Dissociative,map,False,Combinations; Health Problems; Small Group (2-9),2001,32,6,False,False,6,1,True,Difficult,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,0,1,0,3,3,-1,1,0,2,1,3,3,-1
+86,Cannabis,Cannabinoid,map,False,Alone; Glowing Experiences; General,2001,45,4,False,False,4,1,True,Positive,Alone,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,3,3,0,1,0,2,4,3,3,1,1,0,2
+87,Cocaine,Stimulant,map,False,Addiction & Habituation; Retrospective / Summary; General; Various,2001,22,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+88,Cocaine,Stimulant,map,False,Unknown Context; Addiction & Habituation; Retrospective / Summary,2001,25,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+93,LSD,Psychedelic,map,False,First Times; Mystical Experiences; Small Group (2-9),2001,71,4,False,False,4,3,True,Positive,Small Group,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.6666666666666666,4,4,3,0,0,0,2,4,4,3,0,0,0,2
+94,MDMA,Empathogen,map,False,Various; General,2000,54,1,False,False,1,1,True,,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,1,1,0,0,0,2,4,1,1,0,0,0,2
+98,Cannabis,Cannabinoid,map,False,Health Problems; Multi-Day Experience; Post Trip Problems; Various,2001,51,4,False,False,4,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,3,4,0,4,3,-1,2,3,4,0,4,3,-1
+99,Nutmeg,Deliriant,map,False,Various; General,2000,87,8,False,False,8,4,True,,,0.0,0.25,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.5,4,3,4,2,1,0,1,4,3,4,2,1,1,2
+100,Cannabis,Cannabinoid,map,False,Small Group (2-9); Combinations; General,2001,37,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+102,2CB,Psychedelic,map,False,Small Group (2-9); Nature / Outdoors; Mystical Experiences; Combinations; First Times,2000,38,2,False,False,2,0,False,Positive,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+103,Ketamine,Dissociative,map,False,Alone; Combinations,2001,55,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+104,Salvia_divinorum,Dissociative,map,False,Alone; Mystical Experiences,2001,21,4,False,False,4,1,True,Positive,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,4,3,0,0,0,2,3,4,3,0,2,1,2
+105,Various,Other,map,False,Various; Retrospective / Summary,2000,22,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+108,LSD,Psychedelic,map,False,Small Group (2-9); Post Trip Problems; Bad Trips,2001,76,2,False,False,2,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+109,Heroin,Opioid,map,False,Retrospective / Summary; Addiction & Habituation; Various,2000,47,2,False,False,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+110,Cocaine,Stimulant,map,False,Not Applicable; Addiction & Habituation; Retrospective / Summary,2001,32,4,False,False,4,4,True,,,0.0,0.0,0.0,0.0,0.75,0.0,0.0,0.0,0.25,0.0,1.0,2,0,0,0,3,2,-1,1,0,0,0,3,2,-1
+111,MDMA,Empathogen,map,False,Small Group (2-9); Depression; Sex Discussion; Glowing Experiences; First Times,2000,130,17,False,False,17,10,True,Positive,Small Group,0.0,0.2,0.1,0.2,0.0,0.3,0.0,0.1,0.0,0.1,1.0,4,3,4,1,2,2,2,4,3,3,1,2,2,2
+112,DXM,Dissociative,map,False,General; Health Problems; Small Group (2-9),2001,15,4,False,False,4,3,True,Difficult,Small Group,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,1,0,1,0,3,2,-1,1,0,1,0,2,1,-1
+116,Cacti_Mescalinecontaining,Psychedelic,map,False,Unknown Context; Nature / Outdoors; Preparation / Recipes; Retrospective / Summary,2000,34,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+117,LSD,Psychedelic,map,False,Various; First Times; General,2001,42,3,False,False,3,3,True,,,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,2,3,4,2,3,3,0,2,3,4,2,3,3,0
+118,MDMA,Empathogen,map,False,Rave / Dance Event; Post Trip Problems; Health Problems,2000,27,3,False,False,3,0,False,Difficult,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+120,LSD,Psychedelic,map,False,Large Group (10+); Combinations,2001,36,1,False,False,1,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+121,MDMA,Empathogen,map,False,Rave / Dance Event; First Times,2001,21,0,False,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+122,Codeine,Opioid,map,False,General; Small Group (2-9),2000,8,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+123,DXM,Dissociative,map,False,Large Group (10+); Combinations,2000,71,6,False,False,6,3,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,3,4,1,3,2,0,3,3,3,2,3,2,0
+124,MDMA,Empathogen,map,False,Small Group (2-9); Combinations,2001,26,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+127,LSD,Psychedelic,map,False,Small Group (2-9); Sex Discussion; Glowing Experiences; General,2001,26,2,False,False,2,1,True,Positive,Small Group,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,4,4,0,2,2,2,4,4,4,0,2,2,2
+128,DPT,Psychedelic,map,False,General; Alone,2000,67,2,False,False,2,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,4,4,1,2,2,1,3,4,4,1,2,2,1
+130,GBL,Depressant,map,False,Alone; Overdose; Health Problems,2000,24,4,False,False,4,1,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0,0,0,3,3,2,-2,0,0,1,4,2,2,-2
+131,DMT,Psychedelic,map,False,General; Alone,2000,17,1,False,False,1,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+132,MDMA,Empathogen,map,False,Club / Bar; Glowing Experiences; Combinations; General,2001,90,1,False,False,1,0,False,Positive,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+133,DXM,Dissociative,map,False,Small Group (2-9); Glowing Experiences; General,2001,190,15,False,False,15,8,True,Positive,Small Group,0.25,0.0,0.125,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.375,4,3,4,2,2,1,2,3,3,4,2,2,1,1
+135,Ketamine,Dissociative,map,False,First Times; Alone,2000,50,9,False,False,9,3,True,,Alone,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0,1,3,2,3,2,-2,0,1,3,2,3,3,-2
+136,Valerian,Other,map,False,Alone; General,2001,22,1,False,False,1,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,2,0,2,3,1,1,1,2,0,1,2,1,0,2
+137,HB_Woodrose,Psychedelic,map,False,Alone; Preparation / Recipes; Retrospective / Summary,2000,43,4,False,False,4,3,True,,Alone,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,1.0,0,0,0,0,1,0,-1,0,0,0,0,1,0,-1
+138,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); First Times; General,2001,41,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,3,4,1,4,4,0,1,2,4,0,4,4,-1
+142,Nitrous_Oxide,Dissociative,map,False,Addiction & Habituation; Various,2001,53,6,False,False,6,2,True,,,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,2,3,3,1,4,4,-2,3,4,3,1,4,3,-1
+143,Mushrooms,Psychedelic,map,False,Various; Train Wrecks & Trip Disasters,2001,69,1,False,False,1,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,3,3,2,0,3,2,0,3,3,2,0,3,2,0
+145,Salvia_divinorum,Dissociative,map,False,First Times; Alone,2001,15,5,False,False,5,4,True,,Alone,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.25,0,1,2,1,1,1,-1,1,1,3,2,2,1,-1
+154,LSD,Psychedelic,map,False,Rave / Dance Event; Train Wrecks & Trip Disasters; First Times,2000,30,1,False,False,1,0,False,Difficult,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+155,GHB,Depressant,map,False,Small Group (2-9); Health Problems; Combinations,2001,22,3,False,False,3,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+157,Cannabis,Cannabinoid,map,False,General; Small Group (2-9),2001,94,4,False,False,4,4,True,,Small Group,0.0,0.25,0.0,0.25,0.0,0.25,0.0,0.0,0.0,0.0,0.75,2,1,2,1,3,3,0,2,1,3,1,4,4,0
+162,LSD,Psychedelic,map,False,Rave / Dance Event; Train Wrecks & Trip Disasters; Post Trip Problems,2001,34,2,False,False,2,2,True,Difficult,Large/Public,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,1,3,3,4,4,-2,0,1,3,2,4,4,-2
+163,Ketamine,Dissociative,map,False,General; Nature / Outdoors; Small Group (2-9),2001,56,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+167,Mushrooms,Psychedelic,map,False,General; Club / Bar,2001,32,4,False,False,4,3,True,,Large/Public,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,4,2,2,0,1,0,2,4,2,3,0,1,1,2
+169,14Butanediol,Depressant,map,False,Various; Addiction & Habituation,2000,30,2,False,False,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+170,Mandrake,Other,map,False,General; Alone,2000,6,1,False,False,1,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+171,Amanitas,Deliriant,map,False,Small Group (2-9); General,2000,29,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+174,5MeODiPT,Psychedelic,map,False,Bad Trips; Overdose; Alone,2000,58,2,False,False,2,0,False,Difficult,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+175,Salvia_divinorum,Dissociative,map,False,Alone; Entities / Beings; First Times,2001,28,4,False,False,4,2,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.5,4,3,3,1,0,0,2,4,3,3,2,0,0,2
+176,Chlorpheniramine_Maleate,Deliriant,map,False,Large Group (10+); Health Problems; Bad Trips,2000,35,4,False,False,4,2,True,Difficult,Large/Public,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,0,3,1,4,4,-2,1,1,3,2,4,4,-2
+180,DXM,Dissociative,map,False,Mystical Experiences; General; Unknown Context,2001,22,0,False,False,0,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+181,MDMA,Empathogen,map,False,Small Group (2-9); Mystical Experiences,2001,34,2,False,False,2,1,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,2,3,1,0,0,2,4,2,2,1,0,0,2
+186,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); Glowing Experiences; General,2001,69,2,False,False,2,2,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,4,4,3,0,0,1,2,4,4,3,0,0,1,2
+188,MDMA,Empathogen,map,False,Various; Difficult Experiences; General,2001,31,1,False,False,1,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+192,MDA,Empathogen,map,False,General; What Was in That?; Rave / Dance Event,2000,26,1,False,False,1,1,True,,Large/Public,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,4,1,2,2,1,3,3,4,1,2,2,1
+194,MDMA,Empathogen,map,False,Rave / Dance Event; First Times,2000,63,6,False,False,6,2,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,0.0,1.0,4,2,2,0,0,0,2,4,2,2,0,0,1,2
+196,HB_Woodrose,Psychedelic,map,False,General; Health Problems; Alone,2000,37,17,False,False,17,7,True,Difficult,Alone,0.2857142857142857,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2857142857142857,0.0,0.5714285714285714,1,2,3,0,2,1,0,2,1,3,3,2,1,0
+205,Valerian,Other,map,False,General; Addiction & Habituation; Unknown Context,2000,13,1,False,False,1,1,True,,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,0,0,1,1,0,1,2,0,0,1,1,0,1
+211,Ketamine,Dissociative,map,False,Small Group (2-9); Retrospective / Summary; General,2000,58,1,False,False,1,1,True,,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,3,3,1,1,1,2,4,3,3,1,1,1,2
+212,5MeODiPT,Psychedelic,map,False,Various; General,2000,25,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+219,DXM,Dissociative,map,False,General; Small Group (2-9),2001,46,5,False,False,5,1,True,,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,2,4,2,3,3,0,2,2,4,2,3,3,0
+221,Mushrooms,Psychedelic,map,False,Small Group (2-9); Mystical Experiences; Preparation / Recipes,2001,24,3,False,False,3,1,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,4,3,1,2,0,0,2,4,3,1,2,0,0,2
+222,5MeODiPT,Psychedelic,map,False,Alone; First Times,2000,28,5,False,False,5,3,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.3333333333333333,0.6666666666666666,3,2,3,0,0,0,1,3,2,3,0,0,0,2
+224,Catnip,Other,map,False,General; Alone,2000,23,8,False,False,8,4,True,,Alone,0.0,0.25,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.5,0,0,0,3,0,0,-1,0,0,0,3,1,0,-1
+225,MDMA,Empathogen,map,False,Entities / Beings; Combinations; Small Group (2-9),2001,26,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+229,Salvia_divinorum,Dissociative,map,False,Alone; Music Discussion; First Times,2001,38,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+230,Ketamine,Dissociative,map,False,Large Group (10+); Combinations,2001,12,0,False,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+233,MDMA,Empathogen,map,False,Large Group (10+); First Times,2001,53,6,False,False,6,1,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,4,3,1,0,0,2,4,4,3,2,1,0,2
+236,Amphetamines,Stimulant,map,False,Unknown Context; Combinations,2000,23,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+239,LSD,Psychedelic,map,False,Festival / Lg. Crowd; Combinations,2000,64,2,False,False,2,1,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,4,3,4,0,2,2,2,4,3,4,0,2,2,2
+240,Mushrooms,Psychedelic,map,False,Various; General; Sex Discussion,2001,155,3,False,False,3,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,4,4,4,1,3,3,2,4,4,4,0,3,3,1
+242,Ketamine,Dissociative,map,False,Alone; Combinations,2000,11,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+243,Anadenanthera_colubrina,Psychedelic,map,False,Alone; General,2001,91,15,False,False,15,9,True,,Alone,0.0,0.1111111111111111,0.4444444444444444,0.2222222222222222,0.0,0.1111111111111111,0.0,0.0,0.0,0.0,0.8888888888888888,1,2,4,2,4,3,-2,1,2,4,2,4,3,-1
+244,Harmala_Alkaloids,Psychedelic,harmala_cosubstance_kept,False,Alone; Music Discussion; Mystical Experiences; Addiction & Habituation; Health Problems; Combinations,2000,115,12,False,False,12,6,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.16666666666666666,0.16666666666666666,0.0,0.0,0.0,0.16666666666666666,0.5,4,4,4,1,1,1,2,4,4,4,1,1,0,2
+245,Salvia_divinorum,Dissociative,map,False,Alone; General,2001,59,8,False,False,8,5,True,,Alone,0.0,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.6000000000000001,1,2,4,0,3,3,-1,1,2,4,0,3,3,-1
+246,Cocaine,Stimulant,map,False,Unknown Context; Addiction & Habituation; Retrospective / Summary,2000,13,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+254,Cocaine,Stimulant,map,False,Large Group (10+); Difficult Experiences; General,2000,23,1,False,False,1,0,False,Difficult,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+256,Inhalants,Excluded,excluded_key,True,Various; General,2000,19,2,False,False,2,2,False,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,3,0,0,0,1,1,1,4,1,0,0,0
+259,Cacti_Mescalinecontaining,Psychedelic,map,False,Alone; Retrospective / Summary; Health Problems; General,2000,183,25,False,False,25,12,True,Difficult,Alone,0.5,0.0,0.08333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,0.75,3,2,4,1,3,2,0,3,1,4,1,2,2,1
+260,Cocaine,Stimulant,map,False,Train Wrecks & Trip Disasters; Retrospective / Summary; Addiction & Habituation; Small Group (2-9),2000,47,2,False,False,2,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+263,Inhalants,Excluded,excluded_key,True,Alone; Health Problems; Bad Trips; General,2000,61,4,False,False,4,2,False,Difficult,Alone,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,1,0,3,2,3,3,-2,1,0,3,2,3,3,-2
+264,Salvia_divinorum,Dissociative,map,False,Unknown Context; Entities / Beings; Difficult Experiences; Retrospective / Summary,2001,17,4,False,False,4,1,True,Difficult,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,1,3,0,3,3,-2,0,0,3,0,3,3,-2
+269,Cocaine,Stimulant,map,False,Unknown Context; Preparation / Recipes; Retrospective / Summary,2001,27,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+273,DXM,Dissociative,map,False,Small Group (2-9); General,2000,16,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,4,3,0,1,1,3,2,4,3,0,1,2
+275,Wormwood,Other,map,False,Small Group (2-9); General,2000,14,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,2,1,1,2,0,1,1,2,3,2,2,-1
+277,Diphenhydramine,Deliriant,map,False,Difficult Experiences; Alone,2000,33,1,False,False,1,1,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,4,0,4,4,-2,0,0,4,0,4,4,-2
+279,Cocaine,Stimulant,map,False,Various; Addiction & Habituation; Combinations,2000,33,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+282,Amanitas,Deliriant,map,False,Small Group (2-9); General,2000,17,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+284,Morning_Glory,Psychedelic,map,False,Preparation / Recipes; Not Applicable,2001,59,11,False,False,11,7,True,,,0.14285714285714285,0.0,0.2857142857142857,0.14285714285714285,0.0,0.0,0.14285714285714285,0.0,0.0,0.0,0.7142857142857142,2,1,2,3,0,0,1,3,2,3,3,1,0,1
+288,DXM,Dissociative,map,False,General; Alone,2001,27,2,False,False,2,1,True,,Alone,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,0,1,2,0,0,0,1,0,1,2,0,0,0
+289,Cannabis,Cannabinoid,map,False,Combinations; First Times; Small Group (2-9),2001,37,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,2,2,1,1,1,2,4,3,3,1,1,1,2
+292,MDMA,Empathogen,map,False,Club / Bar; Sex Discussion; Glowing Experiences; Retrospective / Summary; First Times,2000,76,9,False,False,9,5,True,Positive,Large/Public,0.0,0.2,0.0,0.0,0.0,0.2,0.0,0.0,0.2,0.0,0.6000000000000001,4,2,3,0,2,1,2,4,1,3,0,2,1,2
+293,Datura,Deliriant,map,False,Alone; Difficult Experiences; First Times,2000,32,9,False,False,9,5,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.4,0.0,0.0,0.2,0.6000000000000001,0,1,3,2,3,3,-1,0,0,3,3,3,2,-2
+294,LSD,Psychedelic,map,False,Retrospective / Summary; Difficult Experiences; Various,2001,116,3,False,False,3,2,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,1,1,3,0,4,4,-2,1,2,3,1,4,3,-2
+296,Codeine,Opioid,map,False,First Times; Alone,2000,11,3,False,False,3,2,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,1,3,0,0,2,3,0,1,2,0,0,2
+297,GHB,Depressant,map,False,Depression; Health Benefits; Not Applicable,2001,19,0,False,False,0,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+300,Cocaine,Stimulant,map,False,General; Club / Bar,2001,18,2,False,False,2,2,True,,Large/Public,0.0,0.5,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,1.0,2,0,1,0,3,2,-2,2,0,1,0,3,2,-1
+301,Mushrooms,Psychedelic,map,False,Small Group (2-9); Nature / Outdoors; Mystical Experiences; First Times,2000,47,4,False,False,4,2,True,Positive,Small Group,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,1.0,4,3,4,0,0,0,2,4,3,4,0,1,0,2
+306,Datura,Deliriant,map,False,Unknown Context; Post Trip Problems; Health Problems; Difficult Experiences,2000,16,3,False,False,3,2,True,Difficult,,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,1,0,3,2,3,3,0,1,1,3,1,2,3,0
+307,Salvia_divinorum,Dissociative,map,False,Alone; General,2001,22,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+309,Codeine,Opioid,map,False,General; Unknown Context,2000,3,2,False,True,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+310,Ketamine,Dissociative,map,False,First Times; Difficult Experiences; Small Group (2-9),2000,13,2,False,False,2,2,True,Difficult,Small Group,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0,1,3,0,4,4,-2,0,1,3,1,4,4,-2
+311,Cannabis,Cannabinoid,map,False,Small Group (2-9); Mystical Experiences; Combinations; First Times,2000,18,1,False,False,1,1,True,Positive,Small Group,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,4,1,0,0,0,2,4,3,1,0,1,0,2
+312,Mushrooms,Psychedelic,map,False,Unknown Context; Combinations,2001,20,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+314,LSD,Psychedelic,map,False,Bad Trips; Train Wrecks & Trip Disasters; Post Trip Problems; Second Hand Report; First Times; Rave / Dance Event,2001,26,2,False,False,2,0,False,Difficult,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+315,Cocaine,Stimulant,map,False,Retrospective / Summary; Not Applicable,2001,26,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+316,Cocaine,Stimulant,map,False,Retrospective / Summary; Various,2000,11,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+319,LSD,Psychedelic,map,False,Rave / Dance Event; Bad Trips,2001,40,0,False,False,0,0,False,Difficult,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+320,LSD,Psychedelic,map,False,Glowing Experiences; Small Group (2-9),2001,45,0,False,False,0,0,False,Positive,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+321,5MeODiPT,Psychedelic,map,False,Combinations; Unknown Context,2000,45,10,False,False,10,6,True,,,0.0,0.16666666666666666,0.16666666666666666,0.16666666666666666,0.0,0.0,0.16666666666666666,0.0,0.0,0.0,0.6666666666666666,4,4,4,2,1,1,2,4,4,3,3,1,1,2
+324,LSD,Psychedelic,map,False,Depression; Difficult Experiences; Rave / Dance Event,2001,21,3,False,False,3,2,True,Difficult,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,3,0,3,3,0,2,2,3,0,3,3,-1
+325,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); Guides / Sitters; Train Wrecks & Trip Disasters; Bad Trips,2001,54,1,False,False,1,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+326,LSD,Psychedelic,map,False,Small Group (2-9); Nature / Outdoors; General,2001,110,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,3,1,1,1,1,3,2,4,1,1,1,1
+327,HB_Woodrose,Psychedelic,map,False,Small Group (2-9); General,2000,32,3,False,False,3,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,2,4,2,2,1,2,4,2,4,2,2,1,2
+331,Opiates,Opioid,map,False,General; Various,2000,28,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+340,MDMA,Empathogen,map,False,General; Large Group (10+),2000,21,2,False,False,2,2,True,,Large/Public,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,3,4,0,1,2,1,3,3,4,0,2,2,1
+345,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); General,2001,51,10,False,False,10,4,True,,Small Group,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.25,0.0,0.0,0.5,3,4,4,0,2,1,1,2,3,4,1,3,2,0
+348,AMT,Psychedelic,map,False,General; Small Group (2-9),2000,55,6,False,False,6,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,2,3,2,1,1,2,3,2,3,2,1,1,1
+350,Methamphetamine,Stimulant,map,False,Retrospective / Summary; Not Applicable,2001,20,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,0,3,3,-2,4,0,0,0,2,3,-1
+352,Melatonin,Other,map,False,Combinations; Unknown Context,2001,10,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+353,Amanitas,Deliriant,map,False,Small Group (2-9); Combinations,2000,64,13,False,False,13,8,True,,Small Group,0.25,0.125,0.0,0.0,0.0,0.0,0.125,0.125,0.125,0.0,0.75,4,3,4,0,0,0,2,4,3,4,2,1,1,2
+355,Cathinone,Other,map,False,General; Preparation / Recipes; Cultivation / Synthesis; Small Group (2-9),2000,25,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+356,Leonotis_leonurus,Other,map,False,General; Preparation / Recipes; Alone,2000,23,3,False,False,3,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,1,0,0,0,-1,1,0,1,0,0,0,-1
+357,Amphetamines,Stimulant,map,False,General; Retrospective / Summary; Large Group (10+),2000,128,11,False,False,11,6,True,,Large/Public,0.16666666666666666,0.0,0.16666666666666666,0.16666666666666666,0.0,0.16666666666666666,0.0,0.0,0.0,0.0,0.6666666666666666,3,0,1,0,0,0,2,3,0,1,0,0,0,2
+359,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); Difficult Experiences; Preparation / Recipes,2001,75,3,False,False,3,3,True,Difficult,Small Group,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,1.0,1,1,2,0,3,3,-1,2,2,3,1,4,4,-1
+361,Wormwood,Other,map,False,General; Unknown Context,2000,30,6,False,False,6,3,True,,,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0,0,0,0,3,1,-1,0,0,0,1,2,1,-1
+362,Absinthe,Depressant,map,False,Retrospective / Summary; General; Unknown Context,2000,21,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+363,Absinthe,Depressant,map,False,General; Small Group (2-9),2000,11,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+364,Amanitas,Deliriant,map,False,Small Group (2-9); General,2000,84,17,False,False,17,6,True,,Small Group,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.16666666666666666,0.8333333333333333,1,2,3,1,2,1,-1,1,2,3,3,3,1,-1
+365,Amanitas,Deliriant,map,False,Small Group (2-9); General,2000,26,5,False,False,5,2,True,,Small Group,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,1.0,2,1,3,0,1,1,1,2,0,3,1,2,1,0
+366,Amanitas,Deliriant,map,False,Small Group (2-9); General,2000,38,8,False,False,8,2,True,,Small Group,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,3,4,3,2,3,1,3,3,4,2,2,2,1
+367,Amanitas,Deliriant,map,False,Small Group (2-9); General,2000,13,3,False,False,3,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,1,0,2,1,0,0,0,1,0,2,1,0,0,1
+368,Amanitas,Deliriant,map,False,Small Group (2-9); General,2000,32,3,False,False,3,3,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.3333333333333333,4,1,3,2,2,2,1,4,1,3,2,2,2,1
+369,Amanitas,Deliriant,map,False,Alone; General,2000,30,6,False,False,6,5,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.4,0.0,0.0,0.0,0.0,0.4,3,1,3,1,2,2,1,3,0,3,1,2,1,1
+370,Amanitas,Deliriant,map,False,Unknown Context; Retrospective / Summary,2000,78,3,False,False,3,2,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,1,2,2,2,1,2,3,1,2,2,1,1,2
+371,Amanitas,Deliriant,map,False,Unknown Context; Combinations,2000,25,2,False,False,2,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,4,1,1,1,1,3,3,4,1,1,2,1
+372,Amanitas,Deliriant,map,False,Small Group (2-9); General,2000,16,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+373,MDMA,Empathogen,map,False,Rave / Dance Event; Difficult Experiences; General,2000,14,4,False,False,4,3,True,Difficult,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.3333333333333333,0.0,0.6666666666666666,1,0,1,1,4,4,-2,1,0,2,3,4,4,-2
+375,LSD,Psychedelic,map,False,General; Preparation / Recipes; Unknown Context,2000,5,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+376,MDMA,Empathogen,map,False,Festival / Lg. Crowd; First Times; General,2000,25,0,False,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+377,Amphetamines,Stimulant,map,False,Various; Multi-Day Experience; Combinations,2000,180,8,False,False,8,3,True,,,0.0,0.0,0.0,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.6666666666666666,3,4,4,2,1,1,2,3,4,4,2,1,0,1
+379,LSD,Psychedelic,map,False,Small Group (2-9); Health Problems; Combinations,2000,20,1,False,False,1,1,True,Difficult,Small Group,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,3,4,0,2,1,1,4,3,4,0,2,2,1
+382,LSD,Psychedelic,map,False,Unknown Context; Retrospective / Summary; Health Problems,2000,13,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+383,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); Mystical Experiences; First Times,2000,37,5,False,False,5,4,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.25,0.25,0.0,0.0,0.0,0.0,0.5,1,3,3,1,3,3,-1,1,3,3,1,4,4,-1
+384,Cannabis,Cannabinoid,map,False,Various; Combinations,2000,20,4,False,False,4,4,True,,,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,1,3,0,0,0,2,3,2,3,1,2,1,1
+385,DXM,Dissociative,map,False,Various; Difficult Experiences; First Times,2000,25,2,False,False,2,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+387,Mushrooms,Psychedelic,map,False,Various; Difficult Experiences; General,2000,44,8,False,False,8,6,True,Difficult,,0.0,0.16666666666666666,0.0,0.16666666666666666,0.0,0.0,0.0,0.16666666666666666,0.0,0.0,0.5,1,1,4,1,4,4,0,2,1,4,1,4,4,0
+388,Mushrooms,Psychedelic,map,False,Small Group (2-9); Glowing Experiences; First Times,2000,25,0,False,False,0,0,False,Positive,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+389,Mushrooms,Psychedelic,map,False,Festival / Lg. Crowd; Difficult Experiences; First Times,2000,78,1,False,False,1,0,False,Difficult,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+390,Mushrooms,Psychedelic,map,False,Large Group (10+); First Times,2000,34,4,False,False,4,3,True,,Large/Public,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.6666666666666666,2,1,3,1,3,2,0,2,1,3,2,3,2,0
+391,LSD,Psychedelic,map,False,Small Group (2-9); Post Trip Problems; Difficult Experiences,2000,23,2,False,False,2,1,True,Difficult,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,2,4,1,4,4,-2,1,1,4,2,4,4,-2
+394,MDMA,Empathogen,map,False,Small Group (2-9); Glowing Experiences; General,2000,22,0,False,False,0,0,False,Positive,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+395,LSD,Psychedelic,map,False,Festival / Lg. Crowd; General,2000,140,1,False,False,1,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+396,Morning_Glory,Psychedelic,map,False,Small Group (2-9); First Times,2000,32,4,False,False,4,3,True,,Small Group,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,0,1,1,1,0,-1,1,0,1,1,2,1,-1
+400,Voacanga_africana,Psychedelic,map,False,Train Wrecks & Trip Disasters; General; Unknown Context,2000,15,5,False,False,5,1,True,Difficult,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,0,0,2,2,1,-1,0,0,0,2,3,2,-2
+402,Datura,Deliriant,map,False,Unknown Context; Preparation / Recipes; General,2000,31,2,False,False,2,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,1,3,1,1,2,1,2,1,3,2,1,2,1
+405,Nutmeg,Deliriant,map,False,Alone; First Times,2000,17,2,False,False,2,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,3,2,0,0,2,3,1,3,1,0,0,2
+406,MDMA,Empathogen,map,False,Small Group (2-9); General,2000,36,4,False,False,4,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.5,4,2,1,0,1,0,2,4,2,1,1,1,0,2
+408,Absinthe,Depressant,map,False,Unknown Context; General,2000,11,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+409,DXM,Dissociative,map,False,Small Group (2-9); General,2000,36,3,False,False,3,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,3,3,4,2,0,1,2,3,4,4,2,1,1,1
+412,MDMA,Empathogen,map,False,Various; First Times,2000,36,4,False,False,4,2,True,,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,2,3,2,3,2,1,4,2,3,2,3,3,1
+413,MDMA,Empathogen,map,False,Festival / Lg. Crowd; First Times,2000,39,0,False,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+414,Cannabis,Cannabinoid,map,False,Various; What Was in That?; General,2000,50,2,False,False,2,2,True,,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,3,4,2,2,2,1,4,3,4,1,2,2,1
+417,Amanitas,Deliriant,map,False,Small Group (2-9); Bad Trips; Combinations,2000,28,1,False,False,1,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+418,GHB,Depressant,map,False,Small Group (2-9); Overdose; Health Problems; General,2000,25,9,False,False,9,3,True,Difficult,Small Group,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,2,0,3,3,2,3,-1,2,0,2,3,2,1,-1
+419,MDMA,Empathogen,map,False,Alone; General,2000,21,2,False,False,2,2,True,,Alone,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,4,2,0,0,0,2,4,4,2,0,0,0,2
+420,HB_Woodrose,Psychedelic,map,False,Small Group (2-9); First Times,2000,28,7,False,False,7,4,True,,Small Group,0.0,0.0,0.25,0.0,0.0,0.25,0.0,0.0,0.25,0.0,0.75,3,0,2,1,0,0,2,3,1,2,1,1,0,2
+421,MDMA,Empathogen,map,False,Small Group (2-9); First Times,2000,29,5,False,False,5,3,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,1,0,1,1,1,3,0,2,0,1,0,1
+422,Mushrooms,Psychedelic,map,False,Small Group (2-9); General,2000,73,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,2,1,3,3,0,3,2,2,1,3,3,0
+424,DXM,Dissociative,map,False,Alone; Sex Discussion; First Times,2000,78,12,False,False,12,9,True,,Alone,0.0,0.1111111111111111,0.0,0.0,0.0,0.2222222222222222,0.0,0.0,0.1111111111111111,0.2222222222222222,0.6666666666666666,3,1,2,2,1,1,1,3,1,3,2,2,2,1
+425,4HODiPT,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; General,2000,119,11,False,False,11,8,True,Difficult,Small Group,0.25,0.375,0.125,0.0,0.0,0.0,0.125,0.0,0.0,0.0,0.875,2,1,2,1,3,2,0,2,1,2,2,3,2,0
+426,Cannabis,Cannabinoid,map,False,Small Group (2-9); Difficult Experiences; General,2000,36,5,False,False,5,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,2,1,4,4,-2,1,0,3,1,4,4,-2
+427,GHB,Depressant,map,False,Unknown Context; General,2000,12,3,False,False,3,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,0,1,2,-1,2,0,0,1,2,1,-1
+428,Caffeine,Other,map,False,Small Group (2-9); Overdose; Health Problems; Train Wrecks & Trip Disasters,2000,18,5,False,False,5,4,True,Difficult,Small Group,0.0,0.0,0.0,0.25,0.0,0.25,0.0,0.0,0.0,0.25,0.75,0,0,1,3,4,3,-2,0,0,1,2,4,3,-2
+431,LSD,Psychedelic,map,False,First Times; Large Group (10+),2000,64,2,False,False,2,1,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,4,3,4,0,2,0,2,4,3,4,0,2,0,2
+435,Cocaine,Stimulant,map,False,Alone; Addiction & Habituation,2000,22,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+436,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); Nature / Outdoors; First Times; General,2000,51,3,False,False,3,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,3,3,1,1,2,1,3,3,4,1,1,2,1
+438,Nitrous_Oxide,Dissociative,map,False,General; Mystical Experiences; Retrospective / Summary; Various,2000,17,1,False,False,1,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+439,Methamphetamine,Stimulant,map,False,Addiction & Habituation; Retrospective / Summary; Various,2000,24,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+440,Cannabis,Cannabinoid,map,False,Small Group (2-9); Combinations,2000,31,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,3,1,3,3,0,3,2,3,1,3,3,0
+441,Inhalants,Excluded,excluded_key,True,Small Group (2-9); Train Wrecks & Trip Disasters,2000,34,0,False,False,0,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+442,Ketamine,Dissociative,map,False,Small Group (2-9); First Times,2000,17,2,False,False,2,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+444,LSD,Psychedelic,map,False,Festival / Lg. Crowd; Combinations; General,2000,90,5,False,False,5,2,True,,Large/Public,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,3,4,0,2,2,1,3,3,4,1,2,2,1
+446,LSD,Psychedelic,map,False,First Times; Bad Trips; Small Group (2-9),2000,45,1,False,False,1,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+448,Salvia_divinorum,Dissociative,map,False,General; Alone,2000,44,3,False,False,3,1,True,,Alone,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,4,3,4,0,2,2,1,3,3,4,0,2,2,1
+449,Cocaine,Stimulant,map,False,Various; Addiction & Habituation,2000,34,5,False,False,5,4,True,,,0.25,0.0,0.0,0.0,0.25,0.0,0.25,0.0,0.25,0.0,1.0,1,0,0,2,4,3,-2,0,0,0,2,3,3,-2
+450,Dimenhydrinate,Deliriant,map,False,Various; Difficult Experiences; General,2000,39,4,False,False,4,2,True,Difficult,,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,1,2,3,2,3,3,-1,1,2,3,3,3,3,-1
+451,LSD,Psychedelic,map,False,Small Group (2-9); Combinations,2000,66,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+452,Mushrooms,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; General,2000,13,0,False,False,0,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+453,MDMA,Empathogen,map,False,Combinations; Small Group (2-9),2000,48,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+454,DXM,Dissociative,map,False,Small Group (2-9); What Was in That?; Difficult Experiences,2000,27,6,False,False,6,4,True,Difficult,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,0,2,1,3,2,-2,0,0,2,1,3,2,-2
+458,Codeine,Opioid,map,False,Not Applicable; Preparation / Recipes,2000,23,2,False,False,2,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,1,0,0,1,3,0,0,1,0,0,2
+463,Morning_Glory,Psychedelic,map,False,General; Preparation / Recipes; Small Group (2-9),2000,22,3,False,False,3,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,2,3,0,0,1,3,1,2,3,1,0,1
+466,Valerian,Other,map,False,Unknown Context; Health Problems; General,2000,7,4,False,False,4,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+468,Nutmeg,Deliriant,map,False,Various; First Times; General,2000,30,5,False,False,5,4,True,,,0.0,0.25,0.0,0.25,0.0,0.0,0.0,0.25,0.0,0.0,0.75,3,2,4,2,0,0,2,2,2,3,3,1,1,1
+469,Ketamine,Dissociative,map,False,Alone; Post Trip Problems; Health Problems; Combinations,2000,36,7,False,False,7,7,True,Difficult,Alone,0.14285714285714285,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2857142857142857,0.42857142857142855,2,3,4,1,2,1,1,2,3,4,1,3,2,0
+472,LSD,Psychedelic,map,False,General; Small Group (2-9),2000,25,3,False,False,3,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,1,1,2,1,0,3,0,1,1,2,1,1
+473,Cocaine,Stimulant,map,False,Addiction & Habituation; Retrospective / Summary; Various,2000,27,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+474,MDMA,Empathogen,map,False,Small Group (2-9); First Times,2000,56,5,False,False,5,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,3,1,2,0,2,2,1,4,1,2,0,2,2,1
+483,Morning_Glory,Psychedelic,map,False,Unknown Context; Preparation / Recipes; General,2000,23,2,False,False,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+484,Cannabis,Cannabinoid,map,False,General; Small Group (2-9),2000,15,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+487,Mushrooms,Psychedelic,map,False,Small Group (2-9); Difficult Experiences,2000,45,3,False,False,3,2,True,Difficult,Small Group,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.5,1,1,3,2,4,3,-2,1,1,3,1,4,3,-2
+490,Cannabis,Cannabinoid,map,False,Club / Bar; Difficult Experiences; First Times,2000,42,4,False,False,4,3,True,Difficult,Large/Public,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,3,0,3,0,2,2,1,3,1,3,0,3,2,0
+492,Dimenhydrinate,Deliriant,map,False,General; Club / Bar,2000,21,2,False,False,2,1,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,4,2,3,3,-1,1,0,4,2,3,3,-1
+493,Alcohol,Depressant,map,False,Small Group (2-9); Overdose; First Times,2000,30,5,False,False,5,2,True,Difficult,Small Group,0.5,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,0,1,3,0,0,0,1,0,1,3,1,1,-1
+494,Cannabis,Cannabinoid,map,False,Small Group (2-9); Difficult Experiences; Combinations,2000,13,3,False,False,3,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+495,5MeODiPT,Psychedelic,map,False,Small Group (2-9); Sex Discussion; Combinations,2000,23,3,False,False,3,1,True,,Small Group,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,1,3,0,2,0,1,3,1,3,0,2,0,1
+497,Nitrous_Oxide,Dissociative,map,False,Alone; First Times; General,2000,22,6,False,False,6,3,True,,Alone,0.0,0.0,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,2,1,3,0,2,1,1,2,1,3,0,2,0,1
+498,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); General,2000,66,3,False,False,3,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,3,4,1,3,2,0,1,3,4,1,2,2,0
+499,Dimenhydrinate,Deliriant,map,False,General; Difficult Experiences; Alone,2000,53,0,False,False,0,0,False,Difficult,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+500,Ketamine,Dissociative,map,False,Alone; General,2000,38,2,False,False,2,2,True,,Alone,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,1.0,4,4,4,2,3,3,1,4,4,4,2,3,3,1
+501,Salvia_divinorum,Dissociative,map,False,First Times; Alone,2000,17,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+502,LSD,Psychedelic,map,False,Club / Bar; General,2000,148,14,False,False,14,7,True,,Large/Public,0.0,0.0,0.42857142857142855,0.0,0.0,0.14285714285714285,0.0,0.0,0.14285714285714285,0.0,0.7142857142857142,4,3,4,0,2,2,1,4,2,4,1,3,3,1
+506,Codeine,Opioid,map,False,Unknown Context; Glowing Experiences,2000,16,3,False,False,3,2,True,Positive,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,2,0,0,2,4,0,0,3,0,0,2
+509,Mushrooms,Psychedelic,map,False,Small Group (2-9); Mystical Experiences,2000,67,2,False,False,2,1,True,Positive,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,4,2,1,1,0,2,4,4,2,1,1,0,2
+511,MDMA,Empathogen,map,False,Large Group (10+); First Times; General,2000,53,8,False,False,8,4,True,,Large/Public,0.0,0.25,0.0,0.0,0.25,0.25,0.0,0.0,0.0,0.0,0.75,4,3,3,1,0,0,2,4,3,2,0,0,0,2
+513,LSD,Psychedelic,map,False,Bad Trips; Train Wrecks & Trip Disasters; Small Group (2-9),2000,128,7,False,False,7,3,True,Difficult,Small Group,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.6666666666666666,1,1,2,0,4,4,-2,2,1,2,0,4,4,-2
+514,2CT7,Psychedelic,map,False,Small Group (2-9); Overdose; Difficult Experiences,2000,92,9,False,False,9,5,True,Difficult,Small Group,0.4,0.0,0.0,0.0,0.4,0.0,0.0,0.0,0.0,0.0,0.8,3,2,3,1,3,3,0,3,2,3,2,3,3,0
+516,MDMA,Empathogen,map,False,First Times; Glowing Experiences; Club / Bar,2000,29,4,False,False,4,3,True,Positive,Large/Public,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,4,3,2,0,0,0,2,4,3,2,0,0,0,2
+519,Methamphetamine,Stimulant,map,False,Unknown Context; General,2000,7,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+520,DMT,Psychedelic,map,False,First Times; Large Group (10+),2000,43,2,False,False,2,1,True,,Large/Public,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,2,3,4,0,3,3,0,2,3,4,0,3,3,0
+521,Nutmeg,Deliriant,map,False,Health Problems; Post Trip Problems; Unknown Context,2000,16,3,False,False,3,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,2,3,3,2,-2,0,0,2,2,3,2,-2
+522,GHB,Depressant,map,False,Small Group (2-9); Health Problems; Difficult Experiences,2000,39,6,False,False,6,2,True,Difficult,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,0,1,2,4,3,-2,1,0,1,2,4,3,-2
+523,Dimenhydrinate,Deliriant,map,False,General; Unknown Context,2000,17,4,False,False,4,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,3,1,1,2,0,1,0,4,3,1,1,0
+524,DXM,Dissociative,map,False,Large Group (10+); First Times; General,2000,42,4,False,False,4,3,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,4,1,0,0,2,3,1,4,2,0,0,2
+528,Cacti_Mescalinecontaining,Psychedelic,map,False,Small Group (2-9); First Times; General,2000,31,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+529,MDMA,Empathogen,map,False,General; Small Group (2-9),2000,14,3,False,False,3,1,True,,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,2,3,1,4,4,0,3,2,3,0,4,4,0
+530,2CB,Psychedelic,map,False,Small Group (2-9); Combinations,2000,53,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+532,Mushrooms,Psychedelic,map,False,Small Group (2-9); First Times,2000,22,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1,0,3,0,3,3,-1,1,0,4,0,3,3,-1
+536,Methamphetamine,Stimulant,map,False,General; Various,2000,35,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+540,HB_Woodrose,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; First Times,2000,121,17,False,False,17,11,True,Difficult,Small Group,0.0,0.09090909090909091,0.0,0.0,0.0,0.09090909090909091,0.36363636363636365,0.0,0.2727272727272727,0.0,0.8181818181818182,2,1,4,0,4,4,-1,2,1,4,2,4,4,-1
+541,Nutmeg,Deliriant,map,False,Alone; Preparation / Recipes; General,2000,76,9,False,False,9,7,True,,Alone,0.5714285714285714,0.0,0.14285714285714285,0.14285714285714285,0.0,0.0,0.0,0.0,0.0,0.0,0.8571428571428571,1,0,3,2,0,0,0,1,0,2,1,0,0,0
+544,Caffeine,Other,map,False,Large Group (10+); General,2000,28,7,False,False,7,7,True,,Large/Public,0.2857142857142857,0.0,0.14285714285714285,0.2857142857142857,0.0,0.0,0.0,0.14285714285714285,0.0,0.0,0.857142857142857,3,0,1,0,0,0,2,3,0,2,0,1,0,1
+546,Inhalants,Excluded,excluded_key,True,Various; General,2000,24,2,False,False,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+547,MDMA,Empathogen,map,False,Rave / Dance Event; Glowing Experiences; First Times,2000,69,11,False,False,11,5,True,Positive,Large/Public,0.2,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.6000000000000001,4,3,2,1,3,1,2,4,3,3,1,3,2,2
+548,Dimenhydrinate,Deliriant,map,False,Small Group (2-9); Train Wrecks & Trip Disasters; General,2000,38,1,False,False,1,1,True,Difficult,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,1,4,0,3,4,-1,1,1,4,0,3,4,-1
+549,Methamphetamine,Stimulant,map,False,Small Group (2-9); Difficult Experiences; First Times; General,2000,29,2,False,False,2,1,True,Difficult,Small Group,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,0,1,0,3,3,-2,1,0,1,0,3,3,-2
+551,Dimenhydrinate,Deliriant,map,False,Difficult Experiences; Various,2000,38,3,False,False,3,2,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,1.0,1,1,4,2,3,3,-1,1,1,4,3,3,3,-1
+553,MDMA,Empathogen,map,False,Small Group (2-9); Glowing Experiences; General,2000,44,8,False,False,8,2,True,Positive,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,2,2,1,0,0,2,4,2,3,1,0,0,2
+554,Salvia_divinorum,Dissociative,map,False,First Times; Alone,2000,21,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+555,Betel_Nut,Other,map,False,Small Group (2-9); Entities / Beings; Combinations,2000,49,3,False,False,3,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+560,MDMA,Empathogen,map,False,Various; General,2000,14,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+562,Datura,Deliriant,map,False,Small Group (2-9); General,2000,39,4,False,False,4,4,True,,Small Group,0.5,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.25,1.0,1,2,4,1,3,3,-1,1,1,4,2,3,3,-1
+564,LSD,Psychedelic,map,False,Small Group (2-9); First Times,2000,66,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+567,MDMA,Empathogen,map,False,Club / Bar; First Times; General,2000,74,4,False,False,4,2,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,3,1,0,0,0,2,4,3,1,0,1,0,2
+568,Wormwood,Other,map,False,General; Small Group (2-9),2000,19,3,False,False,3,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,3,0,0,0,2,3,0,3,2,0,0,2
+570,Codeine,Opioid,map,False,Alone; General,2000,13,4,False,False,4,1,True,,Alone,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,1,1,3,0,0,2,4,1,1,3,0,0,2
+571,Ketamine,Dissociative,map,False,Alone; Glowing Experiences; General,2000,56,3,False,False,3,1,True,Positive,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,4,3,1,2,3,2,4,4,3,1,3,3,2
+572,DXM,Dissociative,map,False,Alone; General,2000,26,4,False,False,4,2,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,3,2,1,0,1,3,2,3,2,1,0,1
+573,MDMA,Empathogen,map,False,Rave / Dance Event; General,2000,21,0,False,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+574,Dimenhydrinate,Deliriant,map,False,Alone; First Times,2000,24,1,False,False,1,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,2,2,1,1,-1,1,1,2,3,1,1,-1
+575,Caffeine,Other,map,False,Small Group (2-9); Train Wrecks & Trip Disasters; Bad Trips; General,2000,27,6,False,False,6,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,3,1,3,1,2,1,0,3,1,3,1,2,2,0
+576,Codeine,Opioid,map,False,Retrospective / Summary; Addiction & Habituation; Various,2000,14,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+577,Heroin,Opioid,map,False,Various; Retrospective / Summary; General,2000,44,3,False,False,3,1,True,,,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,1,1,4,1,3,0,4,2,1,4,1,3,1
+578,5MeODiPT,Psychedelic,map,False,Alone; General,2000,17,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+580,LSD,Psychedelic,map,False,Various; Depression; Difficult Experiences,2000,48,1,False,False,1,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+582,Turbina_corymbosa,Other,map,False,Unknown Context; General,2000,9,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+584,Nutmeg,Deliriant,map,False,First Times; Small Group (2-9),2000,8,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+587,DXM,Dissociative,map,False,Small Group (2-9); First Times,2000,22,8,False,False,8,6,True,,Small Group,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,0.8333333333333333,0,0,2,1,2,1,-1,0,0,2,3,2,1,-1
+588,Nutmeg,Deliriant,map,False,General; Small Group (2-9),2000,28,5,False,False,5,5,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.0,0.2,2,0,2,2,0,0,1,2,1,2,2,0,0,1
+589,Cannabis,Cannabinoid,map,False,General; Alone,2000,30,1,False,False,1,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+590,Mescaline,Psychedelic,map,False,Various; First Times; General,2000,16,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+593,Amphetamines,Stimulant,map,False,First Times; Large Group (10+),2000,34,7,False,False,7,3,True,,Large/Public,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,3,0,0,0,0,0,2,3,0,1,0,0,0,2
+594,DXM,Dissociative,map,False,General; Retrospective / Summary; Small Group (2-9),2000,50,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+595,Mushrooms,Psychedelic,map,False,General; Small Group (2-9),2000,38,1,False,False,1,1,True,,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,4,1,3,3,1,3,3,4,1,3,3,1
+597,GHB,Depressant,map,False,Small Group (2-9); Overdose; Difficult Experiences,2000,18,5,False,False,5,2,True,Difficult,Small Group,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,1.0,1,0,1,4,3,3,-2,1,0,1,3,3,2,-2
+598,Mushrooms,Psychedelic,map,False,Small Group (2-9); General,2000,53,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+601,Cannabis,Cannabinoid,map,False,Combinations; Alone,2000,11,2,False,False,2,2,True,,Alone,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,0.0,0.0,1.0,3,0,1,3,0,0,1,3,1,1,3,0,0,2
+602,MDMA,Empathogen,map,False,Rave / Dance Event; Difficult Experiences,2000,19,6,False,False,6,3,True,Difficult,Large/Public,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,2,0,0,0,3,3,-1,2,0,1,2,4,3,-1
+604,Brugmansia,Deliriant,map,False,First Times; Unknown Context,2000,11,4,False,False,4,3,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333,1.0,1,0,1,0,0,0,1,1,0,3,2,1,1,0
+605,DXM,Dissociative,map,False,Unknown Context; Retrospective / Summary; General,2000,9,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+606,MDMA,Empathogen,map,False,Small Group (2-9); First Times,2000,31,3,False,False,3,2,True,,Small Group,0.0,0.0,0.5,0.0,0.0,0.0,0.5,0.0,0.0,0.0,1.0,4,3,2,0,1,0,2,4,3,2,0,1,0,2
+607,MDMA,Empathogen,map,False,Club / Bar; Combinations,2000,47,3,False,False,3,2,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,4,1,1,1,2,2,1,3,1,1,0,2,2,1
+608,LSD,Psychedelic,map,False,Small Group (2-9); First Times,2000,131,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,3,4,1,2,1,2,4,3,4,1,2,1,2
+611,DXM,Dissociative,map,False,Alone; General,2000,50,5,False,False,5,2,True,,Alone,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,3,1,4,1,2,2,1,4,1,4,2,2,2,1
+612,Mushrooms,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; First Times,2000,32,0,False,False,0,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+614,Caffeine,Other,map,False,Combinations; Small Group (2-9),2000,38,5,False,False,5,2,True,,Small Group,0.0,0.0,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0,3,0,2,1,2,2,0,3,0,2,2,3,3,0
+615,Cocaine,Stimulant,map,False,First Times; Small Group (2-9),2000,23,1,False,False,1,1,True,,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,0,0,0,0,0,2,4,0,1,1,1,0,2
+617,Cannabis,Cannabinoid,map,False,Alone; Mystical Experiences; General,2000,34,2,False,False,2,0,False,Positive,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+618,Pharmaceuticals,Excluded,excluded_key,True,Alone; Post Trip Problems; Overdose; Difficult Experiences,2000,22,4,False,False,4,1,False,Difficult,Alone,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,0,4,0,0,0,1,1,0,4,1,2,1,-1
+620,MDMA,Empathogen,map,False,Rave / Dance Event; First Times,2000,27,2,False,False,2,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+623,Tobacco,Other,map,False,General; Small Group (2-9),2000,36,6,False,False,6,5,True,,Small Group,0.0,0.0,0.0,0.0,0.6,0.0,0.0,0.0,0.0,0.0,0.6,3,0,2,0,0,0,2,3,0,2,0,1,0,2
+624,LSD,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; First Times,2000,85,2,False,False,2,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+625,Nutmeg,Deliriant,map,False,General; Rave / Dance Event,2000,21,0,False,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+631,Codeine,Opioid,map,False,Unknown Context; Addiction & Habituation; Preparation / Recipes; General,2000,11,2,False,False,2,2,True,,,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,2,0,0,1,1,1,0,3,0,0,3,1,1,1
+632,Ketamine,Dissociative,map,False,Unknown Context; Mystical Experiences; Combinations,2000,42,2,False,False,2,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+633,Ketamine,Dissociative,map,False,Combinations; Small Group (2-9),2000,51,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,3,4,4,1,2,3,1,3,4,4,1,2,2,1
+636,Morning_Glory,Psychedelic,map,False,General; Small Group (2-9),2000,35,4,False,False,4,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+637,14Butanediol,Depressant,map,False,Various; General,2000,11,2,False,False,2,2,True,,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,0,0,0,0,0,2,3,0,1,2,0,0,2
+638,Methamphetamine,Stimulant,map,False,Club / Bar; Post Trip Problems; General,2000,31,4,False,False,4,1,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,3,0,1,0,3,2,0,3,0,1,1,3,2,0
+640,Nutmeg,Deliriant,map,False,Small Group (2-9); First Times; General,2000,44,6,False,False,6,3,True,,Small Group,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,1,1,3,3,2,1,-1,1,0,3,4,2,1,-1
+644,HB_Woodrose,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; General,2000,53,8,False,False,8,2,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.5,1.0,2,1,3,2,4,4,-2,2,1,2,1,3,3,0
+645,Cannabis,Cannabinoid,map,False,Small Group (2-9); General,2000,34,4,False,False,4,2,True,,Small Group,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,0.0,0.0,1.0,4,3,3,1,0,0,2,4,3,3,1,0,0,2
+647,Mushrooms,Psychedelic,map,False,General; Difficult Experiences; Various,2000,50,1,False,False,1,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+649,MDMA,Empathogen,map,False,Various; Difficult Experiences; What Was in That?; Overdose; Health Problems,2000,97,20,False,False,20,8,True,Difficult,,0.0,0.125,0.0,0.0,0.25,0.125,0.125,0.0,0.125,0.0,0.75,2,1,1,1,3,3,0,2,1,1,2,4,3,-1
+650,MDMA,Empathogen,map,False,First Times; Various,2000,19,5,False,False,5,2,True,,,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,3,3,1,2,2,1,4,4,3,1,2,2,1
+652,Cocaine,Stimulant,map,False,Addiction & Habituation; Various,2000,19,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,0,3,3,-2,2,0,0,1,3,3,-2
+656,Dimenhydrinate,Deliriant,map,False,General; Alone,2000,50,7,False,False,7,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,3,3,4,1,3,3,1,3,3,4,1,3,2,1
+659,Datura,Deliriant,map,False,General; Small Group (2-9),2000,80,10,False,False,10,8,True,,Small Group,0.25,0.125,0.0,0.0,0.0,0.0,0.0,0.125,0.125,0.0,0.625,1,0,4,2,4,4,-2,1,1,4,2,4,4,-1
+660,LSD,Psychedelic,map,False,Difficult Experiences; Small Group (2-9),2000,31,1,False,False,1,1,True,Difficult,Small Group,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,4,2,3,3,0,3,3,4,1,2,2,1
+661,LSD,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; General,2000,73,3,False,False,3,1,True,Difficult,Small Group,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,4,0,2,2,0,3,3,4,0,3,2,0
+663,Mushrooms,Psychedelic,map,False,General; Alone,2000,18,1,False,False,1,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,2,4,2,0,0,2,4,2,4,1,0,0,2
+665,Cocaine,Stimulant,map,False,Combinations; Health Problems; Small Group (2-9),2000,6,1,False,False,1,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+666,Cocaine,Stimulant,map,False,Various; Addiction & Habituation; Combinations,2000,55,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+667,DXM,Dissociative,map,False,Alone; General,2000,25,2,False,False,2,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,3,4,1,2,3,0,2,3,4,1,2,2,0
+669,Diphenhydramine,Deliriant,map,False,Small Group (2-9); Difficult Experiences,2000,43,20,False,False,20,14,True,Difficult,Small Group,0.21428571428571427,0.07142857142857142,0.07142857142857142,0.07142857142857142,0.07142857142857142,0.0,0.14285714285714285,0.0,0.07142857142857142,0.0,0.7142857142857142,0,0,0,4,1,1,-2,0,0,0,4,3,1,-2
+672,LSD,Psychedelic,map,False,General; Various,2000,71,4,False,False,4,3,True,,,0.0,0.3333333333333333,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,4,3,4,1,0,0,2,3,3,4,1,1,0,2
+673,Sleep_Deprivation,Other,nondrug,False,Various; General,2000,23,8,True,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+674,Inhalants,Excluded,excluded_key,True,Various; Post Trip Problems; Health Problems; Retrospective / Summary,2000,29,7,False,False,7,2,False,Difficult,,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,1,3,3,3,3,-1,3,1,3,3,3,3,-1
+675,LSD,Psychedelic,map,False,General; Nature / Outdoors; Small Group (2-9),2000,14,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+676,LSD,Psychedelic,map,False,Various; Difficult Experiences; First Times,2000,47,6,False,False,6,3,True,Difficult,,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,1.0,1,1,3,0,4,4,-1,1,1,3,0,4,4,-2
+678,Absinthe,Depressant,map,False,Retrospective / Summary; Unknown Context,2000,16,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+682,Brugmansia,Deliriant,map,False,Difficult Experiences; Various,2000,25,1,False,False,1,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+684,Mushrooms,Psychedelic,map,False,Small Group (2-9); Mystical Experiences; General,2000,28,3,False,False,3,0,False,Positive,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+687,LSD,Psychedelic,map,False,Rave / Dance Event; Entities / Beings; Bad Trips,2000,56,3,False,False,3,1,True,Difficult,Large/Public,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,1,3,0,4,4,-2,1,1,3,0,4,4,-2
+690,Methamphetamine,Stimulant,map,False,Health Problems; Unknown Context,2000,9,1,False,False,1,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,3,3,-2,0,0,0,0,3,2,-2
+692,LSD,Psychedelic,map,False,Difficult Experiences; Small Group (2-9),2000,34,0,False,False,0,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+695,Salvia_divinorum,Dissociative,map,False,Alone; General,2000,16,1,False,False,1,1,True,,Alone,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3,2,2,0,3,3,1,3,2,2,0,3,3,1
+696,MDMA,Empathogen,map,False,Small Group (2-9); General,2000,45,4,False,False,4,3,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,4,3,2,0,1,1,2,4,3,2,0,0,1,2
+697,Cocaine,Stimulant,map,False,Retrospective / Summary; Addiction & Habituation; Health Problems; Depression; Unknown Context,2000,24,3,False,False,3,1,True,Difficult,,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3,0,0,1,4,3,-2,3,0,0,1,4,3,-2
+699,Inhalants,Excluded,excluded_key,True,Various; General,2000,22,2,False,False,2,2,False,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,2,0,0,0,1,3,1,3,0,0,0,2
+701,Mushrooms,Psychedelic,map,False,Alone; General,2000,24,2,False,False,2,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+702,2CB,Psychedelic,map,False,Various; General,2000,14,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+705,Cocaine,Stimulant,map,False,Small Group (2-9); Addiction & Habituation; General,2000,12,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3,0,0,0,2,3,0,3,0,0,2,2,3,0
+708,Dimenhydrinate,Deliriant,map,False,Difficult Experiences; Various,2000,28,6,False,False,6,4,True,Difficult,,0.25,0.0,0.25,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.75,1,1,3,2,3,3,-1,1,0,2,3,2,2,-1
+709,GHB,Depressant,map,False,Various; Retrospective / Summary; General,2000,19,2,False,False,2,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,4,1,1,1,0,0,2,4,2,1,1,0,0,2
+710,Morning_Glory,Psychedelic,map,False,Various; General,2000,67,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+712,Datura,Deliriant,map,False,Large Group (10+); General,2000,19,2,False,False,2,1,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,4,0,3,3,-1,1,1,4,3,3,3,-1
+713,Cocaine,Stimulant,map,False,Various; Retrospective / Summary; General,2000,20,3,False,False,3,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,0,2,2,0,4,0,1,0,3,2,1
+714,LSD,Psychedelic,map,False,Difficult Experiences; First Times; General; Various,2000,22,1,False,False,1,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,1,2,1,3,3,0,3,1,2,1,3,3,0
+718,LSD,Psychedelic,map,False,Bad Trips; Small Group (2-9),2000,13,0,False,False,0,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+719,Cannabis,Cannabinoid,map,False,General; Small Group (2-9),2000,26,4,False,False,4,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,4,0,1,2,1,3,1,4,1,0,2,2
+720,Mushrooms,Psychedelic,map,False,Health Problems; Unknown Context,2000,7,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+722,Cannabis,Cannabinoid,map,False,Various; Overdose; Health Problems,2000,44,7,False,False,7,2,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,4,0,1,2,1,1,2,4,1,2,3,2,2,1
+723,Salvia_divinorum,Dissociative,map,False,Various; Retrospective / Summary,2000,17,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+724,Nitrous_Oxide,Dissociative,map,False,Health Problems; Unknown Context,2000,4,2,False,True,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+725,Morning_Glory,Psychedelic,map,False,Difficult Experiences; Retrospective / Summary; Unknown Context,2000,5,1,False,False,1,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+727,Salvia_divinorum,Dissociative,map,False,First Times; Small Group (2-9),2000,14,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+731,LSD,Psychedelic,map,False,Small Group (2-9); Difficult Experiences,2000,60,5,False,False,5,5,True,Difficult,Small Group,0.0,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.2,0.0,0.4,2,3,4,0,4,4,-1,2,3,4,0,4,4,-2
+733,MDMA,Empathogen,map,False,Club / Bar; General,2000,35,4,False,False,4,2,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,4,3,3,1,1,0,2,3,3,3,1,1,0,2
+737,Salvia_divinorum,Dissociative,map,False,Unknown Context; Preparation / Recipes,2000,8,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+738,Alcohol,Depressant,map,False,Club / Bar; Train Wrecks & Trip Disasters,2000,30,1,False,False,1,0,False,Difficult,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+739,TMA2,Psychedelic,map,False,Small Group (2-9); General,2000,47,7,False,False,7,4,True,,Small Group,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,1,1,2,1,0,0,0,1,1,1,1,0,0,0
+741,Cannabis,Cannabinoid,map,False,Alone; Mystical Experiences; General,2000,35,1,False,False,1,1,True,Positive,Alone,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,3,3,1,3,3,1,4,3,3,0,3,3,2
+744,Nutmeg,Deliriant,map,False,General; Preparation / Recipes; Alone,2000,33,4,False,False,4,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+745,Cannabis,Cannabinoid,map,False,Small Group (2-9); Difficult Experiences; General,2000,59,6,False,False,6,4,True,Difficult,Small Group,0.25,0.5,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,1,3,3,3,3,1,2,1,3,3,3,3,1
+747,Cannabis,Cannabinoid,map,False,Alone; Mystical Experiences,2000,30,4,False,False,4,1,True,Positive,Alone,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,3,3,4,2,1,1,2,2,3,3,2,1,1,1
+748,Nutmeg,Deliriant,map,False,First Times; Alone,2000,37,5,False,False,5,2,True,,Alone,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,1,0,1,3,3,3,-2,1,0,1,3,3,3,-2
+750,5MeODiPT,Psychedelic,map,False,First Times; Small Group (2-9),2000,23,3,False,False,3,2,True,,Small Group,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,0.0,1.0,4,1,4,0,1,1,2,4,1,4,0,1,0,2
+752,LSD,Psychedelic,map,False,Various; Difficult Experiences,2000,26,3,False,False,3,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,4,0,4,4,-1,1,2,4,1,4,4,-2
+753,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); Difficult Experiences; General,2000,50,1,False,False,1,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,4,3,0,2,2,1,2,4,3,0,2,2,0
+754,Mushrooms,Psychedelic,map,False,Festival / Lg. Crowd; Difficult Experiences; General,2000,41,3,False,False,3,2,True,Difficult,Large/Public,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,2,3,1,4,3,0,2,2,3,1,4,3,0
+757,Datura,Deliriant,map,False,First Times; Difficult Experiences; Multi-Day Experience; Various,2000,17,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+758,MDMA,Empathogen,map,False,Various; What Was in That?; Health Problems; Difficult Experiences,2000,48,4,False,False,4,2,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,1,3,1,4,4,-2,2,1,3,2,4,4,-2
+761,LSD,Psychedelic,map,False,Small Group (2-9); General,2000,83,10,False,False,10,6,True,,Small Group,0.0,0.0,0.16666666666666666,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.5,3,1,4,1,2,1,1,3,2,4,1,1,1,1
+763,MDMA,Empathogen,map,False,Various; Glowing Experiences; First Times,2000,81,5,False,False,5,3,True,Positive,,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,0.0,1.0,4,3,3,0,1,0,2,4,3,3,1,2,1,2
+765,Inhalants_Nitrites,Other,map,False,Alone; Health Problems; Combinations,2000,17,6,False,False,6,2,True,Difficult,Alone,0.0,0.0,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,1,3,0,2,2,-1,0,1,2,0,1,0,-1
+767,Mushrooms,Psychedelic,map,False,Various; General,2000,46,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,4,3,3,0,0,0,2,4,3,3,1,0,0,2
+768,Dimenhydrinate,Deliriant,map,False,General; Various,2000,39,8,False,False,8,5,True,,,0.2,0.2,0.0,0.0,0.0,0.2,0.2,0.2,0.0,0.0,1.0,1,0,4,2,4,4,-2,2,0,4,3,4,4,-2
+770,Inhalants,Excluded,excluded_key,True,Small Group (2-9); General,2000,11,3,False,False,3,2,False,,Small Group,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,0,0,1,0,0,2,3,0,3,1,1,1,1
+773,DXM,Dissociative,map,False,Unknown Context; Retrospective / Summary,2000,17,3,False,False,3,2,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,4,3,4,1,0,0,2,4,3,4,1,1,1,2
+774,Nitrous_Oxide,Dissociative,map,False,Small Group (2-9); First Times,2000,39,14,False,False,14,4,True,,Small Group,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,4,2,4,0,0,0,2,3,3,4,1,0,0,2
+775,DXM,Dissociative,map,False,Various; General,2000,53,9,False,False,9,5,True,,,0.0,0.0,0.0,0.2,0.0,0.0,0.0,0.2,0.0,0.2,0.6000000000000001,3,2,4,2,3,3,0,3,2,4,3,3,3,0
+776,Cocaine,Stimulant,map,False,Various; Health Problems; Difficult Experiences,2000,36,2,False,False,2,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+779,Mushrooms,Psychedelic,map,False,Small Group (2-9); General,2000,31,2,False,False,2,1,True,,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,4,1,1,1,1,3,3,4,1,2,1,1
+781,Dimenhydrinate,Deliriant,map,False,General; Alone,2000,8,1,False,False,1,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,0,0,0,0,0,1,0,0,1
+783,Codeine,Opioid,map,False,First Times; Various,2000,39,6,False,False,6,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,1,3,0,0,1,2,0,1,1,0,0,1
+784,Hydrocodone,Opioid,map,False,Small Group (2-9); Health Problems; Difficult Experiences,2000,52,20,False,False,20,9,True,Difficult,Small Group,0.0,0.2222222222222222,0.0,0.0,0.0,0.1111111111111111,0.0,0.4444444444444444,0.0,0.0,0.7777777777777778,2,0,1,3,1,1,0,2,0,1,4,2,1,-1
+786,MDMA,Empathogen,map,False,Various; Addiction & Habituation; Retrospective / Summary,2000,13,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+788,Methamphetamine,Stimulant,map,False,Retrospective / Summary; Addiction & Habituation; Various,2000,49,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+792,Morning_Glory,Psychedelic,map,False,Unknown Context; Health Problems,2000,20,4,False,False,4,2,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,2,0,3,3,-2,0,1,2,1,3,3,-2
+793,Nutmeg,Deliriant,map,False,Small Group (2-9); General,2000,23,3,False,False,3,1,True,,Small Group,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3,1,2,2,0,0,2,2,1,2,2,1,0,1
+796,LSD,Psychedelic,map,False,Bad Trips; Health Problems; Post Trip Problems; Unknown Context,2000,5,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+798,Mushrooms,Psychedelic,map,False,Large Group (10+); Post Trip Problems; Bad Trips,2000,40,7,False,False,7,4,True,Difficult,Large/Public,0.0,0.0,0.0,0.0,0.0,0.25,0.25,0.0,0.0,0.0,0.5,1,0,2,0,4,4,-2,1,0,2,1,4,4,-2
+800,DXM,Dissociative,map,False,Small Group (2-9); General,2000,50,9,False,False,9,3,True,,Small Group,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.6666666666666666,3,3,3,2,1,1,2,3,3,3,3,1,1,2
+801,Dimenhydrinate,Deliriant,map,False,Difficult Experiences; Train Wrecks & Trip Disasters; Various,2000,54,10,False,False,10,4,True,Difficult,,0.0,0.25,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.5,1,0,4,1,3,3,-1,1,1,4,3,3,2,-1
+802,DXM,Dissociative,map,False,Retrospective / Summary; Health Problems; Various,2000,14,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+803,Codeine,Opioid,map,False,Retrospective / Summary; Alone,2000,18,2,False,False,2,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+804,14Butanediol,Depressant,map,False,Addiction & Habituation; Unknown Context,2000,8,3,False,False,3,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,2,3,3,-2,0,0,0,2,3,2,-2
+807,Datura,Deliriant,map,False,Difficult Experiences; Small Group (2-9),2000,28,3,False,False,3,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,3,3,3,4,-2,0,1,2,3,3,3,-2
+813,Morning_Glory,Psychedelic,map,False,Small Group (2-9); First Times,2000,48,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+816,Caffeine,Other,map,False,Health Problems; Retrospective / Summary; Various,2000,34,3,False,False,3,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+819,LSD,Psychedelic,map,False,Small Group (2-9); Retrospective / Summary,2000,99,4,False,False,4,3,True,,Small Group,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,1.0,3,2,3,1,2,2,1,3,2,3,1,2,1,1
+820,Nitrous_Oxide,Dissociative,map,False,Small Group (2-9); Combinations,2000,38,7,False,False,7,5,True,,Small Group,0.2,0.0,0.6,0.0,0.0,0.0,0.0,0.2,0.0,0.0,1.0,3,0,3,2,4,4,-1,3,1,3,2,4,4,-2
+823,MDMA,Empathogen,map,False,General; Various,2000,45,2,False,False,2,1,True,,,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,4,0,2,0,1,1,2,4,1,2,0,1,1,2
+827,Cannabis,Cannabinoid,map,False,General; Alone,2000,22,3,False,False,3,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+828,DXM,Dissociative,map,False,Health Problems; General; Small Group (2-9),2000,18,2,False,False,2,2,True,Difficult,Small Group,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,2,1,3,0,3,2,0,2,1,3,0,3,3,0
+830,Nutmeg,Deliriant,map,False,Various; General,2000,19,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+832,5MeODMT,Psychedelic,map,False,General; Unknown Context,2000,17,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+836,LSD,Psychedelic,map,False,Small Group (2-9); First Times,2000,29,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+837,Alcohol,Depressant,map,False,Various; Train Wrecks & Trip Disasters; Combinations,2000,15,2,False,False,2,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,1,4,1,3,3,0,2,1,3,1,3,3,0
+838,Methamphetamine,Stimulant,map,False,General; Addiction & Habituation; Small Group (2-9),2000,103,7,False,False,7,2,True,,Small Group,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,3,4,0,2,1,2,4,3,4,0,2,2,1
+839,Alcohol,Depressant,map,False,Alone; Mystical Experiences,2000,86,17,False,False,17,6,True,Positive,Alone,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,0.0,0.5,2,4,3,3,1,1,1,2,3,3,2,3,2,0
+841,LSD,Psychedelic,map,False,Various; General,2000,95,2,False,False,2,1,True,,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,3,4,1,3,3,0,2,3,4,1,3,3,0
+842,Mushrooms,Psychedelic,map,False,Various; Difficult Experiences,2000,21,1,False,False,1,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,3,1,4,4,-2,1,0,3,1,4,4,-2
+843,MDMA,Empathogen,map,False,Small Group (2-9); What Was in That?; Sex Discussion; Glowing Experiences; First Times,2000,38,4,False,False,4,3,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,4,0,0,0,0,0,2,4,0,1,1,0,0,2
+844,LSD,Psychedelic,map,False,Small Group (2-9); Depression; Difficult Experiences,2000,17,3,False,False,3,2,True,Difficult,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,0,3,1,4,4,-2,0,0,3,1,4,4,-2
+845,Caffeine,Other,map,False,Addiction & Habituation; Retrospective / Summary; Various,2000,20,9,False,False,9,8,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.125,0.125,3,0,0,0,1,0,1,3,0,0,1,2,1,1
+847,Absinthe,Depressant,map,False,First Times; Club / Bar,2000,31,3,False,False,3,3,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,3,1,1,1,0,0,2,3,0,1,0,0,0,2
+850,Datura,Deliriant,map,False,Various; Post Trip Problems; Overdose; Train Wrecks & Trip Disasters; Health Problems,2000,58,10,False,False,10,6,True,Difficult,,0.3333333333333333,0.0,0.0,0.16666666666666666,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.8333333333333333,0,0,3,3,4,4,-2,0,0,2,3,4,4,-2
+852,DXM,Dissociative,map,False,Various; General,2000,23,5,False,False,5,5,True,,,0.0,0.2,0.2,0.0,0.0,0.0,0.0,0.4,0.0,0.0,0.8,1,0,3,3,3,3,-1,1,0,2,3,3,3,-1
+854,Cannabis,Cannabinoid,map,False,Small Group (2-9); General,2000,20,2,False,False,2,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+856,5MeODMT,Psychedelic,map,False,Glowing Experiences; Small Group (2-9),2000,44,9,False,False,9,2,True,Positive,Small Group,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,1.0,4,4,3,0,0,0,2,4,4,4,0,1,0,2
+857,Morning_Glory,Psychedelic,map,False,Health Problems; General; Small Group (2-9),2000,37,8,False,False,8,2,True,Difficult,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,1,3,2,3,2,-1,1,0,2,2,3,2,-1
+859,Nitrous_Oxide,Dissociative,map,False,Alone; General,2000,23,3,False,False,3,2,True,,Alone,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,3,1,2,1,0,1,2,4,1,3,1,0,1,2
+864,MDMA,Empathogen,map,False,Club / Bar; General,2000,13,2,False,False,2,1,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,3,2,0,0,0,2,4,3,2,0,0,0,2
+866,2CB,Psychedelic,map,False,Various; Difficult Experiences; Combinations; General,2000,26,1,False,False,1,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,3,4,0,2,2,1,4,3,4,1,2,2,1
+867,LSD,Psychedelic,map,False,Various; General,2001,136,4,False,False,4,3,True,,,0.0,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,1.0,3,2,4,1,3,3,0,3,2,4,0,3,3,1
+873,Caffeine,Other,map,False,General; Difficult Experiences; Overdose; Alone,2000,23,2,False,False,2,1,True,Difficult,Alone,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,0,3,1,3,2,-1,1,0,2,1,3,3,-1
+874,Caffeine,Other,map,False,Health Problems; Combinations; Small Group (2-9),2000,25,9,False,False,9,5,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.2,0.4,0.0,0.8,2,0,0,1,1,0,1,2,0,1,2,2,1,0
+875,Salvia_divinorum,Dissociative,map,False,Alone; Sex Discussion; First Times,2000,38,4,False,False,4,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,3,4,0,1,0,2,3,3,4,1,1,0,2
+879,Nutmeg,Deliriant,map,False,Various; General,2000,22,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+880,LSD,Psychedelic,map,False,Small Group (2-9); Combinations; General,2000,17,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+881,Cocaine,Stimulant,map,False,Various; Retrospective / Summary,2000,35,2,False,False,2,2,True,,,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3,0,0,0,0,1,1,3,0,0,0,0,0,1
+883,5MeODMT,Psychedelic,map,False,General; Unknown Context,2000,12,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+884,MDMA,Empathogen,map,False,Rave / Dance Event; Difficult Experiences; Combinations,2000,45,3,False,False,3,0,False,Difficult,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+885,Cocaine,Stimulant,map,False,Various; Addiction & Habituation,2000,46,4,False,False,4,2,True,,,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,4,0,2,0,3,3,0,4,0,3,0,3,4,-1
+886,MDMA,Empathogen,map,False,Large Group (10+); First Times,2000,44,3,False,False,3,2,True,,Large/Public,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,3,1,1,0,0,2,4,3,1,2,0,0,2
+891,Morning_Glory,Psychedelic,map,False,Alone; General,2000,23,1,False,False,1,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+892,Mushrooms,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; First Times,2000,41,5,False,False,5,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,1,3,1,3,2,0,2,2,3,1,3,3,0
+893,Harmala_Alkaloids,Psychedelic,harmala_cosubstance_kept,False,Combinations; General; Difficult Experiences; Various,2000,204,7,False,False,7,4,True,Difficult,,0.0,0.25,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.5,4,3,4,0,2,2,2,4,3,4,1,2,2,2
+894,Salvia_divinorum,Dissociative,map,False,Various; Bad Trips; Retrospective / Summary,2000,35,2,False,False,2,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,2,3,0,4,3,-2,0,1,3,0,4,3,-2
+895,DXM,Dissociative,map,False,Alone; General,2000,20,2,False,False,2,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,1,0,0,0,-1,1,1,2,2,0,0,-1
+896,5MeODiPT,Psychedelic,map,False,Small Group (2-9); First Times,2000,48,9,False,False,9,2,True,,Small Group,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,1,3,1,0,0,1,3,1,3,1,1,0,1
+897,DXM,Dissociative,map,False,Various; General,2000,95,5,False,False,5,3,True,,,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.6666666666666666,3,3,4,1,2,2,1,3,3,4,1,2,2,1
+898,Salvia_divinorum,Dissociative,map,False,General; Small Group (2-9),2000,14,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,0,0,0,4,4,-2,0,0,0,0,4,4,-2
+899,Datura,Deliriant,map,False,Various; Difficult Experiences; General,2000,29,4,False,False,4,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+904,Alcohol,Depressant,map,False,Various; Sex Discussion; Difficult Experiences; First Times,2000,88,13,False,False,13,11,True,Difficult,,0.0,0.09090909090909091,0.09090909090909091,0.0,0.0,0.09090909090909091,0.09090909090909091,0.0,0.0,0.2727272727272727,0.6363636363636364,3,2,3,2,3,4,-1,3,2,3,2,3,3,0
+907,DXM,Dissociative,map,False,Various; General,2000,29,3,False,False,3,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,1,4,2,3,3,0,1,0,4,2,4,3,-2
+909,Caffeine,Other,map,False,Small Group (2-9); General,2000,30,5,False,False,5,4,True,,Small Group,0.0,0.0,0.0,0.25,0.0,0.25,0.0,0.0,0.0,0.0,0.5,3,1,3,0,2,2,1,3,1,3,1,2,2,1
+913,Mushrooms,Psychedelic,map,False,Various; Bad Trips,2000,50,3,False,False,3,2,True,Difficult,,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.5,0.0,0.0,1.0,2,3,4,1,4,4,-1,1,2,3,0,4,4,-2
+914,Nutmeg,Deliriant,map,False,Alone; Difficult Experiences; General,2000,22,4,False,False,4,4,True,Difficult,Alone,0.5,0.0,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.75,3,1,4,2,4,4,-1,2,1,4,2,4,4,-2
+916,Morning_Glory,Psychedelic,map,False,General; Health Problems; Large Group (10+),2000,13,9,False,False,9,7,True,Difficult,Large/Public,0.42857142857142855,0.14285714285714285,0.14285714285714285,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,0.0,0.857142857142857,0,0,0,0,3,2,-2,0,0,0,1,2,1,-2
+917,Dimenhydrinate,Deliriant,map,False,Various; Train Wrecks & Trip Disasters,2000,49,4,False,False,4,3,True,Difficult,,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.6666666666666666,2,1,4,2,3,4,0,3,1,4,2,3,4,0
+924,Diphenhydramine,Deliriant,map,False,Alone; Difficult Experiences; First Times,2001,18,3,False,False,3,2,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.5,2,0,4,0,2,1,-1,2,0,4,3,3,2,-2
+929,MDMA,Empathogen,map,False,Various; First Times; General,2000,47,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+930,Nutmeg,Deliriant,map,False,Alone; General,2000,20,6,False,False,6,4,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.0,0.5,0.75,1,0,2,3,0,0,1,1,0,2,3,0,0,1
+931,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); Guides / Sitters; Retrospective / Summary,2000,82,6,False,False,6,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+932,Cannabis,Cannabinoid,map,False,Various; Health Problems; Train Wrecks & Trip Disasters,2000,48,11,False,False,11,4,True,Difficult,,0.0,0.0,0.0,0.75,0.0,0.0,0.0,0.0,0.0,0.0,0.75,0,1,3,1,4,4,-2,0,0,3,1,4,4,-2
+933,MDMA,Empathogen,map,False,Small Group (2-9); Health Problems; Bad Trips,2000,28,6,False,False,6,4,True,Difficult,Small Group,0.25,0.25,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,1.0,0,0,1,0,4,4,-2,2,0,1,0,4,4,-1
+936,Mushrooms,Psychedelic,map,False,Small Group (2-9); General,2000,36,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,4,4,4,1,2,2,2,3,4,4,1,2,1,1
+939,Salvia_divinorum,Dissociative,map,False,Alone; Difficult Experiences; Retrospective / Summary; General,2001,66,7,False,False,7,2,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,3,1,4,4,-2,1,1,3,1,4,4,-2
+940,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); Mystical Experiences; General,2001,54,6,False,False,6,2,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,3,3,0,3,2,1,3,3,3,2,2,2,1
+941,Valerian,Other,map,False,Retrospective / Summary; Various,2000,12,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+945,Mushrooms,Psychedelic,map,False,Small Group (2-9); General,2000,29,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+947,LSD,Psychedelic,map,False,Various; Train Wrecks & Trip Disasters; Difficult Experiences,2000,182,15,False,False,15,8,True,Difficult,,0.0,0.25,0.125,0.0,0.0,0.125,0.0,0.0,0.0,0.0,0.5,2,1,4,0,4,4,-1,2,2,4,1,4,4,-1
+948,Pharmaceuticals,Excluded,excluded_key,True,General; Small Group (2-9),2000,11,2,False,False,2,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+949,LSD,Psychedelic,map,False,Various; Retrospective / Summary,2000,25,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+951,GHB,Depressant,map,False,Health Problems; Difficult Experiences; Club / Bar,2000,14,4,False,False,4,2,True,Difficult,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,1.0,2,0,1,1,1,1,0,2,0,0,2,1,1,0
+952,Inhalants,Excluded,excluded_key,True,General; Health Problems; Unknown Context,2000,21,10,False,False,10,5,False,Difficult,,0.0,0.2,0.0,0.0,0.4,0.0,0.0,0.0,0.0,0.0,0.6000000000000001,1,0,2,1,2,1,-1,1,0,2,2,1,0,-1
+954,Dimenhydrinate,Deliriant,map,False,First Times; Alone,2000,42,7,False,False,7,3,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,4,2,3,3,-1,1,1,4,2,3,3,-1
+957,Nitrous_Oxide,Dissociative,map,False,Small Group (2-9); General,2000,28,6,False,False,6,4,True,,Small Group,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.5,2,3,4,0,0,0,1,3,3,4,0,1,1,1
+959,Salvia_divinorum,Dissociative,map,False,Alone; General,2001,33,3,False,False,3,3,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,1,3,4,0,3,3,0,1,3,4,0,3,3,0
+961,Morning_Glory,Psychedelic,map,False,Various; General,2001,77,7,False,False,7,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,3,0,3,3,1,3,2,4,1,3,3,1
+963,MDMA,Empathogen,map,False,Small Group (2-9); First Times,2000,32,3,False,False,3,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+964,MDMA,Empathogen,map,False,Various; General,2000,23,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+965,DXM,Dissociative,map,False,Small Group (2-9); General,2000,47,10,False,False,10,3,True,,Small Group,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,1.0,1,1,2,2,3,3,-1,2,1,2,2,3,2,-1
+967,Dimenhydrinate,Deliriant,map,False,Small Group (2-9); General,2000,23,2,False,False,2,1,True,,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,1,4,3,0,1,1,2,0,4,3,0,0,1
+968,Dimenhydrinate,Deliriant,map,False,Alone; General,2000,18,3,False,False,3,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1,0,4,0,3,3,-1,2,1,4,4,3,3,0
+971,Mushrooms,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; First Times; General,2001,239,12,False,False,12,6,True,Difficult,Small Group,0.0,0.16666666666666666,0.0,0.0,0.0,0.6666666666666666,0.0,0.0,0.16666666666666666,0.0,0.9999999999999999,4,3,3,1,3,3,1,4,3,3,1,3,3,1
+972,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); Post Trip Problems; Difficult Experiences,2000,16,3,False,False,3,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1,2,3,2,3,3,-1,1,2,3,2,3,3,0
+976,Cannabis,Cannabinoid,map,False,Health Problems; Mystical Experiences; Difficult Experiences; Festival / Lg. Crowd,2000,48,11,False,False,11,7,True,Difficult,Large/Public,0.0,0.0,0.14285714285714285,0.0,0.14285714285714285,0.2857142857142857,0.14285714285714285,0.0,0.14285714285714285,0.0,0.857142857142857,2,1,3,2,3,4,0,2,1,3,3,3,3,0
+977,Alcohol,Depressant,map,False,Various; What Was in That?; Difficult Experiences,2000,36,6,False,False,6,5,True,Difficult,,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.4,0.0,0.0,1.0,0,0,1,2,4,4,-2,0,0,2,1,3,3,-2
+979,Mushrooms,Psychedelic,map,False,Various; General,2000,49,2,False,False,2,1,True,,,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,3,1,4,0,2,1,1,3,1,4,0,2,1,1
+983,Amphetamines,Stimulant,map,False,Various; Addiction & Habituation,2000,25,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+985,LSD,Psychedelic,map,False,Various; General,2000,41,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+989,Cocaine,Stimulant,map,False,Retrospective / Summary; First Times; General; Various,2000,21,1,False,False,1,1,True,,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,0,3,0,2,2,0,4,0,3,0,2,1,1
+990,Mushrooms,Psychedelic,map,False,First Times; General; Nature / Outdoors; Post Trip Problems; Various,2000,55,4,False,False,4,3,True,,,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.6666666666666666,4,3,4,1,1,1,2,4,3,4,1,2,1,2
+991,Salvia_divinorum,Dissociative,map,False,Alone; General,2001,18,2,False,False,2,2,True,,Alone,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,3,1,1,0,2,3,3,3,0,1,0,2
+992,Ketamine,Dissociative,map,False,Alone; General,2000,23,4,False,False,4,2,True,,Alone,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,4,4,1,0,0,2,3,4,4,1,0,1,2
+993,GBL,Depressant,map,False,Various; Post Trip Problems; Addiction & Habituation; Health Problems,2000,36,3,False,False,3,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,1,3,1,1,1,3,0,0,2,1,2,0
+1004,Cannabis,Cannabinoid,map,False,General; Mystical Experiences; Unknown Context,2000,20,0,False,False,0,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+1005,Nutmeg,Deliriant,map,False,Alone; General,2000,73,9,False,False,9,5,True,,Alone,0.4,0.2,0.2,0.0,0.0,0.0,0.0,0.2,0.0,0.0,1.0,2,0,2,2,0,0,1,2,0,1,3,0,0,1
+1007,Mushrooms,Psychedelic,map,False,Small Group (2-9); General,2000,34,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1008,MDMA,Empathogen,map,False,Festival / Lg. Crowd; First Times,2000,41,2,False,False,2,1,True,,Large/Public,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,3,3,0,2,2,2,4,3,3,1,2,2,2
+1009,Mushrooms,Psychedelic,map,False,Various; General,2000,47,2,False,False,2,2,True,,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,1,4,1,0,0,2,4,1,4,0,0,0,2
+1010,Cannabis,Cannabinoid,map,False,Alone; Mystical Experiences; General,2000,25,1,False,False,1,0,False,Positive,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1013,Cocaine,Stimulant,map,False,Unknown Context; Overdose; Addiction & Habituation; Retrospective / Summary,2001,34,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1014,Mushrooms,Psychedelic,map,False,Rave / Dance Event; Difficult Experiences; General,2001,37,1,False,False,1,1,True,Difficult,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,1,2,0,4,4,-2,0,0,2,0,4,4,-2
+1016,Nutmeg,Deliriant,map,False,Alone; Combinations,2000,11,2,False,False,2,1,True,,Alone,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,0,0,1,0,0,1,2,0,0,3,0,0,1
+1017,Cocaine,Stimulant,map,False,Unknown Context; Addiction & Habituation; Retrospective / Summary,2001,47,3,False,False,3,3,True,,,0.0,0.0,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.3333333333333333,1.0,2,1,1,1,3,2,-1,1,0,0,0,3,2,-1
+1019,GHB,Depressant,map,False,Health Problems; Addiction & Habituation; Various,2000,15,5,False,False,5,4,True,Difficult,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.75,1,0,0,1,2,2,-1,1,0,0,1,3,1,-1
+1020,LSD,Psychedelic,map,False,Small Group (2-9); Bad Trips,2000,35,1,False,False,1,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1,0,3,0,4,4,-2,1,0,3,0,4,3,-2
+1021,DXM,Dissociative,map,False,Alone; First Times,2001,65,11,False,False,11,5,True,,Alone,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,3,3,4,2,1,0,2,3,3,4,1,1,1,2
+1022,Mushrooms,Psychedelic,map,False,Small Group (2-9); General,2001,56,3,False,False,3,2,True,,Small Group,0.0,0.5,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,1.0,3,2,4,2,1,2,1,3,2,4,2,1,1,1
+1024,Morning_Glory,Psychedelic,map,False,Alone; Bad Trips; General,2000,24,3,False,False,3,2,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,3,0,4,4,-1,3,0,3,1,4,4,-1
+1028,Morning_Glory,Psychedelic,map,False,Small Group (2-9); General,2001,33,8,False,False,8,5,True,,Small Group,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.4,0.0,0.8,3,2,3,2,1,1,1,3,2,3,2,1,0,1
+1029,Cannabis,Cannabinoid,map,False,General; Alone,2000,21,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1031,Nutmeg,Deliriant,map,False,General; Unknown Context,2000,8,2,False,False,2,1,True,,,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0,0,0,0,1,0,-1,0,0,0,1,1,0,-1
+1032,Cannabis,Cannabinoid,map,False,Small Group (2-9); General,2001,129,14,False,False,14,6,True,,Small Group,0.0,0.0,0.16666666666666666,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.8333333333333333,4,1,2,2,0,1,2,4,2,2,2,0,1,2
+1033,Mushrooms,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; General,2000,55,4,False,False,4,3,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,3,2,3,1,3,3,0,3,2,4,1,3,3,0
+1036,Absinthe,Depressant,map,False,Small Group (2-9); Retrospective / Summary,2000,73,8,False,False,8,4,True,,Small Group,0.25,0.0,0.0,0.0,0.0,0.0,0.25,0.25,0.25,0.0,1.0,2,1,3,2,3,3,-1,2,1,3,2,3,3,-1
+1038,Cannabis,Cannabinoid,map,False,Festival / Lg. Crowd; General,2001,31,3,False,False,3,3,True,,Large/Public,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,4,1,3,1,0,0,2,4,1,3,1,0,0,2
+1039,Methamphetamine,Stimulant,map,False,Various; Addiction & Habituation; Health Problems; Retrospective / Summary,2001,72,4,False,False,4,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,2,0,0,0,3,3,-1,2,0,0,0,3,2,-1
+1041,Nutmeg,Deliriant,map,False,Various; Difficult Experiences; General,2000,39,10,False,False,10,5,True,Difficult,,0.0,0.0,0.2,0.0,0.0,0.0,0.2,0.0,0.0,0.4,0.8,2,0,2,2,3,2,0,2,1,2,3,3,3,0
+1045,Cannabis,Cannabinoid,map,False,Combinations; General; Small Group (2-9),2000,23,4,False,False,4,3,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,2,3,1,0,0,2,4,2,3,1,0,0,2
+1046,Dimenhydrinate,Deliriant,map,False,Small Group (2-9); General,2000,31,2,False,False,2,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.5,3,1,4,3,0,1,1,3,1,4,3,0,1,2
+1047,5MeODiPT,Psychedelic,map,False,General; Sex Discussion; Small Group (2-9),2000,13,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1049,Salvia_divinorum,Dissociative,map,False,Alone; Difficult Experiences; First Times,2001,32,3,False,False,3,1,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,2,0,3,1,4,2,0,2,1,3,1,4,3,0
+1050,Nutmeg,Deliriant,map,False,General; Preparation / Recipes; Alone,2001,36,7,False,False,7,4,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.25,1,0,2,1,1,1,0,1,0,2,3,1,1,0
+1052,Guarana,Other,map,False,Retrospective / Summary; Various,2000,7,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1057,LSD,Psychedelic,map,False,Small Group (2-9); Glowing Experiences; General,2001,24,2,False,False,2,1,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,4,4,0,0,0,2,4,4,4,0,0,0,2
+1058,Cannabis,Cannabinoid,map,False,Small Group (2-9); General,2000,14,3,False,False,3,2,True,,Small Group,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,2,3,3,1,1,2,3,2,3,2,1,0,2
+1059,Ayahuasca,Psychedelic,map,False,Group Ceremony; Mystical Experiences; Combinations; General,2001,45,3,False,False,3,2,True,Positive,Large/Public,0.0,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,4,3,3,1,0,0,2,4,3,3,1,0,0,2
+1065,DXM,Dissociative,map,False,Alone; General,2001,53,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1068,DPT,Psychedelic,map,False,Difficult Experiences; Train Wrecks & Trip Disasters; Various,2000,67,5,False,False,5,3,True,Difficult,,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.6666666666666666,1,3,4,1,4,4,-1,1,2,4,0,4,4,-1
+1069,Morning_Glory,Psychedelic,map,False,Small Group (2-9); General,2001,96,20,False,False,20,8,True,,Small Group,0.25,0.125,0.0,0.0,0.0,0.0,0.125,0.0,0.0,0.25,0.75,2,1,4,1,3,3,0,2,1,4,1,3,3,-1
+1070,Cannabis,Cannabinoid,map,False,Various; General,2000,26,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1071,Anadenanthera_colubrina,Psychedelic,map,False,Unknown Context; Preparation / Recipes; Retrospective / Summary; Combinations,2000,28,2,False,False,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1074,MDMA,Empathogen,map,False,Small Group (2-9); Glowing Experiences,2000,49,6,False,False,6,2,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,4,3,3,1,0,0,2,4,2,3,1,0,0,2
+1076,Mushrooms,Psychedelic,map,False,Small Group (2-9); General,2001,99,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,3,1,3,3,0,3,1,3,1,3,3,0
+1079,Wormwood,Other,map,False,General; Small Group (2-9),2000,16,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1082,Cannabis,Cannabinoid,map,False,General; Nature / Outdoors; Small Group (2-9),2000,12,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1084,LSD,Psychedelic,map,False,Small Group (2-9); General,2001,72,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,2,1,4,0,3,3,0,3,2,4,1,3,3,0
+1093,Cocaine,Stimulant,map,False,Sex Discussion; Retrospective / Summary; General; Small Group (2-9),2001,46,3,False,False,3,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.5,3,0,1,0,1,1,0,3,0,1,0,1,1,1
+1101,MDMA,Empathogen,map,False,Glowing Experiences; First Times; Rave / Dance Event,2000,34,0,False,False,0,0,False,Positive,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+1104,LSD,Psychedelic,map,False,Small Group (2-9); General,2000,65,2,False,False,2,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.5,4,4,4,2,1,1,2,4,4,4,2,1,1,2
+1105,Salvia_divinorum,Dissociative,map,False,Alone; Mystical Experiences,2001,25,1,False,False,1,1,True,Positive,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,4,4,3,0,0,0,2,4,4,2,0,0,0,2
+1108,Morning_Glory,Psychedelic,map,False,Alone; Preparation / Recipes; First Times,2001,26,5,False,False,5,3,True,,Alone,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,1,2,1,0,0,2,3,0,2,1,1,0,2
+1109,Cocaine,Stimulant,map,False,Retrospective / Summary; Unknown Context,2000,10,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1112,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); First Times,2001,26,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,4,1,1,1,2,3,3,3,1,1,0,2
+1113,Cannabis,Cannabinoid,map,False,Small Group (2-9); Nature / Outdoors; Combinations; General,2000,22,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1115,Ephedrine,Stimulant,map,False,Health Problems; Small Group (2-9),2000,7,1,False,False,1,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1120,LSD,Psychedelic,map,False,Various; Bad Trips; Retrospective / Summary,2001,31,1,False,False,1,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1121,Amanitas,Deliriant,map,False,General; Unknown Context,2000,11,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1125,Absinthe,Depressant,map,False,General; Overdose; Preparation / Recipes; Unknown Context,2000,22,1,False,False,1,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1130,Cannabis,Cannabinoid,map,False,Retrospective / Summary; Various,2000,12,3,False,False,3,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,2,3,1,1,1,3,2,3,3,2,1,1
+1133,Salvia_divinorum,Dissociative,map,False,Alone; General,2001,24,2,False,False,2,2,True,,Alone,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3,1,2,1,0,0,2,3,2,2,1,1,1,1
+1134,MDMA,Empathogen,map,False,Alone; Difficult Experiences; First Times,2000,48,11,False,False,11,8,True,Difficult,Alone,0.25,0.0,0.125,0.0,0.0,0.125,0.0,0.125,0.125,0.0,0.75,3,1,3,1,3,3,0,3,2,3,1,3,3,0
+1135,Dimenhydrinate,Deliriant,map,False,Alone; Difficult Experiences; First Times,2001,39,5,False,False,5,1,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1,1,4,2,3,3,-1,1,1,4,1,3,2,-1
+1137,Dimenhydrinate,Deliriant,map,False,Small Group (2-9); General,2000,19,4,False,False,4,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5,0,0,3,3,0,1,0,1,0,2,3,0,0,0
+1138,Nutmeg,Deliriant,map,False,Various; Health Problems,2000,37,14,False,False,14,8,True,Difficult,,0.375,0.0,0.0,0.0,0.0,0.125,0.0,0.125,0.0,0.0,0.625,1,0,1,2,3,2,-2,1,0,2,1,3,2,-2
+1140,Cannabis,Cannabinoid,map,False,Unknown Context; Preparation / Recipes,2001,17,2,False,False,2,2,True,,,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,0,0,0,0,0,1,1,0,0,0,0,0,1
+1142,Alcohol,Depressant,map,False,Alone; First Times; General,2000,9,2,False,False,2,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1,0,4,1,3,3,-1,1,0,4,2,3,3,-1
+1147,Harmala_Alkaloids,Excluded,harmala_excluded,True,Unknown Context; General,2000,30,2,False,False,2,2,False,,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,2,0,4,0,0,0,1,2,0,4,0,1,0,1
+1149,Ketamine,Dissociative,map,False,Small Group (2-9); Bad Trips,2001,23,3,False,False,3,2,True,Difficult,Small Group,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0,1,3,2,3,3,-2,2,1,3,2,3,3,-2
+1152,LSD,Psychedelic,map,False,Various; Bad Trips; General,2000,32,1,False,False,1,1,True,Difficult,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,1,4,1,4,4,-2,1,0,4,0,4,4,-2
+1156,MDA,Empathogen,map,False,General; Combinations; Small Group (2-9),2000,56,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1158,Nutmeg,Deliriant,map,False,Alone; General,2000,26,1,False,False,1,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,1,1,2,2,1,3,0,1,0,2,2,1
+1160,Salvia_divinorum,Dissociative,map,False,Alone; Nature / Outdoors; First Times,2001,39,5,False,False,5,3,True,,Alone,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,2,3,4,1,3,2,0,2,3,4,1,3,2,0
+1165,Inhalants_Nitrites,Other,map,False,Retrospective / Summary; Unknown Context,2000,17,4,False,False,4,2,True,,,0.0,0.0,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0,2,2,2,0,0,0,1,3,2,2,0,0,0,1
+1167,Cannabis,Cannabinoid,map,False,Small Group (2-9); General,2001,27,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,1,4,2,0,1,2,4,1,4,2,1,2,2
+1171,5MeODMT,Psychedelic,map,False,Retrospective / Summary; Various,2000,17,2,False,False,2,2,True,,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,1,1,1,0,2,2,0,1,1,1,0,2,2,0
+1175,LSD,Psychedelic,map,False,Small Group (2-9); Music Discussion; First Times,2000,31,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1176,Cannabis,Cannabinoid,map,False,Small Group (2-9); What Was in That?; Difficult Experiences,2000,29,5,False,False,5,4,True,Difficult,Small Group,0.0,0.25,0.5,0.25,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,0,3,1,3,3,-1,1,0,3,1,4,3,-2
+1177,Cocaine,Stimulant,map,False,Addiction & Habituation; Various,2000,8,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1178,LSD,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; First Times,2000,33,4,False,False,4,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1179,Ketamine,Dissociative,map,False,Small Group (2-9); Bad Trips,2001,38,0,False,False,0,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1185,Cocaine,Stimulant,map,False,Addiction & Habituation; Health Problems; Various,2000,11,2,False,False,2,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1,0,0,0,3,3,-2,2,0,0,0,3,3,-2
+1186,Cannabis,Cannabinoid,map,False,General; Glowing Experiences; Small Group (2-9),2001,77,4,False,False,4,2,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,4,3,3,2,1,1,2,4,3,3,2,1,0,2
+1188,DiPT,Psychedelic,map,False,General; Various,2000,17,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1195,Nutmeg,Deliriant,map,False,Unknown Context; Preparation / Recipes; Retrospective / Summary,2000,31,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1196,Caffeine,Other,map,False,Overdose; Health Problems; Bad Trips; Various,2000,43,17,False,False,17,8,True,Difficult,,0.0,0.25,0.0,0.5,0.0,0.0,0.0,0.125,0.0,0.0,0.875,2,1,3,0,4,3,-1,2,1,3,1,4,4,-2
+1197,Methamphetamine,Stimulant,map,False,Small Group (2-9); Addiction & Habituation; General,2000,33,3,False,False,3,2,True,,Small Group,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,0,1,0,4,4,-2,2,0,1,0,3,3,-2
+1201,Dimenhydrinate,Deliriant,map,False,General; Small Group (2-9),2000,18,3,False,False,3,2,True,,Small Group,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0,1,3,2,3,3,-2,0,1,3,2,3,3,-2
+1204,Pharms_Meclizine,Other,map,False,Unknown Context; General,2000,3,1,False,True,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1212,Nutmeg,Deliriant,map,False,General; Alone,2000,9,2,False,False,2,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1213,Ketamine,Dissociative,map,False,Difficult Experiences; First Times; Small Group (2-9),2000,32,2,False,False,2,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1,1,2,1,4,4,-1,1,1,2,1,4,4,-2
+1217,Inhalants,Excluded,excluded_key,True,Unknown Context; General,2000,17,3,False,False,3,1,False,,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,0,3,1,1,1,0,2,0,4,1,3,2,-1
+1220,Cannabis,Cannabinoid,map,False,Alone; Nature / Outdoors; Difficult Experiences,2001,26,1,False,False,1,1,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,3,0,4,4,-2,0,0,3,0,4,4,-2
+1222,2CT7,Psychedelic,map,False,Rave / Dance Event; Music Discussion; Difficult Experiences; Combinations,2000,66,6,False,False,6,2,True,Difficult,Large/Public,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,0.0,1.0,4,4,4,1,2,2,1,3,4,4,1,3,3,1
+1226,Cocaine,Stimulant,map,False,Various; Addiction & Habituation,2000,21,5,False,False,5,2,True,,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,1.0,3,0,0,0,1,2,0,4,0,1,2,2,3,-1
+1231,Cocaine,Stimulant,map,False,Various; Addiction & Habituation; Health Problems,2000,15,1,False,False,1,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,0,3,4,-2,1,0,0,0,4,4,-2
+1232,Codeine,Opioid,map,False,Retrospective / Summary; Various,2000,75,7,False,False,7,7,True,,,0.0,0.42857142857142855,0.0,0.0,0.14285714285714285,0.0,0.0,0.0,0.0,0.0,0.5714285714285714,3,1,1,3,0,0,2,3,1,1,3,0,0,2
+1239,Brugmansia,Deliriant,map,False,Alone; Post Trip Problems; Multi-Day Experience; Bad Trips; Difficult Experiences; First Times,2000,78,17,False,False,17,9,True,Difficult,Alone,0.1111111111111111,0.0,0.3333333333333333,0.1111111111111111,0.0,0.0,0.0,0.0,0.0,0.0,0.5555555555555556,2,1,4,1,4,4,-2,2,1,4,2,4,4,-2
+1251,MDMA,Empathogen,map,False,Rave / Dance Event; Glowing Experiences,2000,62,2,False,False,2,0,False,Positive,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+1252,LSD,Psychedelic,map,False,Rave / Dance Event; Combinations,2001,26,3,False,False,3,2,True,,Large/Public,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,0.0,1.0,4,3,3,0,0,0,2,4,1,3,1,0,0,2
+1256,Cannabis,Cannabinoid,map,False,Small Group (2-9); General,2001,53,6,False,False,6,4,True,,Small Group,0.0,0.0,0.0,0.25,0.0,0.25,0.25,0.25,0.0,0.0,1.0,1,2,3,1,4,4,-1,1,1,3,1,4,4,-1
+1257,LSD,Psychedelic,map,False,Unknown Context; Overdose; Mystical Experiences; Difficult Experiences,2001,55,1,False,False,1,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1261,Salvia_divinorum,Dissociative,map,False,Difficult Experiences; Alone,2000,16,2,False,False,2,1,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0,0,3,2,3,3,-2,0,1,3,2,3,3,-2
+1267,MDMA,Empathogen,map,False,Various; Music Discussion; Nature / Outdoors; Glowing Experiences,2000,88,5,False,False,5,2,True,Positive,,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,0.0,1.0,4,1,1,1,0,0,2,4,1,2,1,0,0,2
+1273,MDMA,Empathogen,map,False,Various; What Was in That?; Mystical Experiences,2000,46,2,False,False,2,2,True,Positive,,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,1.0,4,3,1,0,1,0,2,4,3,1,0,1,0,2
+1275,5MeODiPT,Psychedelic,map,False,Small Group (2-9); General,2000,42,9,False,False,9,7,True,,Small Group,0.0,0.2857142857142857,0.14285714285714285,0.0,0.0,0.14285714285714285,0.0,0.0,0.0,0.14285714285714285,0.7142857142857142,3,1,2,0,0,0,2,3,1,1,0,1,0,2
+1276,Alcohol,Depressant,map,False,Combinations; Large Group (10+),2000,26,11,False,False,11,7,True,,Large/Public,0.2857142857142857,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,0.0,0.14285714285714285,0.0,0.5714285714285714,3,0,1,1,0,0,1,3,0,0,2,1,0,0
+1280,MDMA,Empathogen,map,False,Rave / Dance Event; Retrospective / Summary,2000,14,0,False,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+1281,Cocaine,Stimulant,map,False,Various; Overdose; Health Problems; Train Wrecks & Trip Disasters,2001,33,3,False,False,3,2,True,Difficult,,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.5,1.0,0,0,2,3,3,4,-2,0,0,2,4,3,4,-2
+1285,MDMA,Empathogen,map,False,Combinations; Large Group (10+),2000,16,0,False,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+1286,Morning_Glory,Psychedelic,map,False,First Times; Various,2001,24,3,False,False,3,2,True,,,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,0,2,1,0,0,2,3,0,3,1,1,0,2
+1293,Caffeine,Other,map,False,Large Group (10+); Overdose; Health Problems; Difficult Experiences,2000,23,7,False,False,7,4,True,Difficult,Large/Public,0.25,0.0,0.0,0.25,0.0,0.0,0.0,0.25,0.0,0.0,0.75,1,1,2,0,4,3,-2,1,2,2,0,4,3,-2
+1294,Caffeine,Other,map,False,Various; Health Problems; Difficult Experiences,2000,6,4,False,False,4,2,True,Difficult,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0,0,0,0,1,0,-2,0,0,0,1,3,2,-2
+1296,GBL,Depressant,map,False,Addiction & Habituation; Various,2000,17,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1301,Nutmeg,Deliriant,map,False,Unknown Context; Preparation / Recipes; Retrospective / Summary,2000,138,11,False,False,11,5,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,3,4,4,1,1,1,3,3,4,3,1,1,1
+1309,Caffeine,Other,map,False,Difficult Experiences; Health Problems; Various,2000,20,4,False,False,4,2,True,Difficult,,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.5,2,0,1,2,3,2,0,1,0,1,2,4,3,-2
+1312,LSD,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; General,2000,140,6,False,False,6,2,True,Difficult,Small Group,0.0,0.0,0.0,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0,2,3,4,3,4,4,-1,2,3,4,2,4,4,-1
+1315,Harmala_Alkaloids,Psychedelic,harmala_cosubstance_kept,False,Small Group (2-9); Entities / Beings; Preparation / Recipes; General,2000,38,5,False,False,5,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,2,3,0,3,3,-1,2,3,4,1,3,3,0
+1316,Mushrooms,Psychedelic,map,False,Alone; Glowing Experiences; General,2001,47,1,False,False,1,0,False,Positive,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1317,DXM,Dissociative,map,False,Various; Addiction & Habituation,2001,27,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1318,Ketamine,Dissociative,map,False,Rave / Dance Event; Health Problems; Glowing Experiences; Combinations; First Times,2001,73,8,False,False,8,6,True,Difficult,Large/Public,0.0,0.0,0.16666666666666666,0.0,0.0,0.3333333333333333,0.16666666666666666,0.0,0.0,0.0,0.6666666666666666,3,2,3,0,2,1,1,3,2,3,1,2,1,1
+1328,Mushrooms,Psychedelic,map,False,Small Group (2-9); General,2000,11,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1329,Cocaine,Stimulant,map,False,General; Various,2000,13,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1330,Cannabis,Cannabinoid,map,False,Small Group (2-9); Mystical Experiences; Retrospective / Summary,2001,67,14,False,False,14,6,True,Positive,Small Group,0.0,0.0,0.16666666666666666,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.8333333333333333,1,3,3,2,3,3,0,1,2,3,3,3,3,0
+1331,LSD,Psychedelic,map,False,Large Group (10+); Combinations,2000,20,0,False,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+1334,Arylcyclohexylamines,Dissociative,map,False,Difficult Experiences; Small Group (2-9),2000,7,0,False,False,0,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1335,BZP,Stimulant,map,False,Retrospective / Summary; Health Problems; General; Unknown Context,2000,16,6,False,False,6,3,True,Difficult,,0.0,0.0,0.6666666666666666,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,1.0,2,0,0,0,1,1,0,3,0,2,1,1,0,1
+1336,Sleep_Deprivation,Other,nondrug,False,Various; Health Problems; Difficult Experiences,2001,31,5,True,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1338,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); General,2000,25,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,3,4,1,1,1,0,1,3,4,1,1,1,0
+1343,Caffeine,Other,map,False,Large Group (10+); General,2001,34,2,False,False,2,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+1347,Amanitas,Deliriant,map,False,Small Group (2-9); General,2000,13,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1348,Animals,Other,nondrug,False,Small Group (2-9); First Times; General; Entities / Beings,2000,15,0,True,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1349,Mimosa_spp,Other,map,False,Small Group (2-9); General,2000,7,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1355,Datura,Deliriant,map,False,Small Group (2-9); Post Trip Problems; Difficult Experiences; First Times,2000,49,3,False,False,3,3,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,0.6666666666666666,2,3,4,1,3,4,0,1,2,4,2,3,3,0
+1357,2CT7,Psychedelic,map,False,Small Group (2-9); Glowing Experiences; Combinations,2000,50,4,False,False,4,4,True,Positive,Small Group,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,4,2,4,1,1,0,2,4,2,4,1,1,0,2
+1358,Nutmeg,Deliriant,map,False,Unknown Context; General,2000,8,5,False,False,5,1,True,,,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,0,0,0,0,0,0,0,0,2,2,1,0,-1
+1361,Inhalants,Excluded,excluded_key,True,Retrospective / Summary; Various,2000,30,2,False,False,2,1,False,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,4,0,0,1,1,2,2,4,1,1,2,0
+1363,MDMA,Empathogen,map,False,Glowing Experiences; Retrospective / Summary; Unknown Context,2000,23,0,False,False,0,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+1366,Inhalants,Excluded,excluded_key,True,Alone; General,2000,34,7,False,False,7,3,False,,Alone,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,1.0,2,0,2,0,0,0,1,2,0,2,3,0,0,0
+1367,DXM,Dissociative,map,False,Alone; Difficult Experiences,2001,38,9,False,False,9,7,True,Difficult,Alone,0.42857142857142855,0.14285714285714285,0.14285714285714285,0.14285714285714285,0.0,0.0,0.0,0.0,0.0,0.0,0.8571428571428571,2,1,4,2,4,3,-1,1,0,4,2,4,4,-1
+1368,Damiana,Other,map,False,Small Group (2-9); First Times,2000,29,6,False,False,6,2,True,,Small Group,0.0,0.0,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0,1,1,1,2,2,1,0,2,1,2,3,2,1,0
+1369,Hydrocodone,Opioid,map,False,Unknown Context; Retrospective / Summary,2001,33,7,False,False,7,5,True,,,0.0,0.2,0.0,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.4,3,0,0,3,1,0,1,4,0,1,4,1,0,1
+1370,Codeine,Opioid,map,False,Glowing Experiences; Unknown Context,2000,13,0,False,False,0,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+1371,DXM,Dissociative,map,False,General; Health Problems; Post Trip Problems; Various,2000,2,1,False,True,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1374,Nitrous_Oxide,Dissociative,map,False,General; Small Group (2-9),2000,21,5,False,False,5,4,True,,Small Group,0.0,0.25,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.75,4,1,3,2,0,0,2,4,2,3,3,0,0,2
+1375,GHB,Depressant,map,False,General; Unknown Context,2000,14,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1379,Nutmeg,Deliriant,map,False,Small Group (2-9); Difficult Experiences; General,2000,23,8,False,False,8,6,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.16666666666666666,0.6666666666666666,1,0,1,2,0,1,0,0,0,1,3,2,1,-2
+1380,Methamphetamine,Stimulant,map,False,Unknown Context; Retrospective / Summary; General,2000,29,7,False,False,7,4,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,2,0,1,0,1,1,1,2,0,1,0,1,1,1
+1381,2CT7,Psychedelic,map,False,Various; First Times,2000,50,3,False,False,3,3,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,3,1,4,1,0,0,2,3,0,3,0,0,0,2
+1382,LSD,Psychedelic,map,False,First Times; Mystical Experiences; General; Small Group (2-9),2001,121,5,False,False,5,5,True,Positive,Small Group,0.0,0.2,0.0,0.0,0.0,0.2,0.0,0.0,0.0,0.0,0.4,4,4,4,0,1,1,2,3,3,4,0,1,1,1
+1384,LSD,Psychedelic,map,False,Alone; General,2001,21,1,False,False,1,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1386,2CT2,Psychedelic,map,False,Large Group (10+); Glowing Experiences; Combinations,2001,46,4,False,False,4,2,True,Positive,Large/Public,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,1,4,0,0,0,2,4,1,4,0,0,0,2
+1387,Dimenhydrinate,Deliriant,map,False,General; Various,2001,57,2,False,False,2,2,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,3,1,4,1,2,3,1,3,1,4,1,2,3,1
+1388,MDMA,Empathogen,map,False,First Times; Small Group (2-9),2000,11,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1389,LSD,Psychedelic,map,False,Festival / Lg. Crowd; Glowing Experiences; General,2001,95,1,False,False,1,1,True,Positive,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,3,4,1,1,1,2,4,3,4,1,1,1,2
+1391,Datura,Deliriant,map,False,Various; Post Trip Problems; Difficult Experiences; First Times,2000,27,2,False,False,2,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1394,Morning_Glory,Psychedelic,map,False,General; Small Group (2-9),2000,2,0,False,True,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1401,Cocaine,Stimulant,map,False,Addiction & Habituation; Alone,2000,10,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1402,MDA,Empathogen,map,False,General; What Was in That?; Club / Bar,2000,38,4,False,False,4,3,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,1,0,2,2,2,2,-1,1,0,2,3,2,2,-1
+1413,Codeine,Opioid,map,False,First Times; Small Group (2-9),2001,25,6,False,False,6,4,True,,Small Group,0.0,0.0,0.25,0.0,0.25,0.0,0.0,0.25,0.0,0.0,0.75,3,3,2,3,0,0,1,3,2,2,3,0,1,1
+1414,Mushrooms,Psychedelic,map,False,Small Group (2-9); General,2001,25,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1426,LSD,Psychedelic,map,False,Unknown Context; Difficult Experiences; First Times,2000,16,1,False,False,1,1,True,Difficult,,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,2,3,4,0,3,3,-1,2,3,4,0,3,2,-1
+1428,Caffeine,Other,map,False,Difficult Experiences; Health Problems; Overdose; Alone,2000,23,4,False,False,4,3,True,Difficult,Alone,0.0,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,0,0,1,1,4,3,-2,0,0,0,1,4,3,-2
+1435,Methamphetamine,Stimulant,map,False,First Times; Various,2000,36,6,False,False,6,5,True,,,0.2,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.4,0.2,1.0,3,0,1,1,1,1,1,3,0,1,2,1,1,1
+1436,Morning_Glory,Psychedelic,map,False,Small Group (2-9); Retrospective / Summary; General,2001,20,5,False,False,5,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1441,Caffeine,Other,map,False,Festival / Lg. Crowd; Combinations,2001,29,3,False,False,3,2,True,,Large/Public,0.0,0.0,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0,4,2,1,0,1,0,2,4,2,2,0,1,0,2
+1443,Caffeine,Other,map,False,General; Sex Discussion; Various,2000,26,2,False,False,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1444,5MeODiPT,Psychedelic,map,False,First Times; Alone,2000,16,2,False,False,2,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,2,1,1,0,2,3,3,3,1,1,0,2
+1447,LSD,Psychedelic,map,False,Small Group (2-9); Mystical Experiences; Glowing Experiences,2001,64,0,False,False,0,0,False,Positive,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1448,Morning_Glory,Psychedelic,map,False,Unknown Context; Preparation / Recipes,2000,8,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1449,Hydrocodone,Opioid,map,False,General; Alone,2000,22,6,False,False,6,6,True,,Alone,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,0,0,3,0,0,2,4,0,0,2,0,0,2
+1450,LSA,Other,map,False,Preparation / Recipes; Unknown Context,2001,19,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1452,Cocaine,Stimulant,map,False,Addiction & Habituation; Various,2000,13,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1468,LSD,Psychedelic,map,False,Various; Multi-Day Experience; Combinations,2000,48,3,False,False,3,1,True,,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,4,1,2,2,1,3,3,4,1,2,2,1
+1473,Cocaine,Stimulant,map,False,Various; Retrospective / Summary,2001,29,2,False,False,2,1,True,,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,0,1,0,3,3,-1,3,0,1,0,3,3,-1
+1474,Nutmeg,Deliriant,map,False,General; Health Problems; Unknown Context,2000,10,5,False,False,5,2,True,Difficult,,0.0,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0,0,0,0,2,1,-2,0,0,0,0,1,0,-2
+1475,Arylcyclohexylamines,Dissociative,map,False,Unknown Context; First Times,2000,35,4,False,False,4,3,True,,,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.6666666666666666,4,3,3,2,1,0,2,4,3,3,3,1,0,2
+1478,2CT7,Psychedelic,map,False,Alone; General,2000,46,4,False,False,4,2,True,,Alone,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,1,4,1,0,0,2,3,1,4,2,0,0,2
+1484,Salvia_divinorum,Dissociative,map,False,Difficult Experiences; Small Group (2-9),2001,13,2,False,False,2,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,2,3,0,4,3,-1,1,1,3,0,4,4,-1
+1488,Alcohol,Depressant,map,False,Small Group (2-9); Overdose; Health Problems; Combinations,2001,41,2,False,False,2,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1492,Animals,Other,nondrug,False,General; Unknown Context,2000,14,0,True,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1494,Nutmeg,Deliriant,map,False,Various; General,2000,19,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,2,0,3,2,0,0,1,2,0,3,1,0,0,1
+1496,Amphetamines,Stimulant,map,False,Various; Glowing Experiences; Addiction & Habituation; Difficult Experiences,2000,36,1,False,False,1,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1497,LSD,Psychedelic,map,False,Small Group (2-9); Bad Trips; Retrospective / Summary,2001,54,2,False,False,2,1,True,Difficult,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,1,2,1,3,1,0,2,1,2,1,3,2,0
+1498,DXM,Dissociative,map,False,Small Group (2-9); Overdose; Mystical Experiences; General,2000,33,2,False,False,2,2,True,Difficult,Small Group,0.0,0.0,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,4,4,3,1,2,2,3,4,4,3,1,2,1
+1500,Salvia_divinorum,Dissociative,map,False,General; Small Group (2-9),2000,14,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,3,0,0,0,2,3,2,3,0,0,0,2
+1505,Morning_Glory,Psychedelic,map,False,Unknown Context; First Times,2000,10,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1507,Inhalants,Excluded,excluded_key,True,Various; Addiction & Habituation; Health Problems,2000,11,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1509,Methamphetamine,Stimulant,map,False,Retrospective / Summary; Various,2001,34,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,2,1,3,0,4,4,-2,2,1,3,0,4,4,-2
+1512,Methamphetamine,Stimulant,map,False,Various; Retrospective / Summary; General,2000,43,11,False,False,11,9,True,,,0.0,0.0,0.1111111111111111,0.0,0.1111111111111111,0.0,0.1111111111111111,0.0,0.4444444444444444,0.0,0.7777777777777777,3,0,0,0,1,2,1,4,0,1,0,1,2,1
+1513,Arylcyclohexylamines,Dissociative,map,False,Difficult Experiences; Alone; Entities / Beings,2000,25,0,False,False,0,0,False,Difficult,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1517,HB_Woodrose,Psychedelic,map,False,General; Various,2000,23,5,False,False,5,2,True,,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,0,1,1,0,0,2,4,0,1,3,1,0,2
+1518,Morning_Glory,Psychedelic,map,False,First Times; Preparation / Recipes; Unknown Context,2001,14,4,False,False,4,3,True,,,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,3,1,3,0,0,0,2,3,1,3,1,1,0,2
+1519,Morning_Glory,Psychedelic,map,False,Small Group (2-9); Preparation / Recipes,2000,137,3,False,False,3,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1522,Amanitas,Deliriant,map,False,General; Small Group (2-9),2000,39,2,False,False,2,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1525,Cacti_Mescalinecontaining,Psychedelic,map,False,General; What Was in That?; Unknown Context,2000,13,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1530,Nutmeg,Deliriant,map,False,Large Group (10+); General,2000,27,3,False,False,3,2,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,1,3,2,2,2,0,2,0,3,3,2,3,0
+1533,LSD,Psychedelic,map,False,Overdose; General; Large Group (10+),2000,33,0,False,False,0,0,False,Difficult,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+1534,LSD,Psychedelic,map,False,Large Group (10+); Difficult Experiences; General,2001,62,4,False,False,4,2,True,Difficult,Large/Public,0.0,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,1.0,0,0,4,0,4,4,-2,0,0,4,0,4,4,-2
+1535,Kava,Depressant,map,False,General; Preparation / Recipes; Small Group (2-9),2000,17,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1537,2CT7,Psychedelic,map,False,General; Difficult Experiences; Small Group (2-9),2000,29,3,False,False,3,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,3,3,3,2,3,3,1,3,3,3,2,3,3,0
+1540,2CT7,Psychedelic,map,False,Small Group (2-9); First Times,2000,47,8,False,False,8,3,True,,Small Group,0.6666666666666666,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,2,3,2,1,1,1,3,1,3,2,2,1,1
+1541,Salvia_divinorum,Dissociative,map,False,Small Group (2-9); General,2001,32,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,3,0,2,2,1,3,3,3,0,2,2,1
+1542,Huasca_Group,Other,map,False,Alone; Overdose; Entities / Beings; Difficult Experiences; Preparation / Recipes,2000,85,10,False,False,10,5,True,Difficult,Alone,0.2,0.2,0.2,0.2,0.2,0.0,0.0,0.0,0.0,0.0,1.0,1,0,3,1,2,3,-1,1,1,3,1,3,3,-1
+1544,MDMA,Empathogen,map,False,Club / Bar; First Times,2000,51,9,False,False,9,5,True,,Large/Public,0.2,0.0,0.0,0.0,0.0,0.0,0.4,0.0,0.0,0.0,0.6000000000000001,4,3,2,1,1,0,2,4,2,2,1,1,0,2
+1545,DOB,Psychedelic,map,False,First Times; Small Group (2-9),2000,74,5,False,False,5,4,True,,Small Group,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,3,3,1,1,1,2,2,3,3,1,1,1,1
+1546,Hydrocodone,Opioid,map,False,Retrospective / Summary; Various,2000,16,3,False,False,3,2,True,,,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,0,0,2,0,0,2,4,0,0,2,0,0,2
+1548,MDMA,Empathogen,map,False,Small Group (2-9); What Was in That?; Bad Trips; General,2000,25,3,False,False,3,2,True,Difficult,Small Group,0.0,0.5,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,1.0,2,1,4,0,3,3,-1,2,1,4,1,3,3,-1
+1549,DXM,Dissociative,map,False,Alone; General,2000,24,1,False,False,1,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,4,1,1,1,1,3,1,4,1,1,1,1
+1556,Nitrous_Oxide,Dissociative,map,False,Train Wrecks & Trip Disasters; Addiction & Habituation; Hospital,2001,31,3,False,False,3,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1558,Salvia_divinorum,Dissociative,map,False,Guides / Sitters; Entities / Beings; General; Alone,2001,61,2,False,False,2,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,2,2,0,4,3,-1,1,1,2,0,4,3,-1
+1565,Morning_Glory,Psychedelic,map,False,Alone; First Times,2001,19,3,False,False,3,2,True,,Alone,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,3,2,2,1,0,2,3,3,2,2,1,0,1
+1568,GHB,Depressant,map,False,General; Overdose; Various,2001,22,4,False,False,4,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1576,5MeODMT,Psychedelic,map,False,First Times; Small Group (2-9),2000,28,5,False,False,5,4,True,,Small Group,0.0,0.5,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75,3,4,4,0,1,0,2,3,4,4,0,2,0,1
+1577,Morning_Glory,Psychedelic,map,False,Alone; First Times,2001,27,2,False,False,2,2,True,,Alone,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,1,3,1,3,1,0,1,1,3,0,3,1,0
+1579,5MeODiPT,Psychedelic,map,False,First Times; Small Group (2-9),2000,13,3,False,False,3,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,1,0,0,0,2,3,1,1,0,1,0,2
+1582,Mushrooms,Psychedelic,map,False,Small Group (2-9); Mystical Experiences,2001,28,0,False,False,0,0,False,Positive,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1585,Inhalants_Nitrites,Other,map,False,First Times; Glowing Experiences; Small Group (2-9),2001,24,0,False,False,0,0,False,Positive,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1587,Cocaine,Stimulant,map,False,Retrospective / Summary; Various,2001,3,2,False,True,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1588,Cannabis,Cannabinoid,map,False,Small Group (2-9); Combinations,2000,23,2,False,False,2,2,True,,Small Group,0.0,0.5,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,1.0,3,0,2,2,1,0,1,3,1,2,3,1,0,1
+1590,LSD,Psychedelic,map,False,Various; Difficult Experiences; General,2000,82,4,False,False,4,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,3,0,3,3,0,3,2,3,0,3,3,0
+1594,2CB,Psychedelic,map,False,Festival / Lg. Crowd; Entities / Beings; Combinations,2001,35,0,False,False,0,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+1595,Heroin,Opioid,map,False,Small Group (2-9); Health Problems; Glowing Experiences; Addiction & Habituation; Combinations,2001,74,2,False,False,2,1,True,Difficult,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,0,0,4,0,0,2,4,1,0,3,0,0,2
+1596,Nutmeg,Deliriant,map,False,Small Group (2-9); Difficult Experiences; General,2000,47,5,False,False,5,1,True,Difficult,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,1,3,2,1,1,0,3,2,3,2,1,1,-1
+1597,Salvia_divinorum,Dissociative,map,False,General; Difficult Experiences; Unknown Context,2001,59,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1599,Cannabis,Cannabinoid,map,False,Various; Health Problems,2001,32,5,False,False,5,2,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,4,0,2,0,0,0,1,4,0,2,1,2,1,-1
+1604,HB_Woodrose,Psychedelic,map,False,General; Small Group (2-9),2001,41,3,False,False,3,3,True,,Small Group,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.6666666666666666,4,1,1,1,0,0,2,4,2,1,1,0,0,2
+1605,Mushrooms,Psychedelic,map,False,Large Group (10+); Music Discussion; Glowing Experiences,2001,27,1,False,False,1,1,True,Positive,Large/Public,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,3,4,0,0,0,2,4,3,4,2,0,0,2
+1606,DXM,Dissociative,map,False,Multi-Day Experience; Hangover / Days After; General; Various,2001,27,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1608,MDMA,Empathogen,map,False,Alone; Combinations,2001,84,1,False,False,1,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1610,Nitrous_Oxide,Dissociative,map,False,Small Group (2-9); Sex Discussion; Glowing Experiences; First Times,2001,55,8,False,False,8,4,True,Positive,Small Group,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,4,4,3,1,0,0,2,4,4,3,1,0,0,2
+1611,MDMA,Empathogen,map,False,Various; Glowing Experiences; First Times,2000,55,11,False,False,11,5,True,Positive,,0.0,0.2,0.2,0.0,0.0,0.0,0.6,0.0,0.0,0.0,1.0,4,3,3,2,0,1,2,4,3,3,2,1,1,2
+1614,Methamphetamine,Stimulant,map,False,Retrospective / Summary; Various,2001,24,6,False,False,6,4,True,,,0.5,0.25,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.0,1.0,4,0,1,0,0,0,2,4,0,1,0,1,0,2
+1619,Nutmeg,Deliriant,map,False,Various; Preparation / Recipes; General,2001,48,3,False,False,3,2,True,,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,0,2,3,0,0,2,3,0,2,2,0,0,2
+1621,Methamphetamine,Stimulant,map,False,Addiction & Habituation; Glowing Experiences; Various,2000,14,0,False,False,0,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+1623,Amphetamines,Stimulant,map,False,Various; Multi-Day Experience; Health Problems; Difficult Experiences,2000,30,9,False,False,9,7,True,Difficult,,0.2857142857142857,0.0,0.0,0.14285714285714285,0.0,0.14285714285714285,0.14285714285714285,0.0,0.0,0.0,0.7142857142857142,3,0,2,1,3,3,0,3,0,2,1,3,3,0
+1630,DXM,Dissociative,map,False,Train Wrecks & Trip Disasters; Overdose; Various,2000,16,2,False,False,2,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1633,MDMA,Empathogen,map,False,Combinations; Small Group (2-9),2000,7,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,2,0,0,0,1,3,0,2,0,0,0,2
+1634,Kava,Depressant,map,False,First Times; General; Alone,2000,43,4,False,False,4,2,True,,Alone,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,2,2,2,0,0,2,3,2,2,3,0,0,2
+1636,Salvia_divinorum,Dissociative,map,False,Alone; General,2001,32,1,False,False,1,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,2,3,4,1,1,2,1,2,2,4,1,1,2,0
+1637,Methamphetamine,Stimulant,map,False,General; Difficult Experiences; Health Problems; Unknown Context,2000,33,8,False,False,8,6,True,Difficult,,0.0,0.0,0.0,0.8333333333333334,0.16666666666666666,0.0,0.0,0.0,0.0,0.0,1.0,4,0,1,0,3,2,-1,4,0,0,0,3,1,-1
+1638,Cannabis,Cannabinoid,map,False,Small Group (2-9); General,2001,36,4,False,False,4,2,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5,1.0,4,3,4,2,0,0,2,4,3,4,2,0,0,2
+1639,Opiates,Opioid,map,False,General; Small Group (2-9),2000,16,1,False,False,1,1,True,,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,1,2,2,0,0,1,3,1,2,3,0,0,1
+1643,Cocaine,Stimulant,map,False,Addiction & Habituation; Glowing Experiences; Retrospective / Summary; Various,2001,75,2,False,False,2,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+1646,Melatonin,Other,map,False,General; Alone,2000,15,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1647,5MeODiPT,Psychedelic,map,False,First Times; Unknown Context,2000,28,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,1,4,1,2,2,1,4,1,4,1,2,2,1
+1648,5MeOAMT,Psychedelic,map,False,Overdose; First Times; Various,2000,62,7,False,False,7,3,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,4,3,4,1,2,0,2,4,3,4,1,2,0,2
+1650,Valerian,Other,map,False,Various; Addiction & Habituation; General,2000,4,0,False,True,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1659,Nutmeg,Deliriant,map,False,Health Problems; Small Group (2-9),2001,20,11,False,False,11,6,True,Difficult,Small Group,0.0,0.16666666666666666,0.16666666666666666,0.0,0.0,0.0,0.16666666666666666,0.0,0.0,0.0,0.5,1,0,0,0,0,0,1,0,0,1,3,1,1,-2
+1664,Nutmeg,Deliriant,map,False,General; Small Group (2-9),2000,21,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1665,Leonotis_leonurus,Other,map,False,General; Unknown Context,2000,7,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1666,Salvia_divinorum,Dissociative,map,False,Bad Trips; Train Wrecks & Trip Disasters; Alone,2001,46,2,False,False,2,0,False,Difficult,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1670,Hydrocodone,Opioid,map,False,General; Alone,2000,42,3,False,False,3,2,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,2,0,0,2,4,0,0,1,0,0,2
+1671,LSD,Psychedelic,map,False,School; First Times,2001,56,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,2,4,1,3,3,0,3,2,4,1,3,3,0
+1672,MDMA,Empathogen,map,False,Rave / Dance Event; Difficult Experiences,2000,12,1,False,False,1,0,False,Difficult,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+1673,MDMA,Empathogen,map,False,Large Group (10+); Health Problems; Difficult Experiences; First Times,2000,100,9,False,False,9,4,True,Difficult,Large/Public,0.5,0.0,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.75,4,2,3,0,3,2,1,4,3,3,1,3,2,1
+1675,5MeODiPT,Psychedelic,map,False,Combinations; Large Group (10+),2000,14,2,False,False,2,1,True,,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,1,2,0,0,2,2,4,2,2,0,1,2,2
+1677,Nutmeg,Deliriant,map,False,General; Small Group (2-9),2000,19,2,False,False,2,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1681,Salvia_divinorum,Dissociative,map,False,General; Small Group (2-9),2001,48,12,False,False,12,7,True,,Small Group,0.0,0.14285714285714285,0.2857142857142857,0.2857142857142857,0.0,0.0,0.14285714285714285,0.0,0.0,0.0,0.857142857142857,2,3,3,1,4,3,1,2,3,3,2,4,3,1
+1683,Nutmeg,Deliriant,map,False,Alone; General,2000,11,1,False,False,1,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1686,HB_Woodrose,Psychedelic,map,False,General; Various,2000,48,6,False,False,6,1,True,,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,2,2,2,1,1,3,3,2,2,2,1,0
+1687,2CT7,Psychedelic,map,False,Alone; Health Problems; Difficult Experiences,2000,62,11,False,False,11,7,True,Difficult,Alone,0.0,0.14285714285714285,0.0,0.14285714285714285,0.2857142857142857,0.14285714285714285,0.0,0.0,0.0,0.0,0.7142857142857142,1,2,4,1,4,3,-1,1,2,4,1,4,3,-1
+1693,LSD,Psychedelic,map,False,Various; Difficult Experiences; First Times,2000,67,4,False,False,4,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1695,LSD,Psychedelic,map,False,Difficult Experiences; Various,2000,39,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1700,LSD,Psychedelic,map,False,Unknown Context; Health Problems; Retrospective / Summary,2000,21,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1702,2CT7,Psychedelic,map,False,Alone; General,2000,13,2,False,False,2,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1705,Nitrous_Oxide,Dissociative,map,False,Various; Addiction & Habituation; General,2000,23,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1710,Harmala_Alkaloids,Excluded,harmala_excluded,True,General; Preparation / Recipes; Various,2000,27,1,False,False,1,1,False,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,0,3,0,0,0,2,4,0,3,0,0,0,2
+1713,Nutmeg,Deliriant,map,False,Health Problems; Unknown Context,2000,9,2,False,False,2,1,True,Difficult,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,0,0,0,0,0,-2,0,0,1,0,1,0,-2
+1715,Salvia_divinorum,Dissociative,map,False,Unknown Context; First Times,2000,10,3,False,False,3,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,1,1,0,0,0,0,0,1,1,1,1,0
+1717,MDMA,Empathogen,map,False,Difficult Experiences; What Was in That?; Unknown Context,2000,17,2,False,False,2,1,True,Difficult,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,2,4,0,3,3,-1,2,2,4,0,3,3,-1
+1718,Brugmansia,Deliriant,map,False,Train Wrecks & Trip Disasters; Small Group (2-9),2000,44,4,False,False,4,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,1,3,4,4,-2,1,0,1,3,4,4,-2
+1724,Caffeine,Other,map,False,Unknown Context; General,2000,6,2,False,False,2,1,True,,,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,1,1,1,0,0,2,3,1,0,1,0,0,2
+1725,2CT7,Psychedelic,map,False,General; Various,2000,33,5,False,False,5,2,True,,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,4,3,4,1,0,0,2,4,2,4,1,0,0,2
+1726,Brugmansia,Deliriant,map,False,General; Unknown Context,2000,5,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,1,0,0,1,0,0,1
+1731,DXM,Dissociative,map,False,Small Group (2-9); Preparation / Recipes; General,2001,72,9,False,False,9,3,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.3333333333333333,3,3,4,1,2,2,1,3,3,4,1,1,2,2
+1735,Cocaine,Stimulant,map,False,General; Alone,2001,43,10,False,False,10,6,True,,Alone,0.0,0.3333333333333333,0.0,0.16666666666666666,0.0,0.0,0.0,0.0,0.16666666666666666,0.0,0.6666666666666666,0,0,2,0,3,1,-1,0,0,1,0,3,2,-1
+1736,5MeODMT,Psychedelic,map,False,Guides / Sitters; Preparation / Recipes; Retrospective / Summary; Large Group (10+),2000,101,7,False,False,7,3,True,,Large/Public,0.0,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,1.0,3,3,2,1,3,2,0,3,3,2,0,3,2,0
+1739,Morning_Glory,Psychedelic,map,False,Difficult Experiences; Health Problems; Alone,2001,56,11,False,False,11,7,True,Difficult,Alone,0.14285714285714285,0.0,0.14285714285714285,0.0,0.14285714285714285,0.14285714285714285,0.0,0.0,0.0,0.0,0.5714285714285714,2,1,3,2,4,4,-2,2,1,3,1,4,4,-2
+1740,Salvia_divinorum,Dissociative,map,False,Alone; Mystical Experiences; Glowing Experiences; General,2001,39,2,False,False,2,1,True,Positive,Alone,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,2,3,3,1,1,1,1,2,4,4,2,1,1,1
+1741,DXM,Dissociative,map,False,First Times; General; Small Group (2-9),2001,25,5,False,False,5,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,3,2,3,3,-1,2,1,3,2,3,3,-1
+1747,DXM,Dissociative,map,False,Alone; Sex Discussion; General,2001,139,18,False,False,18,13,True,,Alone,0.0,0.0,0.0,0.23076923076923078,0.07692307692307693,0.0,0.0,0.3076923076923077,0.0,0.15384615384615385,0.7692307692307693,4,3,2,1,0,0,2,4,3,2,2,1,0,2
+1749,Diphenhydramine,Deliriant,map,False,General; Alone,2000,40,4,False,False,4,3,True,,Alone,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.6666666666666666,1,0,4,3,2,2,-1,2,0,4,3,1,1,0
+1750,Morning_Glory,Psychedelic,map,False,Alone; General,2000,32,7,False,False,7,5,True,,Alone,0.4,0.0,0.0,0.0,0.0,0.0,0.2,0.0,0.0,0.0,0.6000000000000001,2,1,4,1,2,1,0,2,1,4,1,1,0,0
+1751,2CB,Psychedelic,map,False,Various; Multi-Day Experience; Combinations; General,2000,46,1,False,False,1,1,True,,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,3,4,2,0,0,2,4,3,4,1,0,0,2
+1753,Amanitas,Deliriant,map,False,General; Retrospective / Summary; Small Group (2-9),2000,20,8,False,False,8,4,True,,Small Group,0.25,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75,2,0,4,1,0,0,1,4,0,3,1,1,0,2
+1754,Amanitas,Deliriant,map,False,General; Retrospective / Summary; Unknown Context,2000,27,7,False,False,7,2,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,1,3,2,2,2,0,2,1,3,3,3,3,-1
+1755,Amanitas,Deliriant,map,False,Bad Trips; Train Wrecks & Trip Disasters; Health Problems; Unknown Context,2000,12,1,False,False,1,1,True,Difficult,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,1,2,1,4,3,-2,0,1,1,0,4,4,-2
+1756,Amanitas,Deliriant,map,False,Health Problems; Small Group (2-9),2000,11,1,False,False,1,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1757,AMT,Psychedelic,map,False,General; Retrospective / Summary; Unknown Context,2000,39,9,False,False,9,8,True,,,0.375,0.0,0.125,0.0,0.0,0.0,0.0,0.0,0.25,0.0,0.75,4,1,3,0,0,0,2,4,2,3,0,1,0,2
+1758,AMT,Psychedelic,map,False,Small Group (2-9); General,2000,90,9,False,False,9,5,True,,Small Group,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4,0.6000000000000001,3,3,4,2,2,1,1,3,3,4,2,2,1,1
+1759,AMT,Psychedelic,map,False,Alone; Combinations; General,2000,120,14,False,False,14,10,True,,Alone,0.0,0.0,0.1,0.2,0.0,0.0,0.0,0.1,0.2,0.0,0.6000000000000001,3,2,4,1,2,1,1,3,2,3,1,3,1,1
+1760,AMT,Psychedelic,map,False,Retrospective / Summary; General; Small Group (2-9),2000,222,51,False,False,51,27,True,,Small Group,0.3333333333333333,0.037037037037037035,0.07407407407407407,0.037037037037037035,0.0,0.1111111111111111,0.037037037037037035,0.037037037037037035,0.037037037037037035,0.0,0.7037037037037037,3,2,3,1,1,0,2,4,1,3,2,1,0,1
+1761,AMT,Psychedelic,map,False,Nature / Outdoors; General; Small Group (2-9),2000,235,18,False,False,18,13,True,,Small Group,0.15384615384615385,0.23076923076923078,0.23076923076923078,0.0,0.0,0.07692307692307693,0.07692307692307693,0.07692307692307693,0.0,0.0,0.8461538461538463,4,1,4,1,1,0,2,3,1,3,1,1,0,1
+1762,AMT,Psychedelic,map,False,Small Group (2-9); General,2000,6,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1763,AMT,Psychedelic,map,False,Various; General,2000,29,4,False,False,4,3,True,,,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,2,0,4,2,1,0,1,2,0,4,1,1,0,1
+1764,AMT,Psychedelic,map,False,Combinations; Alone,2000,59,2,False,False,2,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,2,2,0,3,1,1,3,1,2,1,3,1,1
+1765,Huasca_Combo,Other,map,False,Alone; General,2000,60,2,False,False,2,1,True,,Alone,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,1,1,0,4,4,-2,1,2,1,0,4,4,-2
+1766,DMT,Psychedelic,map,False,Small Group (2-9); Combinations; First Times,2000,109,7,False,False,7,4,True,,Small Group,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,3,3,0,2,1,1,3,3,3,1,2,1,1
+1767,Harmala_Alkaloids,Psychedelic,harmala_cosubstance_kept,False,Small Group (2-9); Entities / Beings; First Times; General,2000,159,5,False,False,5,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,3,3,0,2,2,1,3,3,3,1,2,2,1
+1768,DMT,Psychedelic,map,False,Small Group (2-9); Retrospective / Summary; General,2000,111,11,False,False,11,6,True,,Small Group,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,2,3,4,1,3,3,0,3,4,4,3,4,4,0
+1769,Acacia,Psychedelic,map,False,Small Group (2-9); General,2000,190,13,False,False,13,9,True,,Small Group,0.1111111111111111,0.2222222222222222,0.0,0.0,0.1111111111111111,0.0,0.0,0.0,0.1111111111111111,0.3333333333333333,0.8888888888888888,2,3,4,0,2,2,1,2,3,4,0,2,2,1
+1770,Desmanthus_illinoensis,Other,map,False,Combinations; General; Small Group (2-9),2000,29,2,False,False,2,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1771,Acacia,Psychedelic,map,False,Small Group (2-9); General,2000,129,4,False,False,4,2,True,,Small Group,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,3,4,0,1,1,1,3,3,4,0,1,1,1
+1772,Harmala_Alkaloids,Excluded,harmala_excluded,True,Small Group (2-9); Health Problems; General,2000,31,10,False,False,10,3,False,Difficult,Small Group,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,0,0,0,2,3,2,-2,0,0,2,3,3,2,-2
+1774,Harmala_Alkaloids,Psychedelic,harmala_cosubstance_kept,False,Small Group (2-9); Difficult Experiences; General,2000,180,5,False,False,5,3,True,Difficult,Small Group,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,1.0,4,4,4,1,3,2,0,4,3,4,1,3,2,0
+1775,DMT,Psychedelic,map,False,Unknown Context; Difficult Experiences,2000,32,5,False,False,5,3,True,Difficult,,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,1,2,3,0,4,3,-2,0,1,2,0,4,3,-2
+1776,Ayahuasca,Psychedelic,map,False,Unknown Context; General,1995,16,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1777,Ayahuasca,Psychedelic,map,False,First Times; Combinations; General; Small Group (2-9),2000,147,6,False,False,6,4,True,,Small Group,0.25,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.75,3,3,4,2,1,1,1,3,3,4,2,1,1,2
+1778,Belladonna,Deliriant,map,False,Unknown Context; Retrospective / Summary,2000,16,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1779,Cacti_Mescalinecontaining,Psychedelic,map,False,Unknown Context; General,2000,28,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1780,Cacti_Mescalinecontaining,Psychedelic,map,False,Small Group (2-9); First Times; General,2000,15,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,1,0,0,0,0,2,0,1,0,0,0,1
+1781,Cacti_Mescalinecontaining,Psychedelic,map,False,Unknown Context; General,2000,7,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,3,2,1,0,1,3,0,3,2,1,0,1
+1782,Cacti_Mescalinecontaining,Psychedelic,map,False,Alone; First Times; General,2000,37,5,False,False,5,2,True,,Alone,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,4,3,1,2,1,1,3,4,3,1,2,1,1
+1783,Cacti_Mescalinecontaining,Psychedelic,map,False,Unknown Context; General,2000,25,1,False,False,1,1,True,,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,1,2,1,0,0,2,3,1,2,1,0,0,2
+1784,Caffeine,Other,map,False,General; Health Problems; Club / Bar,2000,18,2,False,False,2,1,True,Difficult,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,3,2,3,2,-2,2,0,3,2,3,2,-2
+1785,Caffeine,Other,map,False,General; Difficult Experiences; Alone,2000,12,1,False,False,1,0,False,Difficult,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1786,Caffeine,Other,map,False,Health Problems; Retrospective / Summary; Various,2000,39,4,False,False,4,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1787,Cannabis,Cannabinoid,map,False,Alone; Mystical Experiences,2000,46,1,False,False,1,0,False,Positive,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1788,Cannabis,Cannabinoid,map,False,General; Alone,2000,41,2,False,False,2,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,3,4,1,2,2,1,3,2,4,0,3,3,1
+1789,Cannabis,Cannabinoid,map,False,General; Mystical Experiences; Various,2000,26,1,False,False,1,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+1790,Cannabis,Cannabinoid,map,False,Small Group (2-9); Health Problems; General,2000,37,1,False,False,1,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1791,Cannabis,Cannabinoid,map,False,General; Health Problems; Small Group (2-9),2000,39,7,False,False,7,4,True,Difficult,Small Group,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.0,0.75,2,1,3,1,4,4,0,1,1,3,1,4,4,-1
+1792,Methcathinone,Other,map,False,Various; Cultivation / Synthesis; Depression; Addiction & Habituation; Train Wrecks & Trip Disasters,2000,131,2,False,False,2,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1794,Cocaine,Stimulant,map,False,General; Large Group (10+),2000,13,1,False,False,1,0,False,,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+1795,Cocaine,Stimulant,map,False,First Times; Unknown Context,2000,14,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1796,Cocaine,Stimulant,map,False,Retrospective / Summary; Various,2000,108,3,False,False,3,2,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.5,4,0,0,0,0,0,2,4,0,0,0,0,0,2
+1798,Cocaine,Stimulant,map,False,General; Addiction & Habituation; Small Group (2-9),2000,25,3,False,False,3,1,True,,Small Group,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,0,0,1,1,0,1,3,0,1,1,2,1,1
+1799,Cocaine,Stimulant,map,False,Health Problems; Small Group (2-9),2000,20,3,False,False,3,2,True,Difficult,Small Group,0.0,0.0,0.5,0.0,0.0,0.0,0.5,0.0,0.0,0.0,1.0,4,0,2,1,3,3,-2,3,0,3,0,4,4,-2
+1800,Cocaine,Stimulant,map,False,Train Wrecks & Trip Disasters; Health Problems; Addiction & Habituation; Small Group (2-9),2000,43,7,False,False,7,5,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.2,3,0,2,0,3,3,-1,3,0,1,0,3,3,-1
+1801,Cocaine,Stimulant,map,False,Small Group (2-9); Addiction & Habituation; Retrospective / Summary,2000,34,2,False,False,2,1,True,,Small Group,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,0,1,0,2,3,0,4,0,1,2,3,3,-1
+1802,Cocaine,Stimulant,map,False,Addiction & Habituation; Unknown Context,2000,19,5,False,False,5,2,True,,,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,4,0,0,0,2,2,0,4,0,0,1,2,1,1
+1803,Cocaine,Stimulant,map,False,Unknown Context; Addiction & Habituation,2000,27,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1804,Cocaine,Stimulant,map,False,Small Group (2-9); First Times,2000,17,1,False,False,1,1,True,,Small Group,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3,0,1,0,0,0,2,3,0,1,0,0,0,2
+1805,Cocaine,Stimulant,map,False,Addiction & Habituation; Various,2000,25,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,2,0,0,0,4,4,-2,2,0,0,0,4,4,-2
+1806,Cocaine,Stimulant,map,False,Health Problems; Addiction & Habituation; Retrospective / Summary; Various,2000,82,6,False,False,6,3,True,Difficult,,0.0,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,1.0,3,1,3,0,3,4,-2,3,1,3,1,4,4,-2
+1807,Cocaine,Stimulant,map,False,General; Unknown Context,2000,9,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1808,Cocaine,Stimulant,map,False,Addiction & Habituation; Unknown Context,2000,31,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1809,Cocaine,Stimulant,map,False,Difficult Experiences; Addiction & Habituation; Small Group (2-9),2000,15,1,False,False,1,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,0,3,4,-2,2,0,1,0,3,4,-2
+1810,Codeine,Opioid,map,False,General; Unknown Context,2000,15,3,False,False,3,2,True,,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,0,0,2,2,1,0,3,0,0,2,1,0,0
+1811,Datura,Deliriant,map,False,Small Group (2-9); General,2000,19,2,False,False,2,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1812,Datura,Deliriant,map,False,General; Alone,2000,26,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1813,Datura,Deliriant,map,False,General; Various,2000,35,2,False,False,2,2,True,,,0.0,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,3,4,3,3,3,0,2,3,4,3,3,3,0
+1814,Harmala_Alkaloids,Excluded,harmala_excluded,True,Alone; Health Problems; Combinations,2000,30,5,False,False,5,3,False,Difficult,Alone,0.0,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,3,1,2,0,4,3,-1,2,0,1,0,4,3,-2
+1815,Datura,Deliriant,map,False,Small Group (2-9); General,2000,20,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1816,Datura,Deliriant,map,False,General; Small Group (2-9),2000,15,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1817,Datura,Deliriant,map,False,Small Group (2-9); General,2000,55,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1818,Datura,Deliriant,map,False,Unknown Context; General,2000,13,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1819,Datura,Deliriant,map,False,Unknown Context; Retrospective / Summary,2000,8,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1820,Datura,Deliriant,map,False,General; Alone,2000,13,1,False,False,1,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1821,Datura,Deliriant,map,False,Unknown Context; General,2000,3,0,False,True,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1822,Datura,Deliriant,map,False,Alone; Difficult Experiences,2000,35,1,False,False,1,1,True,Difficult,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0,1,3,1,3,3,-2,0,1,3,1,3,3,-2
+1823,Datura,Deliriant,map,False,Difficult Experiences; Various,2000,28,1,False,False,1,1,True,Difficult,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,4,2,3,4,-2,0,0,4,1,3,4,-2
+1824,MDMA,Empathogen,map,False,Unknown Context; Retrospective / Summary,2000,25,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1825,Datura,Deliriant,map,False,First Times; Bad Trips; Small Group (2-9),2000,154,7,False,False,7,5,True,Difficult,Small Group,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.6,1.0,0,2,3,2,4,4,-2,0,1,3,2,4,4,-2
+1826,MDMA,Empathogen,map,False,Small Group (2-9); Nature / Outdoors; General,2000,76,1,False,False,1,1,True,,Small Group,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,3,3,0,0,0,2,4,3,2,0,0,0,2
+1827,Datura,Deliriant,map,False,General; Train Wrecks & Trip Disasters; Various,2000,18,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1828,Datura,Deliriant,map,False,General; Alone,2000,18,0,False,False,0,0,False,,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1829,Datura,Deliriant,map,False,Difficult Experiences; Small Group (2-9),2000,22,0,False,False,0,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1830,Brugmansia,Deliriant,map,False,Alone; Combinations,2000,60,1,False,False,1,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,3,2,3,2,1,1,1,3,2,4,2,1,1,2
+1831,MDA,Empathogen,map,False,General; Small Group (2-9),2000,45,20,False,False,20,7,True,,Small Group,0.14285714285714285,0.0,0.14285714285714285,0.0,0.0,0.0,0.0,0.14285714285714285,0.14285714285714285,0.0,0.5714285714285714,1,0,1,3,2,1,-1,1,0,1,2,1,1,0
+1832,5MeODMT,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; Combinations,2000,66,4,False,False,4,3,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.0,0.6666666666666666,3,4,4,2,3,3,1,4,4,4,2,3,3,1
+1833,Dimenhydrinate,Deliriant,map,False,General; Small Group (2-9),2000,27,5,False,False,5,3,True,,Small Group,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,1,0,4,1,3,3,-1,1,0,4,2,3,3,-1
+1834,MDMA,Empathogen,map,False,Various; General,2000,15,6,False,False,6,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1835,Dimenhydrinate,Deliriant,map,False,Alone; General,2000,38,5,False,False,5,4,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.25,0.0,0.0,0.75,1,0,2,3,2,2,-1,1,0,2,4,2,2,-1
+1836,MDMA,Empathogen,map,False,Various; Retrospective / Summary,2000,8,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1837,Dimenhydrinate,Deliriant,map,False,General; Health Problems; Unknown Context; Entities / Beings,2000,32,5,False,False,5,2,True,Difficult,,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,3,1,4,1,2,2,0,3,1,4,1,2,2,0
+1838,DPT,Psychedelic,map,False,Alone; General,2000,54,3,False,False,3,2,True,,Alone,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,1.0,4,4,4,1,1,0,2,4,4,4,1,2,1,2
+1839,DMT,Psychedelic,map,False,Small Group (2-9); Difficult Experiences; General,2000,84,1,False,False,1,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,3,4,0,3,3,0,3,4,4,0,3,3,0
+1840,DMT,Psychedelic,map,False,Small Group (2-9); First Times; General,2000,47,3,False,False,3,1,True,,Small Group,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0,1,4,0,3,3,-1,0,1,4,0,3,3,-2
+1841,DMT,Psychedelic,map,False,Small Group (2-9); Entities / Beings; First Times; General,2000,99,3,False,False,3,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,4,4,0,1,1,2,4,4,4,0,1,1,2
+1842,LSD,Psychedelic,map,False,Small Group (2-9); Bad Trips; Difficult Experiences; Combinations; General,2000,71,2,False,False,2,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,2,0,4,3,-2,1,1,2,0,4,3,-2
+1843,DMT,Psychedelic,map,False,Small Group (2-9); Sex Discussion; First Times; General,2000,105,15,False,False,15,8,True,,Small Group,0.0,0.375,0.125,0.0,0.125,0.0,0.0,0.0,0.0,0.125,0.75,4,3,4,0,0,0,2,4,4,4,0,0,0,2
+1844,DMT,Psychedelic,map,False,Small Group (2-9); First Times; General,2000,26,4,False,False,4,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1845,DMT,Psychedelic,map,False,Various; Retrospective / Summary; Entities / Beings,2000,213,2,False,False,2,1,True,,,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,3,2,4,0,3,2,0,4,3,4,1,3,2,1
+1846,DMT,Psychedelic,map,False,Small Group (2-9); Nature / Outdoors; General,2000,30,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1847,DMT,Psychedelic,map,False,General; Post Trip Problems; Small Group (2-9),2000,25,1,False,False,1,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1848,DMT,Psychedelic,map,False,General; First Times; Small Group (2-9),2000,45,6,False,False,6,4,True,,Small Group,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,3,3,4,0,0,1,2,3,3,4,0,1,1,2
+1849,DMT,Psychedelic,map,False,First Times; Small Group (2-9),2000,44,4,False,False,4,2,True,,Small Group,0.0,0.0,0.0,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0,2,3,4,1,2,1,0,2,3,4,0,2,1,0
+1850,DMT,Psychedelic,map,False,Unknown Context; General,2000,4,1,False,True,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1851,DMT,Psychedelic,map,False,Small Group (2-9); Mystical Experiences; Glowing Experiences,2000,49,1,False,False,1,1,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,4,4,0,0,0,2,4,4,4,0,0,0,2
+1852,DMT,Psychedelic,map,False,First Times; Small Group (2-9),2000,41,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,3,4,0,0,0,2,4,2,4,0,0,0,2
+1853,DMT,Psychedelic,map,False,Retrospective / Summary; Unknown Context,2000,16,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1854,DMT,Psychedelic,map,False,Small Group (2-9); Mystical Experiences; Difficult Experiences; First Times,2000,41,0,False,False,0,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1855,DMT,Psychedelic,map,False,First Times; Difficult Experiences; Unknown Context,2000,25,0,False,False,0,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1856,2CB,Psychedelic,map,False,General; Combinations; Alone,2000,37,2,False,False,2,1,True,,Alone,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3,4,4,0,2,2,1,3,4,4,0,2,2,1
+1857,DMT,Psychedelic,map,False,First Times; Mystical Experiences; Nature / Outdoors; Small Group (2-9),2000,29,0,False,False,0,0,False,Positive,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1858,DMT,Psychedelic,map,False,Small Group (2-9); General,2000,109,2,False,False,2,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1859,DMT,Psychedelic,map,False,Small Group (2-9); Entities / Beings; Health Problems; Combinations,2000,88,5,False,False,5,3,True,Difficult,Small Group,0.0,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.6666666666666666,4,3,4,0,0,0,2,4,3,4,0,1,0,2
+1860,DOB,Psychedelic,map,False,General; Unknown Context,2000,54,5,False,False,5,1,True,,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,1,4,1,3,1,2,4,0,3,1,3,1,1
+1861,DOB,Psychedelic,map,False,General; First Times; Various,2000,139,6,False,False,6,3,True,,,0.0,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,1.0,3,1,4,1,2,0,1,3,2,3,0,2,0,1
+1862,DOB,Psychedelic,map,False,General; Alone,2000,18,3,False,False,3,2,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,1,2,1,0,0,2,3,1,2,2,0,0,2
+1863,DOB,Psychedelic,map,False,General; Health Problems; Post Trip Problems; Small Group (2-9),2000,26,6,False,False,6,4,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.25,1,0,4,0,3,1,0,1,0,4,0,3,1,0
+1864,DOM,Psychedelic,map,False,General; First Times; Alone,2000,49,6,False,False,6,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,2,1,3,1,0,0,1,2,1,3,1,0,0,1
+1865,DPT,Psychedelic,map,False,First Times; Health Problems; Alone,2000,26,9,False,False,9,5,True,Difficult,Alone,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,4,1,4,0,2,1,1,3,1,4,0,3,2,0
+1866,DPT,Psychedelic,map,False,General; Alone,2000,55,4,False,False,4,3,True,,Alone,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.6666666666666666,4,4,4,1,1,1,2,4,4,4,1,2,1,2
+1867,DPT,Psychedelic,map,False,General; Small Group (2-9),2000,41,2,False,False,2,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,4,3,2,1,1,1,2,4,3,2,1,2,2,1
+1868,DPT,Psychedelic,map,False,General; Small Group (2-9),2000,117,5,False,False,5,4,True,,Small Group,0.0,0.0,0.0,0.25,0.0,0.0,0.25,0.0,0.0,0.0,0.5,3,4,4,2,1,1,2,3,4,4,2,2,1,2
+1869,DPT,Psychedelic,map,False,Small Group (2-9); General,2000,45,7,False,False,7,5,True,,Small Group,0.4,0.0,0.0,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.6000000000000001,3,2,1,2,0,0,2,4,2,1,2,0,0,2
+1870,DPT,Psychedelic,map,False,Combinations; General; Small Group (2-9),2000,69,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1871,DPT,Psychedelic,map,False,First Times; Difficult Experiences; Small Group (2-9),2000,40,3,False,False,3,3,True,Difficult,Small Group,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,1.0,3,1,2,1,3,2,1,3,1,3,1,3,2,1
+1872,DPT,Psychedelic,map,False,First Times; Alone,2000,31,3,False,False,3,1,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,3,4,0,3,2,0,2,3,4,0,3,2,0
+1873,DPT,Psychedelic,map,False,General; Unknown Context,2000,15,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1874,MDMA,Empathogen,map,False,Alone; Post Trip Problems; Health Problems,2000,32,4,False,False,4,0,False,Difficult,Alone,,,,,,,,,,,,,,,,,,,,,,,,,
+1875,DPT,Psychedelic,map,False,Small Group (2-9); Health Problems; Difficult Experiences,2000,94,13,False,False,13,8,True,Difficult,Small Group,0.375,0.0,0.125,0.0,0.375,0.125,0.0,0.0,0.0,0.0,1.0,1,1,4,1,4,4,-2,1,1,4,2,4,3,-2
+1876,DPT,Psychedelic,map,False,Small Group (2-9); Sex Discussion; Combinations,2000,42,6,False,False,6,4,True,,Small Group,0.25,0.0,0.25,0.0,0.25,0.0,0.0,0.0,0.0,0.25,1.0,4,3,3,2,0,0,2,4,4,3,2,0,0,2
+1877,DXM,Dissociative,map,False,Difficult Experiences; Small Group (2-9),2000,38,3,False,False,3,2,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,1,4,2,4,4,-2,1,0,4,2,4,4,-2
+1878,DXM,Dissociative,map,False,General; Alone,2000,58,6,False,False,6,4,True,,Alone,0.0,0.0,0.25,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.5,3,3,3,1,1,1,1,3,3,3,2,1,1,1
+1879,DXM,Dissociative,map,False,General; Unknown Context,2000,39,5,False,False,5,3,True,,,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,2,3,4,1,0,0,1,2,3,4,2,2,1,1
+1880,DXM,Dissociative,map,False,Mystical Experiences; Unknown Context,2000,30,1,False,False,1,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+1881,DXM,Dissociative,map,False,General; Alone,2000,68,6,False,False,6,2,True,,Alone,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,1.0,3,4,4,2,2,1,1,3,4,4,1,2,1,1
+1882,DXM,Dissociative,map,False,Mystical Experiences; Unknown Context,2000,69,0,False,False,0,0,False,Positive,,,,,,,,,,,,,,,,,,,,,,,,,,
+1883,DXM,Dissociative,map,False,General; First Times; Alone; Entities / Beings,2000,235,8,False,False,8,5,True,,Alone,0.0,0.2,0.2,0.2,0.0,0.0,0.0,0.0,0.0,0.2,0.8,3,4,4,3,1,1,1,3,4,4,3,1,0,1
+1884,DXM,Dissociative,map,False,Retrospective / Summary; Unknown Context,2000,54,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1885,DXM,Dissociative,map,False,First Times; Small Group (2-9),2000,66,11,False,False,11,4,True,,Small Group,0.25,0.25,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.75,3,1,3,2,2,2,1,3,2,3,1,1,2,1
+1886,DXM,Dissociative,map,False,Difficult Experiences; Small Group (2-9),2000,27,1,False,False,1,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1,0,1,1,3,3,-1,0,0,1,0,3,3,-2
+1887,DXM,Dissociative,map,False,General; Small Group (2-9),2000,49,9,False,False,9,5,True,,Small Group,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.4,0.0,1.0,2,3,4,2,1,2,1,2,3,4,2,1,1,1
+1888,DXM,Dissociative,map,False,General; Small Group (2-9),2000,66,10,False,False,10,6,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,0.0,0.16666666666666666,0.0,0.3333333333333333,4,3,2,2,0,0,2,4,3,2,1,0,0,2
+1889,DXM,Dissociative,map,False,General; Alone,2000,52,2,False,False,2,1,True,,Alone,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3,3,4,2,0,0,2,3,3,4,2,0,0,2
+1890,DXM,Dissociative,map,False,General; Alone,2000,23,5,False,False,5,3,True,,Alone,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,1,2,2,1,0,0,0,1,2,2,2,1,1,-1
+1891,DXM,Dissociative,map,False,Unknown Context; Retrospective / Summary,2000,92,16,False,False,16,9,True,,,0.1111111111111111,0.0,0.1111111111111111,0.0,0.0,0.0,0.2222222222222222,0.0,0.0,0.0,0.4444444444444444,3,3,4,1,1,1,1,3,3,4,2,1,1,1
+1892,DXM,Dissociative,map,False,General; Alone,2000,47,5,False,False,5,2,True,,Alone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,3,3,3,1,1,1,2,3,2,3,0,0,1
+1893,DXM,Dissociative,map,False,General; Unknown Context,2000,74,1,False,False,1,1,True,,,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,1,2,1,3,2,-1,1,1,2,1,3,2,-1
+1894,DXM,Dissociative,map,False,General; Various,2000,82,7,False,False,7,4,True,,,0.5,0.0,0.0,0.0,0.25,0.0,0.0,0.25,0.0,0.0,1.0,3,2,3,3,2,2,1,3,2,3,3,1,1,1
+1895,DXM,Dissociative,map,False,General; Sex Discussion; Small Group (2-9),2000,71,0,False,False,0,0,False,,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1896,DXM,Dissociative,map,False,Small Group (2-9); First Times,2000,48,8,False,False,8,7,True,,Small Group,0.14285714285714285,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,0.0,0.0,0.14285714285714285,0.42857142857142855,2,0,1,2,0,0,1,2,0,1,3,1,0,1
+1897,DXM,Dissociative,map,False,General; Small Group (2-9),2000,95,5,False,False,5,3,True,,Small Group,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,4,3,4,1,2,2,2,4,3,3,1,2,2,2
+1898,DXM,Dissociative,map,False,General; Alone,2000,50,4,False,False,4,3,True,,Alone,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,4,4,3,1,0,0,2,4,4,3,1,0,0,2
+1899,DXM,Dissociative,map,False,General; Alone,2000,55,6,False,False,6,3,True,,Alone,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,3,1,4,2,0,0,2,3,2,4,2,0,0,2
+1900,DXM,Dissociative,map,False,General; Alone,2000,201,7,False,False,7,4,True,,Alone,0.25,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.25,0.75,3,2,4,1,1,1,1,3,2,3,1,1,1,1
+1901,DXM,Dissociative,map,False,What Was in That?; Bad Trips; General; Small Group (2-9),2000,37,3,False,False,3,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1,1,2,2,3,3,-1,1,0,1,3,3,2,-1
+1902,DXM,Dissociative,map,False,What Was in That?; Difficult Experiences; General; Club / Bar,2000,60,7,False,False,7,3,True,Difficult,Large/Public,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,0.6666666666666666,2,1,3,2,3,3,-1,2,2,3,3,3,3,-1
+1903,DXM,Dissociative,map,False,Various; General,2000,67,8,False,False,8,6,True,,,0.16666666666666666,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,0.0,0.6666666666666666,1,1,2,2,1,1,-1,1,1,2,3,2,1,-1
+1904,DXM,Dissociative,map,False,Difficult Experiences; Train Wrecks & Trip Disasters; Small Group (2-9),2000,97,23,False,False,23,10,True,Difficult,Small Group,0.1,0.0,0.1,0.2,0.1,0.1,0.0,0.1,0.0,0.0,0.7000000000000001,1,0,2,1,4,4,-2,1,0,2,1,4,3,-2
+1905,DXM,Dissociative,map,False,Various; Difficult Experiences,2000,36,15,False,False,15,8,True,Difficult,,0.375,0.25,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.875,0,0,0,1,4,3,-2,0,0,1,1,3,2,-2
+1906,DXM,Dissociative,map,False,Unknown Context; General,2000,21,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,2,0,1,0,0,0,1,2,1,1,0,0,0,1
+1907,DXM,Dissociative,map,False,Unknown Context; General,2000,49,2,False,False,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1908,2CB,Psychedelic,map,False,Mystical Experiences; Glowing Experiences; Combinations; Alone,2000,31,3,False,False,3,2,True,Positive,Alone,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.5,4,4,3,1,0,0,2,4,4,3,2,1,0,2
+1910,Galangal,Other,map,False,General; First Times; Unknown Context,2000,35,5,False,False,5,3,True,,,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0,0,0,0,0,0,-1,0,0,0,0,0,0,-2
+1911,Galangal,Other,map,False,General; Unknown Context,2000,24,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1912,Galangal,Other,map,False,General; Unknown Context,2000,14,1,False,False,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1913,Galangal,Other,map,False,General; Unknown Context,2000,20,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,1,3,0,0,0,2,3,2,3,2,0,0,2
+1914,Galangal,Other,map,False,General; Unknown Context,2000,16,2,False,False,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1915,Galangal,Other,map,False,General; Alone,2000,13,4,False,False,4,2,True,,Alone,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,1,0,1,0,2,1,-1,2,0,1,0,1,0,0
+1916,Galangal,Other,map,False,General; Various,2000,46,1,False,False,1,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,2,0,1,0,0,0,1,2,0,1,0,0,0,1
+1917,GHB,Depressant,map,False,Retrospective / Summary; Small Group (2-9),2000,59,5,False,False,5,1,True,,Small Group,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,0,0,3,3,2,0,2,0,0,4,3,2,0
+1918,GBL,Depressant,map,False,Unknown Context; Addiction & Habituation,2000,19,10,False,False,10,6,True,,,0.0,0.3333333333333333,0.0,0.0,0.0,0.16666666666666666,0.0,0.0,0.0,0.16666666666666666,0.6666666666666666,0,0,0,1,3,2,-2,0,0,1,1,3,2,-2
+1919,GHB,Depressant,map,False,Overdose; Difficult Experiences; Small Group (2-9),2000,33,6,False,False,6,4,True,Difficult,Small Group,0.5,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.25,1.0,0,1,3,4,4,3,-2,1,1,3,4,3,3,-2
+1920,14Butanediol,Depressant,map,False,Addiction & Habituation; Various,2000,12,4,False,False,4,4,True,,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,0,0,0,2,2,-2,0,0,0,0,3,2,-2
+1921,GHB,Depressant,map,False,Addiction & Habituation; Various,2000,14,3,False,False,3,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,1,1,2,0,3,0,0,1,3,2,-1
+1922,GHB,Depressant,map,False,Addiction & Habituation; Various,2000,7,3,False,False,3,3,True,,,0.0,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,0,0,0,0,2,2,-2,0,0,0,0,2,1,-2
+1923,GHB,Depressant,map,False,Small Group (2-9); Overdose; Train Wrecks & Trip Disasters,2000,11,2,False,False,2,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1924,GBL,Depressant,map,False,Various; Health Problems,2000,25,4,False,False,4,0,False,Difficult,,,,,,,,,,,,,,,,,,,,,,,,,,
+1925,GHB,Depressant,map,False,Difficult Experiences; Overdose; Small Group (2-9),2000,53,13,False,False,13,8,True,Difficult,Small Group,0.5,0.125,0.0,0.0,0.0,0.0,0.0,0.0,0.125,0.0,0.75,2,0,1,3,1,1,0,2,0,1,2,1,1,0
+1926,GHB,Depressant,map,False,Various; Overdose; Train Wrecks & Trip Disasters; Retrospective / Summary,2000,107,29,False,False,29,11,True,Difficult,,0.0,0.0,0.5454545454545454,0.18181818181818182,0.18181818181818182,0.0,0.0,0.0,0.0,0.0,0.9090909090909092,1,0,0,4,3,3,-2,1,0,0,3,3,3,-2
+1927,14Butanediol,Depressant,map,False,Train Wrecks & Trip Disasters; Overdose; Small Group (2-9),2000,10,4,False,False,4,3,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.3333333333333333,1.0,0,0,0,2,3,3,-2,0,0,0,2,3,3,-2
+1928,GHB,Depressant,map,False,Small Group (2-9); Addiction & Habituation; Health Problems,2000,21,4,False,False,4,1,True,Difficult,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,3,2,3,2,-1,1,0,3,2,3,1,-1
+1929,14Butanediol,Depressant,map,False,Health Problems; Various,2000,26,2,False,False,2,2,True,Difficult,,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,0,0,0,0,1,0,-2,0,0,0,0,1,0,-2
+1930,GHB,Depressant,map,False,First Times; Overdose; Club / Bar,2000,42,1,False,False,1,0,False,Difficult,Large/Public,,,,,,,,,,,,,,,,,,,,,,,,,
+1931,2CB,Psychedelic,map,False,Small Group (2-9); Sex Discussion; Glowing Experiences; Combinations,2000,19,0,False,False,0,0,False,Positive,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1932,2CB,Psychedelic,map,False,Combinations; Glowing Experiences; Small Group (2-9),2000,37,2,False,False,2,1,True,Positive,Small Group,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4,1,2,1,0,0,2,4,1,2,1,0,0,2
+1933,HB_Woodrose,Psychedelic,map,False,General; Glowing Experiences; Small Group (2-9),2000,38,1,False,False,1,0,False,Positive,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1934,HB_Woodrose,Psychedelic,map,False,Difficult Experiences; Alone,2000,127,12,False,False,12,6,True,Difficult,Alone,0.3333333333333333,0.0,0.3333333333333333,0.0,0.16666666666666666,0.0,0.0,0.0,0.0,0.0,0.8333333333333333,0,1,2,2,4,3,-2,0,0,2,1,4,4,-2
+1935,HB_Woodrose,Psychedelic,map,False,First Times; Various,2000,57,15,False,False,15,6,True,,,0.16666666666666666,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.16666666666666666,0.0,0.16666666666666666,0.8333333333333333,1,1,4,2,3,3,-1,1,1,4,2,3,3,-1
+1936,HB_Woodrose,Psychedelic,map,False,Glowing Experiences; General; Small Group (2-9),2000,47,1,False,False,1,1,True,Positive,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,3,1,1,0,0,2,4,3,1,1,0,0,2
+1937,HB_Woodrose,Psychedelic,map,False,General; Alone,2000,61,11,False,False,11,6,True,,Alone,0.16666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,0.0,0.3333333333333333,2,0,1,3,0,0,1,2,0,2,3,0,0,1
+1938,HB_Woodrose,Psychedelic,map,False,Retrospective / Summary; Unknown Context,2000,19,2,False,False,2,1,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,2,0,0,3,0,0,1
+1939,HB_Woodrose,Psychedelic,map,False,General; Health Problems; Small Group (2-9),2000,2,1,False,True,0,0,False,Difficult,Small Group,,,,,,,,,,,,,,,,,,,,,,,,,
+1940,HB_Woodrose,Psychedelic,map,False,First Times; Difficult Experiences; Small Group (2-9),2000,133,16,False,False,16,6,True,Difficult,Small Group,0.3333333333333333,0.0,0.0,0.16666666666666666,0.0,0.16666666666666666,0.0,0.0,0.0,0.0,0.6666666666666666,3,3,3,2,3,3,1,3,3,3,2,3,3,0
+1941,HB_Woodrose,Psychedelic,map,False,First Times; Alone,2000,20,6,False,False,6,2,True,,Alone,0.5,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,1.0,2,1,4,2,0,0,1,3,1,3,2,1,0,1
+1942,HB_Woodrose,Psychedelic,map,False,General; Small Group (2-9),2000,73,11,False,False,11,6,True,,Small Group,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,0.0,0.16666666666666666,0.0,0.9999999999999999,3,1,3,2,3,3,0,3,1,3,2,3,2,0
+1943,HB_Woodrose,Psychedelic,map,False,First Times; Small Group (2-9),2000,33,7,False,False,7,2,True,,Small Group,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2,0,2,0,0,0,1,2,0,3,0,0,0,1
+1944,HB_Woodrose,Psychedelic,map,False,General; Small Group (2-9),2000,19,3,False,False,3,3,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.3333333333333333,3,2,4,0,2,2,1,3,1,4,1,2,1,1
+1945,HB_Woodrose,Psychedelic,map,False,General; Unknown Context,2000,12,2,False,False,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1946,HB_Woodrose,Psychedelic,map,False,Retrospective / Summary; Various,2000,52,5,False,False,5,4,True,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.0,0.25,2,0,3,0,3,3,-1,2,0,3,0,3,3,-1
+1948,Iboga_Alkaloid_Group,Psychedelic,map,False,First Times; Addiction & Habituation; Small Group (2-9),2000,51,4,False,False,4,1,True,,Small Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,3,3,3,2,1,0,2,3,3,4,2,1,1,2
+1950,Inhalants,Excluded,excluded_key,True,Small Group (2-9); Health Problems; First Times,2000,13,2,False,False,2,1,False,Difficult,Small Group,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1,0,4,0,4,3,-2,0,0,4,0,4,3,-2
+1951,Inhalants,Excluded,excluded_key,True,Unknown Context; Train Wrecks & Trip Disasters,2000,29,8,False,False,8,3,False,Difficult,,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,1,1,4,2,2,3,-1,1,0,4,1,2,3,-1
+1952,Kava,Depressant,map,False,General; Small Group (2-9),2000,39,8,False,False,8,3,True,,Small Group,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,3,1,4,3,0,0,1,3,1,3,3,0,0,1
+1953,Kava,Depressant,map,False,General; Unknown Context,2000,20,0,False,False,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1954,Kava,Depressant,map,False,General; Club / Bar,2000,28,6,False,False,6,4,True,,Large/Public,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,3,1,0,3,0,0,2,3,2,0,3,0,0,2
+1955,Kava,Depressant,map,False,Unknown Context; General,2000,37,6,False,False,6,3,True,,,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,1,0,0,1,0,0,0,1,0,0,1,0,0,0

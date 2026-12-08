@@ -1,0 +1,45 @@
+======================================================================
+  PIPELINE COMPARISON REPORT
+  GPT-4.1-mini + Qwen3-Embedding-4B  vs
+  Qwen3.5-27B  + Qwen3-Embedding-8B
+======================================================================
+
+1. LLM LABEL AGREEMENT (20K stratified sample)
+--------------------------------------------------
+  Matched & valid labels:  20,000
+  Agreement:               19,266 / 20,000 (96.3%)
+  Cohen's kappa:           0.802
+  GPT positive rate:       10.3%
+  Qwen positive rate:      10.4%
+
+2. FULL CLASSIFICATION (2.1M sentences, threshold=0.75)
+--------------------------------------------------
+  .........................          GPT         Qwen      Delta
+  Interoceptive............      205,278      217,406    +12,128
+  Rate.....................         9.8%        10.4%      +0.6%
+
+  Sentence-level agreement:  2,026,733 / 2,099,215 (96.5%)
+  Cohen's kappa:             0.809
+  Probability correlation:   r = 0.9381
+
+  Both interoceptive:             175,101
+  Both non-interoceptive:       1,851,632
+  GPT-only interoceptive:          30,177
+  Qwen-only interoceptive:         42,305
+
+3. DRUG CLASS BREAKDOWN
+--------------------------------------------------
+  Drug class         GPT rate  Qwen rate    Delta   Agree%
+  ------------------------------------------------------
+  Psychedelic            8.1%       8.7%    +0.6%    97.1%
+  Dissociative           8.8%       9.4%    +0.6%    96.6%
+  Empathogen            10.0%      10.2%    +0.2%    96.6%
+  Stimulant             11.4%      11.7%    +0.3%    96.1%
+  Cannabinoid            9.7%      10.3%    +0.6%    96.6%
+  Opioid                14.8%      15.1%    +0.4%    95.7%
+  Depressant            10.7%      10.9%    +0.2%    96.0%
+  Deliriant             12.1%      13.2%    +1.0%    95.8%
+
+  Spearman rank correlation: rho = 0.976  (p = 0.0000)
+
+======================================================================

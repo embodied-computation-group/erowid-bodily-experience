@@ -1,0 +1,40 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Erowid corpus and every file derived from it that carries report text:
+# never commit these (only data/release/ and report_classes.parquet are public)
+data/*
+!data/release/
+!data/processed/
+data/processed/*
+!data/processed/report_classes.parquet
+
+# Large regenerable outputs
+*.npy
+*.npz
+*.pkl
+results/topic_analysis/pos-repr/topic_model/
+results/topic_analysis/pos-repr/sentences_with_topics.parquet
+results/topic_analysis/pos-repr/llm_reduced/sentences_with_topics.parquet
+
+# Figure panels that reproduce report text, legend text sidecars and figure
+# variants written by the figure scripts but not part of the paper
+figures/fig1_excerpt.pdf
+figures/fig1_excerpt_*
+figures/sfig_classifier_examples*
+figures/*_legend.md
+figures/fig4_current.*
+figures/fig3_current.*
+figures/fig2_wordcloud.*
+figures/fig3b_glyphs*
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

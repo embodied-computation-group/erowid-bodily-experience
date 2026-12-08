@@ -1,0 +1,11 @@
+drug_class,all_reports,all_tagged,all_tagged_pct,analysis_ready_reports,analysis_ready_tagged,analysis_ready_tagged_pct,topic_population_reports,topic_population_tagged,topic_population_tagged_pct,topic_pop: Hangover / Days After,topic_pop: Retrospective / Summary,topic_pop: Post Trip Problems,topic_pop: Multi-Day Experience,topic_pop: Addiction & Habituation
+Psychedelic,13818,1924,13.924,13764,1919,13.942,10796,1486,13.764,508,630,264,198,53
+Dissociative,4234,847,20.005,4206,841,19.995,3173,627,19.76,135,393,113,59,90
+Empathogen,1977,687,34.75,1958,678,34.627,1409,459,32.576,236,197,105,33,42
+Stimulant,3097,1630,52.632,3061,1610,52.597,2295,1142,49.76,298,659,88,137,459
+Cannabinoid,3026,741,24.488,3010,738,24.518,2245,547,24.365,182,260,124,45,63
+Opioid,2437,1164,47.764,2416,1161,48.055,1854,872,47.033,206,485,33,50,451
+Depressant,3271,1207,36.9,3230,1199,37.121,2158,808,37.442,288,407,55,59,235
+Deliriant,1819,578,31.776,1797,574,31.942,1494,492,32.932,226,165,98,76,39
+Other,5807,1839,31.669,5080,1639,32.264,0,0,,0,0,0,0,0
+Total,39486,10617,26.888,38522,10359,26.891,25424,6433,25.303,2079,3196,880,657,1432

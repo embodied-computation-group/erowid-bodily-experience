@@ -1,0 +1,2035 @@
+{
+ "n_masked": 29040,
+ "n_unmasked": 29040,
+ "n_paired": 29040,
+ "dims": [
+  "euphoria",
+  "ego_dissolution_pleasant",
+  "perceptual_alteration",
+  "sedation",
+  "anxiety",
+  "paranoia_loss_of_control",
+  "valence"
+ ],
+ "qc": [
+  {
+   "shard": "masked_tok01",
+   "version": "masked",
+   "output_lines": 12346,
+   "requests_parsed": 12346,
+   "unique_exp_ids": 12346,
+   "ok": 12346,
+   "api_error": 0,
+   "invalid_json": 0,
+   "missing_key": 0,
+   "extra_key": 0,
+   "bad_value_out_of_range": 0,
+   "out_of_range_among_ok": 0,
+   "finish_reason_not_stop": 0,
+   "prompt_tokens": 17024263,
+   "completion_tokens": 651057,
+   "cached_tokens": 0
+  },
+  {
+   "shard": "masked_tok02",
+   "version": "masked",
+   "output_lines": 13631,
+   "requests_parsed": 13631,
+   "unique_exp_ids": 13631,
+   "ok": 13631,
+   "api_error": 0,
+   "invalid_json": 0,
+   "missing_key": 0,
+   "extra_key": 0,
+   "bad_value_out_of_range": 0,
+   "out_of_range_among_ok": 0,
+   "finish_reason_not_stop": 0,
+   "prompt_tokens": 17026661,
+   "completion_tokens": 714982,
+   "cached_tokens": 0
+  },
+  {
+   "shard": "masked_tok03",
+   "version": "masked",
+   "output_lines": 3750,
+   "requests_parsed": 3750,
+   "unique_exp_ids": 3750,
+   "ok": 3750,
+   "api_error": 0,
+   "invalid_json": 0,
+   "missing_key": 0,
+   "extra_key": 0,
+   "bad_value_out_of_range": 0,
+   "out_of_range_among_ok": 0,
+   "finish_reason_not_stop": 0,
+   "prompt_tokens": 5178895,
+   "completion_tokens": 197864,
+   "cached_tokens": 0
+  },
+  {
+   "shard": "unmasked_tok01",
+   "version": "unmasked",
+   "output_lines": 11012,
+   "requests_parsed": 11012,
+   "unique_exp_ids": 11012,
+   "ok": 11012,
+   "api_error": 0,
+   "invalid_json": 0,
+   "missing_key": 0,
+   "extra_key": 0,
+   "bad_value_out_of_range": 0,
+   "out_of_range_among_ok": 0,
+   "finish_reason_not_stop": 0,
+   "prompt_tokens": 17020779,
+   "completion_tokens": 558035,
+   "cached_tokens": 0
+  },
+  {
+   "shard": "unmasked_tok02",
+   "version": "unmasked",
+   "output_lines": 12598,
+   "requests_parsed": 12598,
+   "unique_exp_ids": 12598,
+   "ok": 12598,
+   "api_error": 0,
+   "invalid_json": 0,
+   "missing_key": 0,
+   "extra_key": 0,
+   "bad_value_out_of_range": 0,
+   "out_of_range_among_ok": 0,
+   "finish_reason_not_stop": 0,
+   "prompt_tokens": 17024085,
+   "completion_tokens": 635277,
+   "cached_tokens": 0
+  },
+  {
+   "shard": "unmasked_tok03",
+   "version": "unmasked",
+   "output_lines": 6117,
+   "requests_parsed": 6117,
+   "unique_exp_ids": 6117,
+   "ok": 6117,
+   "api_error": 0,
+   "invalid_json": 0,
+   "missing_key": 0,
+   "extra_key": 0,
+   "bad_value_out_of_range": 0,
+   "out_of_range_among_ok": 0,
+   "finish_reason_not_stop": 0,
+   "prompt_tokens": 9183686,
+   "completion_tokens": 309685,
+   "cached_tokens": 0
+  }
+ ],
+ "coverage": [
+  {
+   "version": "M",
+   "manifest_reports": 29727,
+   "returned": 29727,
+   "ok": 29727,
+   "missing_from_output": 0,
+   "not_in_manifest": 0
+  },
+  {
+   "version": "U",
+   "manifest_reports": 29727,
+   "returned": 29727,
+   "ok": 29727,
+   "missing_from_output": 0,
+   "not_in_manifest": 0
+  }
+ ],
+ "corr_M": [
+  [
+   1.0,
+   0.432,
+   0.234,
+   -0.103,
+   -0.386,
+   -0.373,
+   0.774
+  ],
+  [
+   0.432,
+   1.0,
+   0.669,
+   -0.117,
+   0.062,
+   0.078,
+   0.319
+  ],
+  [
+   0.234,
+   0.669,
+   1.0,
+   -0.072,
+   0.252,
+   0.292,
+   0.086
+  ],
+  [
+   -0.103,
+   -0.117,
+   -0.072,
+   1.0,
+   0.03,
+   0.062,
+   -0.114
+  ],
+  [
+   -0.386,
+   0.062,
+   0.252,
+   0.03,
+   1.0,
+   0.901,
+   -0.728
+  ],
+  [
+   -0.373,
+   0.078,
+   0.292,
+   0.062,
+   0.901,
+   1.0,
+   -0.718
+  ],
+  [
+   0.774,
+   0.319,
+   0.086,
+   -0.114,
+   -0.728,
+   -0.718,
+   1.0
+  ]
+ ],
+ "corr_U": [
+  [
+   1.0,
+   0.431,
+   0.216,
+   -0.146,
+   -0.402,
+   -0.379,
+   0.777
+  ],
+  [
+   0.431,
+   1.0,
+   0.663,
+   -0.143,
+   0.051,
+   0.085,
+   0.328
+  ],
+  [
+   0.216,
+   0.663,
+   1.0,
+   -0.088,
+   0.249,
+   0.299,
+   0.085
+  ],
+  [
+   -0.146,
+   -0.143,
+   -0.088,
+   1.0,
+   0.017,
+   0.048,
+   -0.141
+  ],
+  [
+   -0.402,
+   0.051,
+   0.249,
+   0.017,
+   1.0,
+   0.884,
+   -0.726
+  ],
+  [
+   -0.379,
+   0.085,
+   0.299,
+   0.048,
+   0.884,
+   1.0,
+   -0.704
+  ],
+  [
+   0.777,
+   0.328,
+   0.085,
+   -0.141,
+   -0.726,
+   -0.704,
+   1.0
+  ]
+ ],
+ "eig": [
+  3.02,
+  2.021,
+  0.97,
+  0.49,
+  0.296,
+  0.106,
+  0.097
+ ],
+ "loadings": [
+  [
+   -0.746,
+   0.402,
+   0.083
+  ],
+  [
+   -0.253,
+   0.862,
+   0.072
+  ],
+  [
+   0.016,
+   0.883,
+   0.093
+  ],
+  [
+   0.145,
+   -0.182,
+   0.973
+  ],
+  [
+   0.863,
+   0.367,
+   -0.031
+  ],
+  [
+   0.856,
+   0.393,
+   0.011
+  ],
+  [
+   -0.949,
+   0.13,
+   0.048
+  ]
+ ],
+ "anx_par": {
+  "masked": {
+   "pearson": 0.9055942545429071,
+   "spearman": 0.9006634985613488,
+   "n": 29040
+  },
+  "unmasked": {
+   "pearson": 0.8852935055021501,
+   "spearman": 0.8838490232684769,
+   "n": 29040
+  }
+ },
+ "pilot_anx_par": {
+  "pearson": 0.902634561151271,
+  "spearman": 0.8959893500270435,
+  "n": 2000
+ },
+ "dist": {
+  "M": {
+   "euphoria": [
+    2701,
+    4328,
+    5294,
+    8624,
+    8093
+   ],
+   "ego_dissolution_pleasant": [
+    10934,
+    6085,
+    4257,
+    5479,
+    2285
+   ],
+   "perceptual_alteration": [
+    4360,
+    4725,
+    4250,
+    7463,
+    8242
+   ],
+   "sedation": [
+    9966,
+    10882,
+    5015,
+    2613,
+    564
+   ],
+   "anxiety": [
+    8421,
+    6252,
+    4780,
+    5496,
+    4091
+   ],
+   "paranoia_loss_of_control": [
+    11053,
+    5846,
+    4077,
+    4964,
+    3100
+   ],
+   "valence": [
+    3620,
+    3683,
+    4751,
+    7304,
+    9682
+   ]
+  },
+  "U": {
+   "euphoria": [
+    2598,
+    4289,
+    5367,
+    8798,
+    7988
+   ],
+   "ego_dissolution_pleasant": [
+    10807,
+    5943,
+    4339,
+    5627,
+    2324
+   ],
+   "perceptual_alteration": [
+    3974,
+    4807,
+    4371,
+    7574,
+    8314
+   ],
+   "sedation": [
+    7618,
+    11260,
+    5904,
+    3467,
+    791
+   ],
+   "anxiety": [
+    6657,
+    6749,
+    5214,
+    5940,
+    4480
+   ],
+   "paranoia_loss_of_control": [
+    10517,
+    6129,
+    4194,
+    5122,
+    3078
+   ],
+   "valence": [
+    4217,
+    3498,
+    4658,
+    7335,
+    9332
+   ]
+  }
+ },
+ "means": {
+  "M": {
+   "euphoria": 2.519,
+   "ego_dissolution_pleasant": 1.383,
+   "perceptual_alteration": 2.362,
+   "sedation": 1.068,
+   "anxiety": 1.676,
+   "paranoia_loss_of_control": 1.422,
+   "valence": 0.542
+  },
+  "U": {
+   "euphoria": 2.526,
+   "ego_dissolution_pleasant": 1.405,
+   "perceptual_alteration": 2.394,
+   "sedation": 1.261,
+   "anxiety": 1.822,
+   "paranoia_loss_of_control": 1.453,
+   "valence": 0.484
+  }
+ },
+ "kg": [
+  {
+   "tag": "Bad Trips",
+   "ver": "masked",
+   "n_yes": 1470,
+   "n_no": 27570,
+   "d": [
+    -1.032,
+    -0.279,
+    0.383,
+    -0.084,
+    1.583,
+    1.649,
+    -1.58
+   ],
+   "lo": [
+    -1.079,
+    -0.319,
+    0.342,
+    -0.132,
+    1.552,
+    1.615,
+    -1.618
+   ],
+   "hi": [
+    -0.986,
+    -0.238,
+    0.425,
+    -0.038,
+    1.615,
+    1.686,
+    -1.543
+   ]
+  },
+  {
+   "tag": "Mystical Experiences",
+   "ver": "masked",
+   "n_yes": 1467,
+   "n_no": 27573,
+   "d": [
+    0.576,
+    1.556,
+    0.734,
+    -0.381,
+    0.099,
+    0.069,
+    0.485
+   ],
+   "lo": [
+    0.538,
+    1.518,
+    0.703,
+    -0.419,
+    0.051,
+    0.02,
+    0.444
+   ],
+   "hi": [
+    0.613,
+    1.596,
+    0.766,
+    -0.343,
+    0.144,
+    0.116,
+    0.526
+   ]
+  },
+  {
+   "tag": "Entities / Beings",
+   "ver": "masked",
+   "n_yes": 2017,
+   "n_no": 27023,
+   "d": [
+    0.121,
+    1.138,
+    0.942,
+    -0.33,
+    0.316,
+    0.381,
+    0.059
+   ],
+   "lo": [
+    0.076,
+    1.092,
+    0.916,
+    -0.367,
+    0.272,
+    0.338,
+    0.013
+   ],
+   "hi": [
+    0.161,
+    1.179,
+    0.965,
+    -0.292,
+    0.358,
+    0.426,
+    0.102
+   ]
+  },
+  {
+   "tag": "Bad Trips",
+   "ver": "unmasked",
+   "n_yes": 1470,
+   "n_no": 27570,
+   "d": [
+    -1.073,
+    -0.268,
+    0.376,
+    -0.09,
+    1.546,
+    1.654,
+    -1.571
+   ],
+   "lo": [
+    -1.121,
+    -0.309,
+    0.334,
+    -0.135,
+    1.518,
+    1.616,
+    -1.607
+   ],
+   "hi": [
+    -1.027,
+    -0.226,
+    0.419,
+    -0.043,
+    1.574,
+    1.688,
+    -1.532
+   ]
+  },
+  {
+   "tag": "Mystical Experiences",
+   "ver": "unmasked",
+   "n_yes": 1467,
+   "n_no": 27573,
+   "d": [
+    0.588,
+    1.547,
+    0.722,
+    -0.395,
+    0.074,
+    0.072,
+    0.496
+   ],
+   "lo": [
+    0.548,
+    1.509,
+    0.692,
+    -0.437,
+    0.029,
+    0.025,
+    0.456
+   ],
+   "hi": [
+    0.628,
+    1.585,
+    0.755,
+    -0.354,
+    0.121,
+    0.122,
+    0.536
+   ]
+  },
+  {
+   "tag": "Entities / Beings",
+   "ver": "unmasked",
+   "n_yes": 2017,
+   "n_no": 27023,
+   "d": [
+    0.123,
+    1.139,
+    0.93,
+    -0.332,
+    0.301,
+    0.392,
+    0.09
+   ],
+   "lo": [
+    0.082,
+    1.1,
+    0.905,
+    -0.372,
+    0.259,
+    0.347,
+    0.049
+   ],
+   "hi": [
+    0.166,
+    1.18,
+    0.955,
+    -0.293,
+    0.343,
+    0.437,
+    0.132
+   ]
+  }
+ ],
+ "kg_pilot": [
+  {
+   "tag": "Bad Trips",
+   "n_yes": 85,
+   "d": [
+    -0.921,
+    -0.221,
+    0.469,
+    0.132,
+    1.547,
+    1.691,
+    -1.443
+   ]
+  },
+  {
+   "tag": "Mystical Experiences",
+   "n_yes": 107,
+   "d": [
+    0.559,
+    1.543,
+    0.737,
+    -0.402,
+    0.109,
+    0.047,
+    0.5
+   ]
+  },
+  {
+   "tag": "Entities / Beings",
+   "n_yes": 135,
+   "d": [
+    0.114,
+    1.131,
+    0.889,
+    -0.425,
+    0.192,
+    0.246,
+    0.145
+   ]
+  }
+ ],
+ "shift": [
+  {
+   "dimension": "euphoria",
+   "mean_masked": 2.519,
+   "mean_unmasked": 2.526,
+   "mean_diff": -0.007,
+   "ci_lo": -0.013,
+   "ci_hi": -0.002,
+   "d_z": -0.015,
+   "share_identical": 0.81,
+   "qwk_M_U": 0.933
+  },
+  {
+   "dimension": "ego_dissolution_pleasant",
+   "mean_masked": 1.383,
+   "mean_unmasked": 1.405,
+   "mean_diff": -0.021,
+   "ci_lo": -0.027,
+   "ci_hi": -0.016,
+   "d_z": -0.045,
+   "share_identical": 0.808,
+   "qwk_M_U": 0.939
+  },
+  {
+   "dimension": "perceptual_alteration",
+   "mean_masked": 2.362,
+   "mean_unmasked": 2.394,
+   "mean_diff": -0.033,
+   "ci_lo": -0.038,
+   "ci_hi": -0.027,
+   "d_z": -0.069,
+   "share_identical": 0.816,
+   "qwk_M_U": 0.944
+  },
+  {
+   "dimension": "sedation",
+   "mean_masked": 1.068,
+   "mean_unmasked": 1.261,
+   "mean_diff": -0.194,
+   "ci_lo": -0.202,
+   "ci_hi": -0.186,
+   "d_z": -0.278,
+   "share_identical": 0.658,
+   "qwk_M_U": 0.763
+  },
+  {
+   "dimension": "anxiety",
+   "mean_masked": 1.676,
+   "mean_unmasked": 1.822,
+   "mean_diff": -0.146,
+   "ci_lo": -0.153,
+   "ci_hi": -0.14,
+   "d_z": -0.269,
+   "share_identical": 0.769,
+   "qwk_M_U": 0.92
+  },
+  {
+   "dimension": "paranoia_loss_of_control",
+   "mean_masked": 1.422,
+   "mean_unmasked": 1.453,
+   "mean_diff": -0.031,
+   "ci_lo": -0.036,
+   "ci_hi": -0.026,
+   "d_z": -0.066,
+   "share_identical": 0.813,
+   "qwk_M_U": 0.944
+  },
+  {
+   "dimension": "valence",
+   "mean_masked": 0.542,
+   "mean_unmasked": 0.484,
+   "mean_diff": 0.058,
+   "ci_lo": 0.052,
+   "ci_hi": 0.063,
+   "d_z": 0.125,
+   "share_identical": 0.811,
+   "qwk_M_U": 0.945
+  }
+ ],
+ "shift_class": {
+  "Stimulant": [
+   -0.02,
+   -0.007,
+   -0.05,
+   -0.147,
+   -0.176,
+   -0.035,
+   0.071
+  ],
+  "Empathogen": [
+   0.025,
+   -0.014,
+   -0.053,
+   -0.186,
+   -0.151,
+   -0.026,
+   0.055
+  ],
+  "Psychedelic": [
+   0.009,
+   -0.016,
+   -0.011,
+   -0.184,
+   -0.164,
+   -0.033,
+   0.046
+  ],
+  "Dissociative": [
+   -0.005,
+   -0.046,
+   -0.045,
+   -0.198,
+   -0.09,
+   -0.038,
+   0.036
+  ],
+  "Cannabinoid": [
+   0.006,
+   -0.033,
+   -0.046,
+   -0.171,
+   -0.128,
+   -0.036,
+   0.069
+  ],
+  "Deliriant": [
+   -0.012,
+   -0.011,
+   0.001,
+   -0.371,
+   -0.092,
+   -0.008,
+   0.058
+  ],
+  "Depressant": [
+   -0.0,
+   -0.024,
+   -0.073,
+   -0.146,
+   -0.097,
+   -0.016,
+   0.072
+  ],
+  "Opioid": [
+   -0.06,
+   -0.028,
+   -0.026,
+   -0.154,
+   -0.141,
+   -0.013,
+   0.082
+  ],
+  "Other": [
+   -0.044,
+   -0.018,
+   -0.05,
+   -0.242,
+   -0.189,
+   -0.043,
+   0.075
+  ]
+ },
+ "classes": [
+  {
+   "name": "Stimulant",
+   "color": "#C21844",
+   "pc1": 0.032,
+   "pc2": -0.664,
+   "pc1_se": 0.02,
+   "pc2_se": 0.014,
+   "n": 2295,
+   "means": [
+    2.668,
+    0.335,
+    1.121,
+    0.567,
+    1.628,
+    1.378,
+    0.357
+   ],
+   "lo": [
+    2.619,
+    0.304,
+    1.075,
+    0.537,
+    1.572,
+    1.32,
+    0.299
+   ],
+   "hi": [
+    2.717,
+    0.366,
+    1.166,
+    0.597,
+    1.684,
+    1.435,
+    0.414
+   ]
+  },
+  {
+   "name": "Empathogen",
+   "color": "#E36D42",
+   "pc1": -0.346,
+   "pc2": -0.001,
+   "pc1_se": 0.027,
+   "pc2_se": 0.021,
+   "n": 1409,
+   "means": [
+    3.181,
+    1.508,
+    1.974,
+    0.678,
+    1.48,
+    1.07,
+    0.901
+   ],
+   "lo": [
+    3.119,
+    1.442,
+    1.914,
+    0.637,
+    1.409,
+    1.003,
+    0.828
+   ],
+   "hi": [
+    3.243,
+    1.574,
+    2.034,
+    0.719,
+    1.55,
+    1.137,
+    0.973
+   ]
+  },
+  {
+   "name": "Psychedelic",
+   "color": "#7B50E0",
+   "pc1": -0.14,
+   "pc2": 0.592,
+   "pc1_se": 0.009,
+   "pc2_se": 0.007,
+   "n": 10796,
+   "means": [
+    2.873,
+    2.066,
+    3.207,
+    0.793,
+    1.815,
+    1.486,
+    0.809
+   ],
+   "lo": [
+    2.852,
+    2.042,
+    3.189,
+    0.778,
+    1.789,
+    1.459,
+    0.785
+   ],
+   "hi": [
+    2.894,
+    2.09,
+    3.225,
+    0.807,
+    1.841,
+    1.512,
+    0.833
+   ]
+  },
+  {
+   "name": "Dissociative",
+   "color": "#00A9AB",
+   "pc1": 0.205,
+   "pc2": 0.512,
+   "pc1_se": 0.018,
+   "pc2_se": 0.013,
+   "n": 3173,
+   "means": [
+    2.193,
+    2.176,
+    3.06,
+    0.926,
+    1.97,
+    1.848,
+    0.32
+   ],
+   "lo": [
+    2.149,
+    2.134,
+    3.024,
+    0.894,
+    1.921,
+    1.8,
+    0.272
+   ],
+   "hi": [
+    2.236,
+    2.219,
+    3.095,
+    0.957,
+    2.018,
+    1.896,
+    0.367
+   ]
+  },
+  {
+   "name": "Cannabinoid",
+   "color": "#00AE30",
+   "pc1": 0.334,
+   "pc2": 0.11,
+   "pc1_se": 0.024,
+   "pc2_se": 0.018,
+   "n": 2245,
+   "means": [
+    2.32,
+    1.338,
+    2.503,
+    1.185,
+    2.178,
+    1.956,
+    0.197
+   ],
+   "lo": [
+    2.266,
+    1.286,
+    2.452,
+    1.147,
+    2.115,
+    1.894,
+    0.136
+   ],
+   "hi": [
+    2.374,
+    1.389,
+    2.554,
+    1.223,
+    2.241,
+    2.019,
+    0.259
+   ]
+  },
+  {
+   "name": "Deliriant",
+   "color": "#F84DBF",
+   "pc1": 0.624,
+   "pc2": -0.122,
+   "pc1_se": 0.026,
+   "pc2_se": 0.021,
+   "n": 1494,
+   "means": [
+    1.629,
+    0.911,
+    2.745,
+    1.646,
+    2.07,
+    2.041,
+    -0.302
+   ],
+   "lo": [
+    1.565,
+    0.858,
+    2.681,
+    1.592,
+    1.998,
+    1.967,
+    -0.371
+   ],
+   "hi": [
+    1.692,
+    0.964,
+    2.809,
+    1.7,
+    2.143,
+    2.115,
+    -0.233
+   ]
+  },
+  {
+   "name": "Depressant",
+   "color": "#0050A3",
+   "pc1": 0.094,
+   "pc2": -0.777,
+   "pc1_se": 0.021,
+   "pc2_se": 0.017,
+   "n": 2158,
+   "means": [
+    2.222,
+    0.515,
+    1.356,
+    1.998,
+    1.346,
+    1.289,
+    0.38
+   ],
+   "lo": [
+    2.167,
+    0.476,
+    1.303,
+    1.949,
+    1.287,
+    1.231,
+    0.32
+   ],
+   "hi": [
+    2.277,
+    0.554,
+    1.409,
+    2.047,
+    1.404,
+    1.347,
+    0.44
+   ]
+  },
+  {
+   "name": "Opioid",
+   "color": "#793E00",
+   "pc1": -0.183,
+   "pc2": -1.033,
+   "pc1_se": 0.021,
+   "pc2_se": 0.014,
+   "n": 1854,
+   "means": [
+    2.646,
+    0.332,
+    0.737,
+    1.933,
+    1.1,
+    0.843,
+    0.657
+   ],
+   "lo": [
+    2.587,
+    0.299,
+    0.695,
+    1.881,
+    1.042,
+    0.79,
+    0.594
+   ],
+   "hi": [
+    2.706,
+    0.366,
+    0.78,
+    1.985,
+    1.158,
+    0.895,
+    0.72
+   ]
+  },
+  {
+   "name": "Other",
+   "color": "#727272",
+   "pc1": -0.076,
+   "pc2": -0.818,
+   "pc1_se": 0.015,
+   "pc2_se": 0.014,
+   "n": 3616,
+   "means": [
+    2.002,
+    0.547,
+    1.351,
+    1.173,
+    1.125,
+    0.811,
+    0.519
+   ],
+   "lo": [
+    1.958,
+    0.515,
+    1.309,
+    1.135,
+    1.082,
+    0.773,
+    0.474
+   ],
+   "hi": [
+    2.046,
+    0.579,
+    1.393,
+    1.212,
+    1.168,
+    0.849,
+    0.563
+   ]
+  }
+ ],
+ "domains": [
+  "gastrointestinal",
+  "somatosensory",
+  "pain",
+  "cardiac",
+  "respiratory",
+  "thermoregulatory",
+  "fatigue",
+  "vestibular",
+  "hunger_thirst",
+  "urogenital"
+ ],
+ "dom_raw": [
+  [
+   -0.0097,
+   -0.0237,
+   0.0294,
+   0.1059,
+   0.02,
+   0.0025,
+   -0.0282
+  ],
+  [
+   0.0594,
+   0.0976,
+   0.0994,
+   0.0294,
+   -0.0162,
+   -0.0167,
+   0.0555
+  ],
+  [
+   -0.0507,
+   -0.0467,
+   -0.0272,
+   0.0117,
+   0.0711,
+   0.0498,
+   -0.0737
+  ],
+  [
+   -0.0844,
+   -0.0805,
+   -0.0463,
+   -0.027,
+   0.1605,
+   0.1332,
+   -0.1387
+  ],
+  [
+   0.0006,
+   0.0617,
+   0.0435,
+   -0.0776,
+   0.0305,
+   0.0344,
+   -0.0074
+  ],
+  [
+   0.04,
+   0.0541,
+   0.0598,
+   -0.0013,
+   0.0637,
+   0.0453,
+   0.0019
+  ],
+  [
+   0.0131,
+   -0.0473,
+   -0.0334,
+   0.1276,
+   -0.0332,
+   -0.0447,
+   0.0122
+  ],
+  [
+   -0.0363,
+   0.0454,
+   0.069,
+   0.0715,
+   0.0446,
+   0.058,
+   -0.0405
+  ],
+  [
+   0.0501,
+   -0.0583,
+   -0.0515,
+   0.0348,
+   -0.0373,
+   -0.0518,
+   0.0408
+  ],
+  [
+   0.0162,
+   0.0286,
+   0.0434,
+   0.0408,
+   0.0715,
+   0.0653,
+   -0.0305
+  ]
+ ],
+ "dom_adj": [
+  [
+   -0.0437,
+   -0.0827,
+   -0.0427,
+   0.0881,
+   -0.0046,
+   -0.0196,
+   -0.0379
+  ],
+  [
+   0.0286,
+   0.0196,
+   0.0265,
+   0.0227,
+   -0.0624,
+   -0.0622,
+   0.0514
+  ],
+  [
+   -0.0947,
+   -0.09,
+   -0.0551,
+   0.0078,
+   0.0609,
+   0.0448,
+   -0.0896
+  ],
+  [
+   -0.1076,
+   -0.0786,
+   -0.0371,
+   -0.0139,
+   0.1481,
+   0.1243,
+   -0.1345
+  ],
+  [
+   -0.0058,
+   0.03,
+   0.0146,
+   -0.0638,
+   0.0044,
+   0.0082,
+   -0.0031
+  ],
+  [
+   -0.0238,
+   -0.0326,
+   -0.0125,
+   -0.0013,
+   0.0254,
+   0.0141,
+   -0.0188
+  ],
+  [
+   -0.0067,
+   -0.0471,
+   -0.0309,
+   0.1195,
+   -0.047,
+   -0.0566,
+   0.0135
+  ],
+  [
+   -0.0321,
+   0.0029,
+   0.035,
+   0.0422,
+   0.0124,
+   0.0201,
+   -0.0254
+  ],
+  [
+   0.0094,
+   -0.0737,
+   -0.063,
+   0.0323,
+   -0.0567,
+   -0.0658,
+   0.0335
+  ],
+  [
+   -0.0204,
+   -0.0261,
+   -0.0158,
+   0.0314,
+   0.0392,
+   0.0362,
+   -0.0363
+  ]
+ ],
+ "dom_q": [
+  [
+   0.142,
+   0.0003,
+   0.0,
+   0.0,
+   0.0024,
+   0.7289,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0141,
+   0.0116,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0771,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.9242,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.27
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.853,
+   0.0,
+   0.0,
+   0.788
+  ],
+  [
+   0.0484,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0656
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.014,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ ],
+ "dom_q_adj": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.5063,
+   0.0033,
+   0.0
+  ],
+  [
+   0.0,
+   0.0033,
+   0.0001,
+   0.0006,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.2499,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0389,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.3967,
+   0.0,
+   0.0304,
+   0.0,
+   0.5197,
+   0.2305,
+   0.6538
+  ],
+  [
+   0.0003,
+   0.0,
+   0.0618,
+   0.8389,
+   0.0001,
+   0.0358,
+   0.0048
+  ],
+  [
+   0.3279,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0435
+  ],
+  [
+   0.0,
+   0.663,
+   0.0,
+   0.0,
+   0.0631,
+   0.0026,
+   0.0001
+  ],
+  [
+   0.1647,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0022,
+   0.0001,
+   0.019,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ ],
+ "dom_n": 24016,
+ "dom_raw_alldenom": [
+  [
+   -0.011,
+   -0.011,
+   0.043,
+   0.106,
+   0.055,
+   0.034,
+   -0.045
+  ],
+  [
+   0.049,
+   0.096,
+   0.105,
+   0.039,
+   0.026,
+   0.019,
+   0.028
+  ],
+  [
+   -0.045,
+   -0.03,
+   -0.005,
+   0.023,
+   0.1,
+   0.075,
+   -0.083
+  ],
+  [
+   -0.075,
+   -0.063,
+   -0.027,
+   -0.013,
+   0.168,
+   0.14,
+   -0.136
+  ],
+  [
+   0.0,
+   0.062,
+   0.053,
+   -0.056,
+   0.057,
+   0.056,
+   -0.022
+  ],
+  [
+   0.035,
+   0.056,
+   0.066,
+   0.009,
+   0.082,
+   0.061,
+   -0.011
+  ],
+  [
+   0.011,
+   -0.034,
+   -0.016,
+   0.123,
+   -0.002,
+   -0.017,
+   -0.003
+  ],
+  [
+   -0.032,
+   0.047,
+   0.073,
+   0.072,
+   0.061,
+   0.07,
+   -0.047
+  ],
+  [
+   0.044,
+   -0.045,
+   -0.033,
+   0.04,
+   -0.009,
+   -0.026,
+   0.024
+  ],
+  [
+   0.014,
+   0.032,
+   0.05,
+   0.045,
+   0.085,
+   0.076,
+   -0.038
+  ]
+ ],
+ "logit": [
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m1_cardiac",
+   "term": "cardiac_z",
+   "OR_per_SD": 1.4194,
+   "ci_lo": 1.35,
+   "ci_hi": 1.4924,
+   "p": 0.0
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m2_cardiac_anxiety",
+   "term": "cardiac_z",
+   "OR_per_SD": 1.1959,
+   "ci_lo": 1.1298,
+   "ci_hi": 1.2658,
+   "p": 0.0
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m2_cardiac_anxiety",
+   "term": "anxiety_z",
+   "OR_per_SD": 8.1926,
+   "ci_lo": 7.6905,
+   "ci_hi": 8.7275,
+   "p": 0.0
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m3_cardiac_anxiety_class",
+   "term": "cardiac_z",
+   "OR_per_SD": 1.163,
+   "ci_lo": 1.0952,
+   "ci_hi": 1.235,
+   "p": 0.0
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m3_cardiac_anxiety_class",
+   "term": "anxiety_z",
+   "OR_per_SD": 9.8105,
+   "ci_lo": 9.1225,
+   "ci_hi": 10.5504,
+   "p": 0.0
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m4_cardiac_anxiety_paranoia",
+   "term": "cardiac_z",
+   "OR_per_SD": 1.2101,
+   "ci_lo": 1.1429,
+   "ci_hi": 1.2812,
+   "p": 0.0
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m4_cardiac_anxiety_paranoia",
+   "term": "anxiety_z",
+   "OR_per_SD": 3.2418,
+   "ci_lo": 2.8984,
+   "ci_hi": 3.6259,
+   "p": 0.0
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m4_cardiac_anxiety_paranoia",
+   "term": "paranoia_z",
+   "OR_per_SD": 2.8934,
+   "ci_lo": 2.5868,
+   "ci_hi": 3.2363,
+   "p": 0.0
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m5_cardiac_anxiety_paranoia_class",
+   "term": "cardiac_z",
+   "OR_per_SD": 1.169,
+   "ci_lo": 1.1017,
+   "ci_hi": 1.2404,
+   "p": 0.0
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m5_cardiac_anxiety_paranoia_class",
+   "term": "anxiety_z",
+   "OR_per_SD": 3.9159,
+   "ci_lo": 3.4571,
+   "ci_hi": 4.4355,
+   "p": 0.0
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m5_cardiac_anxiety_paranoia_class",
+   "term": "paranoia_z",
+   "OR_per_SD": 2.8781,
+   "ci_lo": 2.5428,
+   "ci_hi": 3.2575,
+   "p": 0.0
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m1_cardiac",
+   "term": "cardiac_z",
+   "OR_per_SD": 1.3844,
+   "ci_lo": 1.3187,
+   "ci_hi": 1.4533,
+   "p": 0.0
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m2_cardiac_anxiety",
+   "term": "cardiac_z",
+   "OR_per_SD": 1.1868,
+   "ci_lo": 1.1176,
+   "ci_hi": 1.2603,
+   "p": 0.0
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m2_cardiac_anxiety",
+   "term": "anxiety_z",
+   "OR_per_SD": 7.9526,
+   "ci_lo": 7.429,
+   "ci_hi": 8.5131,
+   "p": 0.0
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m3_cardiac_anxiety_class",
+   "term": "cardiac_z",
+   "OR_per_SD": 1.1452,
+   "ci_lo": 1.0757,
+   "ci_hi": 1.2191,
+   "p": 0.0
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m3_cardiac_anxiety_class",
+   "term": "anxiety_z",
+   "OR_per_SD": 9.6766,
+   "ci_lo": 8.9411,
+   "ci_hi": 10.4727,
+   "p": 0.0
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m4_cardiac_anxiety_paranoia",
+   "term": "cardiac_z",
+   "OR_per_SD": 1.1961,
+   "ci_lo": 1.1264,
+   "ci_hi": 1.2702,
+   "p": 0.0
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m4_cardiac_anxiety_paranoia",
+   "term": "anxiety_z",
+   "OR_per_SD": 3.1813,
+   "ci_lo": 2.8209,
+   "ci_hi": 3.5877,
+   "p": 0.0
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m4_cardiac_anxiety_paranoia",
+   "term": "paranoia_z",
+   "OR_per_SD": 2.8655,
+   "ci_lo": 2.5415,
+   "ci_hi": 3.2308,
+   "p": 0.0
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m5_cardiac_anxiety_paranoia_class",
+   "term": "cardiac_z",
+   "OR_per_SD": 1.1475,
+   "ci_lo": 1.0785,
+   "ci_hi": 1.2209,
+   "p": 0.0
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m5_cardiac_anxiety_paranoia_class",
+   "term": "anxiety_z",
+   "OR_per_SD": 3.8526,
+   "ci_lo": 3.3659,
+   "ci_hi": 4.4097,
+   "p": 0.0
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m5_cardiac_anxiety_paranoia_class",
+   "term": "paranoia_z",
+   "OR_per_SD": 2.8999,
+   "ci_lo": 2.5357,
+   "ci_hi": 3.3166,
+   "p": 0.0
+  }
+ ],
+ "logit_fit": [
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m1_cardiac",
+   "n": 13123,
+   "n_difficult": 7863,
+   "n_positive": 5260,
+   "pseudo_r2": 0.0164,
+   "aic": 17387.1685,
+   "sd_cardiac_share": 0.1974,
+   "sd_anxiety": 1.4836,
+   "sd_paranoia": 1.5057
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m2_cardiac_anxiety",
+   "n": 13123,
+   "n_difficult": 7863,
+   "n_positive": 5260,
+   "pseudo_r2": 0.4379,
+   "aic": 9939.4985,
+   "sd_cardiac_share": 0.1974,
+   "sd_anxiety": 1.4836,
+   "sd_paranoia": 1.5057
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m3_cardiac_anxiety_class",
+   "n": 13123,
+   "n_difficult": 7863,
+   "n_positive": 5260,
+   "pseudo_r2": 0.4734,
+   "aic": 9328.798,
+   "sd_cardiac_share": 0.1974,
+   "sd_anxiety": 1.4836,
+   "sd_paranoia": 1.5057
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m4_cardiac_anxiety_paranoia",
+   "n": 13123,
+   "n_difficult": 7863,
+   "n_positive": 5260,
+   "pseudo_r2": 0.457,
+   "aic": 9604.3016,
+   "sd_cardiac_share": 0.1974,
+   "sd_anxiety": 1.4836,
+   "sd_paranoia": 1.5057
+  },
+  {
+   "denominator": "all_topic_sentences",
+   "model": "m5_cardiac_anxiety_paranoia_class",
+   "n": 13123,
+   "n_difficult": 7863,
+   "n_positive": 5260,
+   "pseudo_r2": 0.4896,
+   "aic": 9044.1096,
+   "sd_cardiac_share": 0.1974,
+   "sd_anxiety": 1.4836,
+   "sd_paranoia": 1.5057
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m1_cardiac",
+   "n": 11273,
+   "n_difficult": 6948,
+   "n_positive": 4325,
+   "pseudo_r2": 0.0152,
+   "aic": 14787.3648,
+   "sd_cardiac_share": 0.2538,
+   "sd_anxiety": 1.4707,
+   "sd_paranoia": 1.496
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m2_cardiac_anxiety",
+   "n": 11273,
+   "n_difficult": 6948,
+   "n_positive": 4325,
+   "pseudo_r2": 0.4319,
+   "aic": 8533.7541,
+   "sd_cardiac_share": 0.2538,
+   "sd_anxiety": 1.4707,
+   "sd_paranoia": 1.496
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m3_cardiac_anxiety_class",
+   "n": 11273,
+   "n_difficult": 6948,
+   "n_positive": 4325,
+   "pseudo_r2": 0.4707,
+   "aic": 7967.2622,
+   "sd_cardiac_share": 0.2538,
+   "sd_anxiety": 1.4707,
+   "sd_paranoia": 1.496
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m4_cardiac_anxiety_paranoia",
+   "n": 11273,
+   "n_difficult": 6948,
+   "n_positive": 4325,
+   "pseudo_r2": 0.4509,
+   "aic": 8250.7382,
+   "sd_cardiac_share": 0.2538,
+   "sd_anxiety": 1.4707,
+   "sd_paranoia": 1.496
+  },
+  {
+   "denominator": "intero_sentences",
+   "model": "m5_cardiac_anxiety_paranoia_class",
+   "n": 11273,
+   "n_difficult": 6948,
+   "n_positive": 4325,
+   "pseudo_r2": 0.4872,
+   "aic": 7721.9107,
+   "sd_cardiac_share": 0.2538,
+   "sd_anxiety": 1.4707,
+   "sd_paranoia": 1.496
+  }
+ ],
+ "rerun": [
+  {
+   "dimension": "euphoria",
+   "n": 1960,
+   "qwk": 0.972,
+   "exact_agreement": 0.907,
+   "spearman": 0.965
+  },
+  {
+   "dimension": "ego_dissolution_pleasant",
+   "n": 1960,
+   "qwk": 0.958,
+   "exact_agreement": 0.857,
+   "spearman": 0.955
+  },
+  {
+   "dimension": "perceptual_alteration",
+   "n": 1960,
+   "qwk": 0.98,
+   "exact_agreement": 0.917,
+   "spearman": 0.977
+  },
+  {
+   "dimension": "sedation",
+   "n": 1960,
+   "qwk": 0.928,
+   "exact_agreement": 0.854,
+   "spearman": 0.914
+  },
+  {
+   "dimension": "anxiety",
+   "n": 1960,
+   "qwk": 0.978,
+   "exact_agreement": 0.92,
+   "spearman": 0.977
+  },
+  {
+   "dimension": "paranoia_loss_of_control",
+   "n": 1960,
+   "qwk": 0.975,
+   "exact_agreement": 0.908,
+   "spearman": 0.971
+  },
+  {
+   "dimension": "valence",
+   "n": 1960,
+   "qwk": 0.974,
+   "exact_agreement": 0.906,
+   "spearman": 0.969
+  }
+ ],
+ "rerun_all_identical": 0.5311
+}

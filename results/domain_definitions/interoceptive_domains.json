@@ -1,0 +1,206 @@
+{
+  "domain_definitions": {
+    "cardiac": "Heart and cardiovascular sensations",
+    "respiratory": "Breathing and lung sensations",
+    "gastrointestinal": "Stomach, gut, and digestive sensations",
+    "thermoregulatory": "Temperature and thermal sensations",
+    "vestibular": "Balance, spatial orientation, and dizziness",
+    "pain": "Pain, discomfort, and nociceptive sensations",
+    "fatigue": "Energy level, tiredness, and arousal state",
+    "hunger_thirst": "Hunger, thirst, and appetite sensations",
+    "urogenital": "Bladder, urinary, and genital sensations",
+    "somatosensory": "Skin, touch, and general body sensations"
+  },
+  "domains": {
+    "cardiac": {
+      "terms": [
+        {
+          "entry": "tight chest"
+        },
+        {
+          "entry": "chest pressure"
+        },
+        {
+          "entry": "sinking feeling"
+        },
+        {
+          "entry": "air hunger"
+        },
+        {
+          "entry": "dull ache"
+        }
+      ]
+    },
+    "respiratory": {
+      "terms": [
+        {
+          "entry": "scratchy throat"
+        },
+        {
+          "entry": "dry throat"
+        },
+        {
+          "entry": "tight throat"
+        },
+        {
+          "entry": "throat tight"
+        },
+        {
+          "entry": "burning throat"
+        }
+      ]
+    },
+    "gastrointestinal": {
+      "terms": [
+        {
+          "entry": "dry mouth"
+        },
+        {
+          "entry": "nauseous"
+        },
+        {
+          "entry": "cottonmouth"
+        },
+        {
+          "entry": "sour stomach"
+        },
+        {
+          "entry": "warm belly"
+        }
+      ]
+    },
+    "thermoregulatory": {
+      "terms": [
+        {
+          "entry": "skin crawling"
+        },
+        {
+          "entry": "cold feet"
+        },
+        {
+          "entry": "cold hands"
+        },
+        {
+          "entry": "burning"
+        },
+        {
+          "entry": "trembling"
+        }
+      ]
+    },
+    "vestibular": {
+      "terms": [
+        {
+          "entry": "wobbly"
+        },
+        {
+          "entry": "overstimulated"
+        },
+        {
+          "entry": "shaky"
+        },
+        {
+          "entry": "jittery"
+        },
+        {
+          "entry": "buzzing"
+        }
+      ]
+    },
+    "pain": {
+      "terms": [
+        {
+          "entry": "restless"
+        },
+        {
+          "entry": "antsy"
+        },
+        {
+          "entry": "deep ache"
+        },
+        {
+          "entry": "wired"
+        },
+        {
+          "entry": "stinging"
+        }
+      ]
+    },
+    "fatigue": {
+      "terms": [
+        {
+          "entry": "fidgety"
+        },
+        {
+          "entry": "energized"
+        },
+        {
+          "entry": "refreshed"
+        },
+        {
+          "entry": "relaxed"
+        },
+        {
+          "entry": "sleepy"
+        }
+      ]
+    },
+    "hunger_thirst": {
+      "terms": [
+        {
+          "entry": "sticky mouth"
+        },
+        {
+          "entry": "need a drink"
+        },
+        {
+          "entry": "mouth like sand"
+        },
+        {
+          "entry": "need food"
+        },
+        {
+          "entry": "throat dry"
+        }
+      ]
+    },
+    "urogenital": {
+      "terms": [
+        {
+          "entry": "aroused"
+        },
+        {
+          "entry": "bladder ache"
+        },
+        {
+          "entry": "horny"
+        },
+        {
+          "entry": "weak stream"
+        },
+        {
+          "entry": "stinging pee"
+        }
+      ]
+    },
+    "somatosensory": {
+      "terms": [
+        {
+          "entry": "tingly scalp"
+        },
+        {
+          "entry": "skin feels thick"
+        },
+        {
+          "entry": "skin feels alive"
+        },
+        {
+          "entry": "numb lips"
+        },
+        {
+          "entry": "skin feels weird"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+drug_class,n_mainline,n_alternative,n_dropped,pct_dropped,mean_domain_sent_per_report,mean_domain_fraction_of_topic_sent
+Stimulant,2295.0,1986.0,309.0,13.46,2.979,0.7002
+Empathogen,1409.0,1190.0,219.0,15.54,2.611,0.6662
+Psychedelic,10796.0,9148.0,1648.0,15.26,2.586,0.6435
+Dissociative,3173.0,2556.0,617.0,19.45,2.098,0.61
+Cannabinoid,2245.0,1922.0,323.0,14.39,2.81,0.6835
+Deliriant,1494.0,1248.0,246.0,16.47,2.739,0.6169
+Depressant,2158.0,1615.0,543.0,25.16,1.76,0.5521
+Opioid,1854.0,1469.0,385.0,20.77,2.35,0.5698
+Total (8 classes),25424.0,21134.0,4290.0,16.87,2.503,0.6345

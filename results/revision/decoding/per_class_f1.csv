@@ -1,0 +1,9 @@
+drug_class,eight_class,eight_class_masked,eight_class_masked_set_unmasked
+Stimulant,0.3035,0.2632,0.275
+Empathogen,0.2382,0.2159,0.2154
+Psychedelic,0.478,0.5338,0.5246
+Dissociative,0.3672,0.356,0.3499
+Cannabinoid,0.2338,0.2251,0.2196
+Deliriant,0.3069,0.2986,0.2974
+Depressant,0.1724,0.2402,0.2112
+Opioid,0.3413,0.3311,0.3343

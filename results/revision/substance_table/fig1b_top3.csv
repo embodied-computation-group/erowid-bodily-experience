@@ -1,0 +1,25 @@
+drug_class,rank_in_class,drug_key,n_corpus,share_of_class_corpus_pct,current_fig1b_label,suggested_display_name,label_changes,shown_in_fig1b_now
+Stimulant,1,Cocaine,749,24.18,Cocaine,Cocaine,False,True
+Stimulant,2,Amphetamines,623,20.12,Amphetamines,Amphetamines,False,True
+Stimulant,3,Methamphetamine,468,15.11,Methamphetamine,Methamphetamine,False,True
+Empathogen,1,MDMA,1728,87.41,MDMA,MDMA,False,True
+Empathogen,2,MDA,112,5.67,MDA,MDA,False,True
+Empathogen,3,6APB,80,4.05,6-APB,6-APB,False,True
+Psychedelic,1,Mushrooms,2654,19.21,Psilocybin,Psilocybin,False,True
+Psychedelic,2,LSD,1996,14.44,LSD,LSD,False,True
+Psychedelic,3,DMT,1033,7.48,DMT,DMT,False,True
+Dissociative,1,Salvia_divinorum,2095,49.48,Salvinorin A (Salvia),Salvinorin A (Salvia),False,True
+Dissociative,2,DXM,727,17.17,DXM,DXM,False,True
+Dissociative,3,Ketamine,637,15.04,Ketamine,Ketamine,False,True
+Cannabinoid,1,Cannabis,2642,87.31,Cannabis,Cannabis,False,True
+Cannabinoid,2,Cannabinoid_Receptor_Agonists,359,11.86,Synthetic cannabinoids,Synthetic cannabinoids,False,True
+Cannabinoid,3,AM2201,25,0.83,AM-2201,AM-2201,False,True
+Deliriant,1,Amanitas,391,21.5,Amanita muscaria (muscimol),Amanita muscaria (muscimol),False,True
+Deliriant,2,Nutmeg,349,19.19,Nutmeg (myristicin),Nutmeg (myristicin),False,True
+Deliriant,3,Datura,332,18.25,Datura (scopolamine),Datura (scopolamine),False,True
+Depressant,1,Benzodiazepines,985,30.11,Benzodiazepines,Benzodiazepines,False,True
+Depressant,2,Alcohol,887,27.12,Alcohol,Alcohol,False,True
+Depressant,3,Pharms_Zolpidem,288,8.8,Z-drugs (zolpidem),Z-drugs (zolpidem),False,True
+Opioid,1,Kratom,500,20.52,Kratom (mitragynine),Kratom (mitragynine),False,True
+Opioid,2,Opioids,477,19.57,Opioids (mixed),Opioids (mixed),False,True
+Opioid,3,Heroin,349,14.32,Heroin,Heroin,False,True

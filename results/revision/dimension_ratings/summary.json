@@ -1,0 +1,46 @@
+{
+ "duplicate_exp_version_rows": 0,
+ "coverage": [
+  {
+   "version": "M",
+   "manifest_reports": 29727,
+   "returned": 29727,
+   "ok": 29727,
+   "missing_from_output": 0,
+   "not_in_manifest": 0
+  },
+  {
+   "version": "U",
+   "manifest_reports": 29727,
+   "returned": 29727,
+   "ok": 29727,
+   "missing_from_output": 0,
+   "not_in_manifest": 0
+  }
+ ],
+ "n_reports_excluded_class": 687,
+ "paired_reports": 29040,
+ "share_all_seven_identical_M_U": 0.2493801652892562,
+ "anxiety_paranoia": {
+  "masked": {
+   "pearson": 0.9055942545429071,
+   "spearman": 0.9006634985613488,
+   "n": 29040
+  },
+  "unmasked": {
+   "pearson": 0.8852935055021501,
+   "spearman": 0.8838490232684769,
+   "n": 29040
+  }
+ },
+ "reports_with_topics": 29040,
+ "reports_zero_intero_domain_sentences": 5024,
+ "pilot_requests": 2000,
+ "pilot_requests_identical_in_full_run": 2000,
+ "pilot_rerun_all_seven_identical": 0.5311224489795918,
+ "pilot_anxiety_paranoia": {
+  "pearson": 0.902634561151271,
+  "spearman": 0.8959893500270435,
+  "n": 2000
+ }
+}

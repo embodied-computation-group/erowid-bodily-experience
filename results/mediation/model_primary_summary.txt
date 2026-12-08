@@ -1,0 +1,97 @@
+Primary mediation model: cardiac share -> anxiety (masked) -> Difficult vs Positive
+Point estimates and fit: WLSMV (robust delta-method SEs below).
+Bootstrap percentile 95% CIs (1000 successful of 1000 draws, DWLS, iseed 42) are listed at the end.
+
+lavaan 0.7-3 ended normally after 83 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        29
+
+  Number of observations                         11953
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                                 0.000       0.000
+  Degrees of freedom                                 0           0
+
+Parameter Estimates:
+
+  Parameterization                               Delta
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information bread                           Observed
+  Information saturated (h1) model        Unstructured
+
+Regressions:
+                   Estimate  Std.Err  z-value  P(>|z|)
+  cardiac ~                                           
+    Cannbnd (dCan)    0.477    0.040   11.903    0.000
+    Delirnt           0.035    0.036    0.981    0.327
+    Dprssnt          -0.045    0.032   -1.393    0.164
+    Dissctv          -0.052    0.025   -2.059    0.040
+    Empthgn           0.061    0.038    1.602    0.109
+    Opioid           -0.048    0.035   -1.385    0.166
+    Stimlnt           0.448    0.049    9.116    0.000
+  anxiety ~                                           
+    cardiac    (a)    0.151    0.009   17.493    0.000
+    Cannbnd           0.257    0.029    8.751    0.000
+    Delirnt           0.325    0.036    8.917    0.000
+    Dprssnt          -0.162    0.036   -4.559    0.000
+    Dissctv           0.196    0.029    6.839    0.000
+    Empthgn          -0.348    0.038   -9.229    0.000
+    Opioid           -0.581    0.039  -15.032    0.000
+    Stimlnt          -0.162    0.038   -4.291    0.000
+  difficult ~                                         
+    cardiac    (c)    0.077    0.010    7.428    0.000
+    anxiety    (b)    0.796    0.005  145.777    0.000
+    Cannbnd           0.158    0.027    5.854    0.000
+    Delirnt           0.577    0.046   12.504    0.000
+    Dprssnt           0.548    0.038   14.433    0.000
+    Dissctv           0.099    0.028    3.494    0.000
+    Empthgn          -0.062    0.031   -1.969    0.049
+    Opioid            0.433    0.040   10.747    0.000
+    Stimlnt           0.203    0.034    5.903    0.000
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(>|z|)
+   .cardiac          -0.076    0.012   -6.467    0.000
+   .anxiety           0.005    0.013    0.411    0.681
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(>|z|)
+    difficult|t1     -0.121    0.012  -10.451    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)
+   .cardiac           0.967    0.031   31.222    0.000
+   .anxiety           0.927    0.008  119.785    0.000
+   .difficult         0.375                           
+
+R-Square:
+                   Estimate
+    cardiac           0.033
+    anxiety           0.073
+    difficult         0.650
+
+Defined Parameters:
+                   Estimate  Std.Err  z-value  P(>|z|)
+    indirect          0.121    0.007   17.869    0.000
+    total             0.197    0.014   14.229    0.000
+    prop_mediated     0.611    0.031   19.765    0.000
+    can_via_cardic    0.094    0.011    8.869    0.000
+    cn_v_crdc_nxty    0.058    0.006    9.821    0.000
+
+
+
+Bootstrap percentile 95% CIs, labelled parameters:
+                   label     est       se ci.lower ci.upper    pvalue
+                    dCan 0.47713 0.038853  0.40196  0.55732 0.000e+00
+                       a 0.15135 0.008180  0.13476  0.16769 0.000e+00
+                       c 0.07669 0.010327  0.05593  0.09720 1.112e-13
+                       b 0.79634 0.005494  0.78588  0.80739 0.000e+00
+                indirect 0.12052 0.006428  0.10769  0.13301 0.000e+00
+                   total 0.19722 0.013461  0.17090  0.22412 0.000e+00
+           prop_mediated 0.61112 0.031589  0.55668  0.67946 0.000e+00
+         can_via_cardiac 0.09410 0.010382  0.07451  0.11495 0.000e+00
+ can_via_cardiac_anxiety 0.05751 0.005586  0.04644  0.06829 0.000e+00
