@@ -608,7 +608,7 @@ new MutationObserver(() => { colours(); draw(); }).observe(document.documentElem
 
 // ---------- text from the data ----------
 const k = M.counts;
-$('lede').innerHTML = `How does a drug feel in the body? Using large language models, we picked out the sentences describing bodily sensations (a racing heart, nausea, heavy limbs) in ${fmt(k.n_reports)} first-person drug reports from Erowid. Each dot is one sentence, and sentences about similar feelings sit close together.<span class="how"> Switch drugs on and off to see where their bodily language falls, and hover a cluster to see what it describes.</span>`;
+$('lede').innerHTML = `How does a drug feel in the body? Using large language models, we labelled the sentences describing bodily sensations (a racing heart, nausea, heavy limbs) in ${fmt(k.n_reports)} first-person drug reports from Erowid. Each dot is one sentence, and sentences about similar feelings sit close together.<span class="how"> Switch drugs on and off to see where their bodily language falls, and hover a cluster to see what it describes.</span>`;
 const P = M.paper;
 if (P.code) { $('codeBtn').href = P.code; $('codeBtn').hidden = false; }
 if (P.preprint) { $('pp').href = P.preprint; $('pp').hidden = false; $('ppSub').textContent = `${P.authors.split(',')[0].trim().split(' ').pop()} et al. · ${P.venue}`; $('pp').title = P.title; }
