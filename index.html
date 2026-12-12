@@ -703,7 +703,7 @@ function vDecoding() {
   Dc.cm.forEach((row, i) => { cm += `<span class="rh">${clsLab(i)}</span>` + row.map((v, j) => { const c = lerp(R.seq, v / cmMax);
     return `<span class="cell${i === j ? ' diag' : ''}" style="background:${rgb(c)};color:${onCol(c)}" data-tip="${esc(`${(100 * v).toFixed(0)}% of ${RC[i]} reports predicted as ${RC[j]}`)}">${v >= Dc.cmMin ? v.toFixed(2).slice(1) : ''}</span>`; }).join(''); });
   cm += '</div></div>';
-  return `<h2>Interoceptive profiles support drug-class prediction</h2><p class="lede">${Dc.cap.lede}</p>${figLink('Fig. 3c–d')}
+  return `<h2>Interoceptive fingerprints decode drug class</h2><p class="lede">${Dc.cap.lede}</p>${figLink('Fig. 3c–d')}
   <div class="pgrid"><figure class="panel"><h3>Macro-F1 by feature set</h3><div class="hgrid">${rows}</div><figcaption>${Dc.cap.sets}</figcaption></figure>
   <figure class="panel"><h3>Confusion matrix</h3>${cm}<figcaption>${Dc.cap.cm}</figcaption></figure></div>`;
 }
