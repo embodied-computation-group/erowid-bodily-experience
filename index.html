@@ -35,7 +35,9 @@ header p{margin:4px 0 0;color:var(--mute);font-size:14px;max-width:90ch}
 .pp b::after{content:" \2192"}
 .pp span{font-size:12.5px;opacity:.75}
 .pp:hover{opacity:.9}
-@media (max-width:720px){header{grid-template-columns:minmax(0,1fr)}.pp{justify-self:start}}
+.links{display:grid;gap:8px}
+.pp.code{background:none;color:var(--ink);box-shadow:none;border:1.5px solid var(--ink);padding:8.5px 16.5px 8.5px 14.5px}
+@media (max-width:720px){header{grid-template-columns:minmax(0,1fr)}.links{grid-auto-flow:column;justify-content:start}}
 aside{overflow-y:auto;padding:14px 16px 24px;background:var(--panel)}
 #left{border-right:1px solid var(--line)}
 #right{border-left:1px solid var(--line)}
@@ -179,7 +181,10 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:12px;max-width:80ch}
   <h1>Bodily experience across psychoactive drugs</h1>
   <p id="lede">A semantic map of interoceptive sentences from Erowid drug reports. Each dot is a sentence, placed by meaning. Switch drugs on and off; hover a cluster to see its topic.</p>
   </div>
+  <div class="links">
   <a class="pp" id="pp" hidden target="_blank" rel="noopener"><b>Read the preprint</b><span id="ppSub"></span></a>
+  <a class="pp code" id="codeBtn" hidden target="_blank" rel="noopener"><b>Code and data</b><span>GitHub repository</span></a>
+  </div>
   <nav class="tabs" aria-label="Views"><a href="#map" data-t="map">Semantic map</a><a href="#fingerprints" data-t="fingerprints">Drug fingerprints</a><a href="#decoding" data-t="decoding">Decoding</a><a href="#difficult" data-t="difficult">Difficult experiences</a><a href="#cardiac" data-t="cardiac">Cardiac sensations</a></nav>
 </header>
 
@@ -604,6 +609,7 @@ new MutationObserver(() => { colours(); draw(); }).observe(document.documentElem
 const k = M.counts;
 $('lede').textContent = `A semantic map of the ${fmt(k.n_sentences_in_topic_model)} interoceptive sentences that entered the topic model, from Erowid drug reports. Each dot is a sentence placed by meaning; ${fmt(k.n_non_outlier_sentences)} fall in ${k.n_topics_reduced} topics, ${k.n_topics_interoceptive} of them in ${k.n_domains} body domains. Switch drugs on and off; hover a cluster to see its topic.`;
 const P = M.paper;
+if (P.code) { $('codeBtn').href = P.code; $('codeBtn').hidden = false; }
 if (P.preprint) { $('pp').href = P.preprint; $('pp').hidden = false; $('ppSub').textContent = `${P.authors.split(',')[0].trim().split(' ').pop()} et al. · ${P.venue}`; $('pp').title = P.title; }
 $('foot').innerHTML = `<p>From <i>${esc(P.title)}</i> (${esc(P.authors)}).${P.preprint ? ` <a href="${esc(P.preprint)}">Preprint</a> ·` : ''} <a href="${esc(P.code)}">Code</a>.</p>
   <p>No report text is included. Each dot carries only its map position, its topic and its drug layer; topics are described by their c-TF-IDF keywords. Map positions are a two-dimensional UMAP of Qwen3-Embedding-4B sentence embeddings, as in Fig. 2a.</p>
